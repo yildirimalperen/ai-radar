@@ -7,7 +7,7 @@
   "axes": [
    "model"
   ],
-  "score": 8.8,
+  "score": 8.7,
   "date": "2026-11-29"
  },
  {
@@ -20,7 +20,7 @@
    "model",
    "people"
   ],
-  "score": 7.07,
+  "score": 6.86,
   "date": "2026-11-29"
  },
  {
@@ -31,7 +31,7 @@
   "axes": [
    "threed"
   ],
-  "score": 6.6,
+  "score": 6.47,
   "date": "2026-11-29"
  },
  {
@@ -59,17 +59,6 @@
   "date": "2026-11-29"
  },
  {
-  "key": "06eccd6927a0f4a8",
-  "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
-  "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
-  "source": "marktechpost",
-  "axes": [
-   "model"
-  ],
-  "score": 4.54,
-  "date": "2026-11-29"
- },
- {
   "key": "f2dbe2cd5c8e45fc",
   "title": "datasette-charts-pie 0.1a0",
   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
@@ -78,7 +67,18 @@
    "infra",
    "model"
   ],
-  "score": 4.48,
+  "score": 4.39,
+  "date": "2026-11-29"
+ },
+ {
+  "key": "06eccd6927a0f4a8",
+  "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+  "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+  "source": "marktechpost",
+  "axes": [
+   "model"
+  ],
+  "score": 4.35,
   "date": "2026-11-29"
  },
  {
@@ -101,7 +101,7 @@
    "infra",
    "model"
   ],
-  "score": 4.0,
+  "score": 3.99,
   "date": "2026-11-29"
  },
  {
@@ -124,7 +124,7 @@
   "axes": [
    "video"
   ],
-  "score": 3.88,
+  "score": 3.87,
   "date": "2026-11-29"
  },
  {
