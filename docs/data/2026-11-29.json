@@ -1,0 +1,154 @@
+[
+ {
+  "key": "ec1b6e0c044d776b",
+  "title": "Silently degrading the model's capabilities is sabotage",
+  "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 8.8,
+  "date": "2026-11-29"
+ },
+ {
+  "key": "a582b7ad06163451",
+  "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+  "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.07,
+  "date": "2026-11-29"
+ },
+ {
+  "key": "a1afcd61d217a7d6",
+  "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "source": "simonwillison",
+  "axes": [
+   "threed"
+  ],
+  "score": 6.6,
+  "date": "2026-11-29"
+ },
+ {
+  "key": "7d9478f3b58b546e",
+  "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+  "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 6.34,
+  "date": "2026-11-29"
+ },
+ {
+  "key": "f83c1eb384fa84bb",
+  "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+  "url": "https://openai.com/business/customer-stories/hebbia",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 6.34,
+  "date": "2026-11-29"
+ },
+ {
+  "key": "06eccd6927a0f4a8",
+  "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+  "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+  "source": "marktechpost",
+  "axes": [
+   "model"
+  ],
+  "score": 4.54,
+  "date": "2026-11-29"
+ },
+ {
+  "key": "f2dbe2cd5c8e45fc",
+  "title": "datasette-charts-pie 0.1a0",
+  "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.48,
+  "date": "2026-11-29"
+ },
+ {
+  "key": "358797818c01a380",
+  "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+  "source": "google-ai",
+  "axes": [
+   "people"
+  ],
+  "score": 4.32,
+  "date": "2026-11-29"
+ },
+ {
+  "key": "a1b6909806128147",
+  "title": "Where scientists draw the line on AI agents",
+  "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+  "source": "huggingface-blog",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.0,
+  "date": "2026-11-29"
+ },
+ {
+  "key": "6c937c905f1ea523",
+  "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+  "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+  "source": "huggingface-blog",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 3.99,
+  "date": "2026-11-29"
+ },
+ {
+  "key": "608dfd7fa8e06196",
+  "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+  "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+  "source": "verge-ai",
+  "axes": [
+   "video"
+  ],
+  "score": 3.88,
+  "date": "2026-11-29"
+ },
+ {
+  "key": "cf73f0d18161af85",
+  "title": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate",
+  "url": "https://lastweekin.ai/p/last-week-in-ai-348-ipo-correction",
+  "source": "last-week-in-ai",
+  "axes": [
+   "people"
+  ],
+  "score": 3.82,
+  "date": "2026-11-29"
+ },
+ {
+  "key": "085810b8509d2653",
+  "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
+  "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
+  "source": "nvidia-genai",
+  "axes": [
+   "infra",
+   "model",
+   "threed"
+  ],
+  "score": 3.71,
+  "date": "2026-11-29"
+ }
+]
