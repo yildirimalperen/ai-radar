@@ -1,38 +1,106 @@
 [
  {
-  "key": "9023afbb5110b943",
-  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-  "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "key": "f5769b2842d3b73d",
+  "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+  "url": "https://weights-as-code.pages.dev/",
   "source": "hackernews",
   "axes": [
    "model"
   ],
-  "score": 8.11,
+  "score": 9.04,
   "date": "2026-11-30"
  },
  {
-  "key": "a561d58eb9328923",
-  "title": "Claude and I found a dwarf planet candidate",
-  "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+  "key": "3bb0dd81e5f79ffe",
+  "title": "People report Claude sabotages any ML-related projects/tasks",
+  "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
   "source": "hackernews",
   "axes": [
    "infra",
    "model",
    "people"
   ],
-  "score": 7.42,
+  "score": 7.74,
   "date": "2026-11-30"
  },
  {
-  "key": "73d65fca7f62f0f0",
-  "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
-  "url": "https://huggingface.co/papers/2611.36088",
+  "key": "1dde80db02b0a9f5",
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "url": "https://huggingface.co/blog/allenai/olmicro",
+  "source": "huggingface-blog",
+  "axes": [
+   "model"
+  ],
+  "score": 6.61,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "3a732316047ee0fb",
+  "title": "We're rolling out a new model training control for Search Services History.",
+  "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "source": "google-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 6.55,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "f2b6f75f7b063825",
+  "title": "Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion",
+  "url": "https://huggingface.co/papers/2611.37846",
   "source": "hf-papers",
   "axes": [
-   "model",
+   "threed"
+  ],
+  "score": 5.88,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "09038722a18c4e87",
+  "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+  "url": "https://arxiv.org/abs/2611.37956v1",
+  "source": "arxiv-cv",
+  "axes": [
    "video"
   ],
-  "score": 7.0,
+  "score": 5.62,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "9956a7584800165b",
+  "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+  "url": "https://arxiv.org/abs/2611.37943v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 5.36,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "89ebd6c00f0dc9ef",
+  "title": "DMTP: A Better First Token for Block Drafting via MTP",
+  "url": "https://huggingface.co/papers/2611.37561",
+  "source": "hf-papers",
+  "axes": [
+   "infra"
+  ],
+  "score": 4.67,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "7672197eb9bc5b06",
+  "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+  "url": "https://github.com/QuixiAI/nvdriver",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.67,
   "date": "2026-11-30"
  },
  {
@@ -48,50 +116,15 @@
   "date": "2026-11-30"
  },
  {
-  "key": "ce906a4b8cac9186",
-  "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
-  "url": "https://huggingface.co/papers/2611.35081",
+  "key": "c53f855a071a095a",
+  "title": "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
+  "url": "https://huggingface.co/papers/2611.35786",
   "source": "hf-papers",
   "axes": [
+   "infra",
    "model"
   ],
-  "score": 6.01,
-  "date": "2026-11-30"
- },
- {
-  "key": "09038722a18c4e87",
-  "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
-  "url": "https://arxiv.org/abs/2611.37956v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "video"
-  ],
-  "score": 5.66,
-  "date": "2026-11-30"
- },
- {
-  "key": "9956a7584800165b",
-  "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
-  "url": "https://arxiv.org/abs/2611.37943v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "image",
-   "model"
-  ],
-  "score": 5.4,
-  "date": "2026-11-30"
- },
- {
-  "key": "c00ae5d1c7c36c03",
-  "title": "David Fincher Says His New Brad Pitt Film May Be His Last",
-  "url": "https://80.lv/articles/david-fincher-says-his-new-brad-pitt-film-may-be-his-last/",
-  "source": "80lv",
-  "axes": [
-   "game",
-   "image",
-   "threed"
-  ],
-  "score": 5.15,
+  "score": 5.87,
   "date": "2026-11-30"
  },
  {
@@ -104,30 +137,42 @@
    "model",
    "people"
   ],
-  "score": 7.21,
+  "score": 5.73,
   "date": "2026-11-30"
  },
  {
-  "key": "d068fffcdc55357b",
-  "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
-  "url": "https://huggingface.co/papers/2611.37375",
+  "key": "36ca4a3925f005e6",
+  "title": "REE: A Scientific Research Entrance Exam for AI Agents",
+  "url": "https://huggingface.co/papers/2611.34646",
   "source": "hf-papers",
   "axes": [
    "model"
   ],
-  "score": 5.76,
+  "score": 5.58,
   "date": "2026-11-30"
  },
  {
-  "key": "f5bbb558e18b3f17",
-  "title": "Edge AI in wonderland",
-  "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-  "source": "huggingface-blog",
+  "key": "cb50598546c2c0f8",
+  "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+  "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+  "source": "import-ai",
   "axes": [
-   "infra",
-   "model"
+   "model",
+   "people"
   ],
-  "score": 5.3,
+  "score": 5.57,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "ea4318161cbd5900",
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "url": "https://openai.com/business/customer-stories/netomi-2026",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.38,
   "date": "2026-11-30"
  },
  {
@@ -139,57 +184,7 @@
    "threed",
    "video"
   ],
-  "score": 5.29,
-  "date": "2026-11-30"
- },
- {
-  "key": "2ac38fd841c49dcf",
-  "title": "Google account banned due to Gemini usage?",
-  "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-  "source": "hackernews",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 5.04,
-  "date": "2026-11-30"
- },
- {
-  "key": "c09a45cf72dbf965",
-  "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-  "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-  "source": "simonwillison",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.87,
-  "date": "2026-11-30"
- },
- {
-  "key": "17ecee2947590e83",
-  "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
-  "url": "https://arxiv.org/html/2605.10754",
-  "source": "lobsters",
-  "axes": [
-   "model"
-  ],
-  "score": 4.65,
-  "date": "2026-11-30"
- },
- {
-  "key": "020e2ec0622a604b",
-  "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
-  "url": "https://huggingface.co/papers/2611.36826",
-  "source": "hf-papers",
-  "axes": [
-   "image",
-   "model",
-   "threed",
-   "video"
-  ],
-  "score": 4.55,
+  "score": 5.25,
   "date": "2026-11-30"
  }
 ]
