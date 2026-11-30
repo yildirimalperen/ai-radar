@@ -1,0 +1,195 @@
+[
+ {
+  "key": "9023afbb5110b943",
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 8.11,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "a561d58eb9328923",
+  "title": "Claude and I found a dwarf planet candidate",
+  "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.42,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "73d65fca7f62f0f0",
+  "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+  "url": "https://huggingface.co/papers/2611.36088",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 7.0,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "7d9478f3b58b546e",
+  "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+  "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 6.34,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "ce906a4b8cac9186",
+  "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+  "url": "https://huggingface.co/papers/2611.35081",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 6.01,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "09038722a18c4e87",
+  "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+  "url": "https://arxiv.org/abs/2611.37956v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 5.66,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "9956a7584800165b",
+  "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+  "url": "https://arxiv.org/abs/2611.37943v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 5.4,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "c00ae5d1c7c36c03",
+  "title": "David Fincher Says His New Brad Pitt Film May Be His Last",
+  "url": "https://80.lv/articles/david-fincher-says-his-new-brad-pitt-film-may-be-his-last/",
+  "source": "80lv",
+  "axes": [
+   "game",
+   "image",
+   "threed"
+  ],
+  "score": 5.15,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "d9fbf20307444ca6",
+  "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+  "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.21,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "d068fffcdc55357b",
+  "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+  "url": "https://huggingface.co/papers/2611.37375",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 5.76,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "f5bbb558e18b3f17",
+  "title": "Edge AI in wonderland",
+  "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "source": "huggingface-blog",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 5.3,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "03a9ea6990e3e036",
+  "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+  "url": "https://arxiv.org/abs/2611.37954v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed",
+   "video"
+  ],
+  "score": 5.29,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "2ac38fd841c49dcf",
+  "title": "Google account banned due to Gemini usage?",
+  "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.04,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "c09a45cf72dbf965",
+  "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+  "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.87,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "17ecee2947590e83",
+  "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+  "url": "https://arxiv.org/html/2605.10754",
+  "source": "lobsters",
+  "axes": [
+   "model"
+  ],
+  "score": 4.65,
+  "date": "2026-11-30"
+ },
+ {
+  "key": "020e2ec0622a604b",
+  "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+  "url": "https://huggingface.co/papers/2611.36826",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.55,
+  "date": "2026-11-30"
+ }
+]
