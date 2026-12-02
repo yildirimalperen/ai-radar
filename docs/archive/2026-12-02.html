@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Radar — 2 Aralık 2026</title>
+<meta name="description" content="Görsel üretimi, oyun üretimi, 3D ve yeni modeller ekseninde günlük brief.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6.5' fill='none' stroke='%232563eb' stroke-width='1.4'/%3E%3Ccircle cx='8' cy='8' r='2.2' fill='%232563eb'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #101418;
+    --muted: #6b7280;
+    --faint: #9aa2ad;
+    --rule: #ebedf0;
+    --rule-strong: #d9dde2;
+    --accent: #2563eb;
+    --mark-yes: #16a34a;
+    --mark-no: #9aa2ad;
+    --chip-bg: rgba(16,20,24,.045);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0d10;
+      --text: #e7eaee;
+      --muted: #8b93a0;
+      --faint: #667080;
+      --rule: #1c2127;
+      --rule-strong: #2b323a;
+      --accent: #7aa7ff;
+      --mark-yes: #4ade80;
+      --mark-no: #667080;
+      --chip-bg: rgba(255,255,255,.06);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0d10; --text: #e7eaee; --muted: #8b93a0; --faint: #667080;
+    --rule: #1c2127; --rule-strong: #2b323a; --accent: #7aa7ff;
+    --mark-yes: #4ade80; --mark-no: #667080; --chip-bg: rgba(255,255,255,.06);
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 400 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter",
+          ui-sans-serif, Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  .wrap { max-width: 700px; margin: 0 auto; padding: 56px 16px 96px; }
+
+  /* --- başlık --- */
+  .mast { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .mast h1 {
+    font-size: 19px; font-weight: 640; letter-spacing: -.015em; margin: 0;
+    display: flex; align-items: center; gap: 9px;
+  }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); flex: none; }
+  .mast time { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+  .stats {
+    margin-top: 12px; color: var(--faint); font-size: 12.5px;
+    display: flex; flex-wrap: wrap; gap: 4px 16px; font-variant-numeric: tabular-nums;
+  }
+  .stats b { color: var(--muted); font-weight: 600; }
+  .warn { color: #dc2626; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .warn { color: #f87171; } }
+
+  /* --- araç çubuğu --- */
+  .tools { display: flex; gap: 8px; margin: 26px 0 8px; flex-wrap: wrap; }
+  .tools input, .tools select {
+    font: inherit; font-size: 13.5px; color: var(--text);
+    background: transparent; border: 1px solid var(--rule-strong);
+    border-radius: 9px; padding: 8px 11px; min-width: 0;
+    transition: border-color .15s ease;
+  }
+  .tools input { flex: 1 1 200px; }
+  .tools input:focus, .tools select:focus { outline: none; border-color: var(--accent); }
+  .tools input::placeholder { color: var(--faint); }
+
+  /* --- kategori bölümü --- */
+  section { margin-top: 42px; }
+  .cat {
+    display: flex; align-items: center; gap: 10px; margin: 0 0 4px;
+    font-size: 11.5px; font-weight: 680; letter-spacing: .09em; text-transform: uppercase;
+    color: var(--muted);
+  }
+  .cat::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+  .cat i { width: 6px; height: 6px; border-radius: 50%; flex: none; }
+  .cat u { text-decoration: none; color: var(--faint); font-weight: 600; letter-spacing: .04em; }
+
+  /* --- madde --- */
+  article { padding: 20px 0; border-bottom: 1px solid var(--rule); }
+  article:last-child { border-bottom: none; }
+  article.hidden { display: none; }
+  article.no { opacity: .38; }
+  h2 { margin: 0; font-size: 16.5px; line-height: 1.42; font-weight: 600; letter-spacing: -.008em; }
+  article.lead h2 { font-size: 20.5px; line-height: 1.34; letter-spacing: -.017em; }
+  h2 a { color: inherit; text-decoration: none; }
+  h2 a:hover { color: var(--accent); }
+  h2 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+
+  .meta {
+    margin-top: 7px; display: flex; flex-wrap: wrap; align-items: center;
+    gap: 4px 9px; font-size: 12.5px; color: var(--faint);
+  }
+  .meta .sep { color: var(--rule-strong); }
+  .ax { display: inline-flex; align-items: center; gap: 5px; color: var(--muted); }
+  .ax i { width: 5px; height: 5px; border-radius: 50%; flex: none; }
+  .rise {
+    display: inline-flex; align-items: center; gap: 4px; font-weight: 640;
+    color: #d97706; background: rgba(217,119,6,.10); border-radius: 999px;
+    padding: 2px 8px; font-size: 11.5px; letter-spacing: .01em;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .rise { color: #fbbf24; background: rgba(251,191,36,.12); }
+  }
+  .rise-why { color: var(--faint); font-size: 12px; }
+
+  p.sum {
+    margin: 9px 0 0; color: var(--muted); font-size: 14px; line-height: 1.58;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  article.lead p.sum { -webkit-line-clamp: 3; }
+  p.why {
+    margin: 10px 0 0; font-size: 14px; line-height: 1.55; color: var(--text);
+    padding-left: 12px; border-left: 2px solid var(--accent);
+  }
+
+  .foot { margin-top: 12px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .marks { display: flex; gap: 2px; }
+  .marks button {
+    font: inherit; font-size: 12.5px; line-height: 1; cursor: pointer;
+    background: transparent; border: 1px solid transparent; border-radius: 7px;
+    padding: 6px 9px; color: var(--faint); transition: all .13s ease;
+  }
+  .marks button:hover { color: var(--text); background: var(--chip-bg); }
+  .marks button[aria-pressed="true"][data-mark="yes"] { color: var(--mark-yes); background: var(--chip-bg); }
+  .marks button[aria-pressed="true"][data-mark="no"] { color: var(--mark-no); background: var(--chip-bg); }
+  .marks button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+  details.parts { font-size: 12px; color: var(--faint); font-variant-numeric: tabular-nums; }
+  details.parts summary { cursor: pointer; list-style: none; padding: 4px 0; }
+  details.parts summary::-webkit-details-marker { display: none; }
+  details.parts summary:hover { color: var(--muted); }
+  details.parts table { border-collapse: collapse; margin: 6px 0 2px; font-size: 11.5px; }
+  details.parts td { padding: 1px 0; }
+  details.parts td:last-child { text-align: right; padding-left: 18px; }
+
+  /* --- kısa kısa --- */
+  .brief li { padding: 9px 0; border-bottom: 1px solid var(--rule); font-size: 14px; line-height: 1.5; }
+  .brief li:last-child { border-bottom: none; }
+  .brief a { color: var(--text); text-decoration: none; }
+  .brief a:hover { color: var(--accent); }
+  .brief span { color: var(--faint); font-size: 12.5px; }
+  ul, ol { list-style: none; margin: 0; padding: 0; }
+
+  .empty { color: var(--faint); font-size: 14px; padding: 36px 0; text-align: center; }
+
+  footer {
+    margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--rule);
+    color: var(--faint); font-size: 12.5px; line-height: 1.8;
+  }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  footer nav { display: flex; flex-wrap: wrap; gap: 4px 12px; font-variant-numeric: tabular-nums; }
+  footer nav b { color: var(--text); }
+
+  @media (max-width: 480px) {
+    .wrap { padding: 36px 16px 72px; }
+    article.lead h2 { font-size: 18.5px; }
+  }
+
+  /* --- yan panel: liste sola kayar, hedef sayfa sağdan açılır --- */
+  .shell {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 0fr;
+    transition: grid-template-columns .42s cubic-bezier(.32, .72, 0, 1);
+    min-height: 100vh;
+  }
+  .shell.open { grid-template-columns: minmax(0, 42fr) minmax(0, 58fr); }
+  .shell.open .wrap {
+    margin-left: max(20px, 3vw); margin-right: 0; padding-top: 40px;
+    transition: margin .42s cubic-bezier(.32, .72, 0, 1);
+  }
+  .wrap { transition: margin .42s cubic-bezier(.32, .72, 0, 1); }
+
+  .pane {
+    position: sticky; top: 0; height: 100vh; overflow: hidden;
+    border-left: 1px solid var(--rule); background: var(--bg);
+    display: flex; flex-direction: column;
+    opacity: 0; transform: translateX(28px);
+    transition: opacity .3s ease .08s, transform .42s cubic-bezier(.32, .72, 0, 1);
+  }
+  .shell.open .pane { opacity: 1; transform: none; }
+  .pane[hidden] { display: none; }
+
+  .pane-bar {
+    display: flex; align-items: center; gap: 8px; padding: 12px 14px;
+    border-bottom: 1px solid var(--rule); flex: none; min-height: 54px;
+  }
+  .pane-bar .who { flex: 1; min-width: 0; }
+  .pane-bar .who b { display: block; font-size: 13.5px; font-weight: 600;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pane-bar .who span { font-size: 11.5px; color: var(--faint); }
+  .pane-bar button, .pane-bar a.btn {
+    font: inherit; font-size: 13px; line-height: 1; cursor: pointer; text-decoration: none;
+    background: transparent; border: 1px solid var(--rule-strong); color: var(--muted);
+    border-radius: 8px; padding: 7px 10px; transition: all .13s ease; flex: none;
+  }
+  .pane-bar button:hover, .pane-bar a.btn:hover { color: var(--accent); border-color: var(--accent); }
+  .pane-bar button:disabled { opacity: .35; cursor: default; }
+  .pane-bar .marks button { border-color: transparent; }
+
+  .pane-body { flex: 1; position: relative; overflow: auto; background: var(--bg); }
+  .pane-body iframe { width: 100%; height: 100%; border: 0; display: block; background: #fff; }
+
+  .preview { max-width: 620px; margin: 0 auto; padding: 48px 28px 64px; }
+  .preview h2 { font-size: 24px; line-height: 1.3; letter-spacing: -.02em; margin: 0 0 12px; }
+  .preview .pmeta { color: var(--faint); font-size: 13px; margin-bottom: 22px; }
+  .preview p { font-size: 15.5px; line-height: 1.7; color: var(--muted); margin: 0 0 16px; }
+  .preview .note {
+    font-size: 12.5px; color: var(--faint); background: var(--chip-bg);
+    border-radius: 9px; padding: 11px 13px; margin-top: 26px; line-height: 1.55;
+  }
+  .preview .go {
+    display: inline-flex; align-items: center; gap: 7px; margin-top: 22px;
+    background: var(--accent); color: #fff; text-decoration: none; font-size: 14.5px;
+    font-weight: 560; border-radius: 10px; padding: 11px 17px;
+  }
+  .preview .go:hover { filter: brightness(1.08); }
+
+  article.active { position: relative; }
+  article.active::before {
+    content: ""; position: absolute; left: -14px; top: 18px; bottom: 18px;
+    width: 2px; border-radius: 2px; background: var(--accent);
+  }
+
+  /* Dar ekranda bölme yerine tam ekran katman. */
+  @media (max-width: 900px) {
+    .shell, .shell.open { grid-template-columns: minmax(0, 1fr); }
+    .shell.open .wrap { margin: 0 auto; }
+    .pane {
+      position: fixed; inset: 0; height: 100dvh; z-index: 50; border-left: 0;
+      transform: translateY(100%); opacity: 1;
+      transition: transform .38s cubic-bezier(.32, .72, 0, 1);
+    }
+    .shell.open .pane { transform: none; }
+    article.active::before { display: none; }
+  }
+  /* Çok dar ekranda başlığa yer açmak için gezinme oklarını gizle. */
+  @media (max-width: 430px) {
+    #pane-prev, #pane-next { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="shell" id="shell">
+<div class="wrap">
+
+<header>
+  <div class="mast">
+    <h1><span class="dot"></span>AI Radar</h1>
+    <time datetime="2026-12-02">2 Aralık 2026</time>
+  </div>
+  <div class="stats">
+    <span><b>9</b> madde</span>
+    <span><b>25</b>/<b>31</b> kaynak</span>
+    <span><b>181</b> tarandı</span>
+    <span id="precision"></span>
+  </div>
+  <div class="stats"><span class="warn">düşen kaynak: reddit-stablediffusion, reddit-localllama, reddit-aivideo, reddit-gamedev, arxiv-cv, arxiv-gr</span></div>
+</header>
+
+<div class="tools">
+  <input type="search" id="q" placeholder="Ara…" autocomplete="off" aria-label="Ara">
+  <select id="axis" aria-label="Eksen"><option value="">Tüm eksenler</option><option value="model">Yeni modeller</option><option value="image">Görsel üretim</option><option value="video">Video üretim</option><option value="game">Oyun üretimi</option><option value="threed">3D / rigging / asset</option><option value="infra">Araç & altyapı</option><option value="people">Kişiler & şirketler</option></select>
+  <select id="scope" aria-label="Kapsam"><option value="today">Bugün</option><option value="all">Tüm arşiv</option></select>
+</div>
+
+<main id="content"><section data-kind="cat"><h3 class="cat"><i style="background:#a855f7"></i>Üretim<u>4</u></h3><article class="lead" data-key="08510f071ffd8595" data-axes="threed" data-hay="once worth over $1b, bankrupt character.ai is poised to sell user data for $10m to an anonymous bidder techcrunch-ai threed" data-url="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/" data-title="Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder" data-source="techcrunch-ai" data-embed="0" data-extract="Forty-two state attorneys general are trying to block Character.AI&#x27;s data sales deal, arguing that the buyer would not be obligated to honor the chatbot&#x27;s privacy policy."><h2><a href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/" target="_blank" rel="noopener">Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder</a></h2><div class="meta"><span class="ax"><i style="background:#0ea5e9"></i>3D</span><span class="sep">·</span><span>techcrunch-ai</span><span class="sep">·</span><span>6 saat önce</span></div><p class="sum">Forty-two state attorneys general are trying to block Character.AI&#x27;s data sales deal, arguing that the buyer would not be obligated to honor the chatbot&#x27;s privacy policy.</p><div class="foot"><div class="marks"><button data-mark="yes">✓ faydalı</button><button data-mark="no">✗ değil</button></div><details class="parts"><summary>4.94</summary><table><tr><td>corroboration</td><td>+0.00</td></tr><tr><td>kaynak</td><td>+0.50</td></tr><tr><td>eksen</td><td>+3.30</td></tr><tr><td>sinyal</td><td>+0.00</td></tr><tr><td>tazelik</td><td>+1.14</td></tr><tr><td>capraz_kaynak</td><td>+0.00</td></tr><tr><td>gurultu_cezasi</td><td>+0.00</td></tr><tr><td>hype</td><td>+0.00</td></tr></table></details></div></article><article class="" data-key="fa3a920745478f22" data-axes="infra,model,threed" data-hay="nvidia’s kari briski: open models are driving a ‘fundamental shift in developing and building software’ nvidia-genai infra model threed" data-url="https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/" data-title="NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’" data-source="nvidia-genai" data-embed="1" data-extract="“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]"><h2><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/" target="_blank" rel="noopener">NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’</a></h2><div class="meta"><span class="ax"><i style="background:#64748b"></i>araç</span><span class="ax"><i style="background:#f59e0b"></i>model</span><span class="ax"><i style="background:#0ea5e9"></i>3D</span><span class="sep">·</span><span>nvidia-genai</span><span class="sep">·</span><span>4 saat önce</span></div><p class="sum">“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]</p><div class="foot"><div class="marks"><button data-mark="yes">✓ faydalı</button><button data-mark="no">✗ değil</button></div><details class="parts"><summary>4.86</summary><table><tr><td>corroboration</td><td>+0.00</td></tr><tr><td>kaynak</td><td>+2.00</td></tr><tr><td>eksen</td><td>+1.65</td></tr><tr><td>sinyal</td><td>+0.00</td></tr><tr><td>tazelik</td><td>+1.21</td></tr><tr><td>capraz_kaynak</td><td>+0.00</td></tr><tr><td>gurultu_cezasi</td><td>+0.00</td></tr><tr><td>hype</td><td>+0.00</td></tr></table></details></div></article><article class="" data-key="a9559c8c11f0b0fc" data-axes="infra,model,threed" data-hay="nvidia’s justin boitano: building the technology foundation for safe, secure agents nvidia-genai infra model threed" data-url="https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/" data-title="NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents" data-source="nvidia-genai" data-embed="1" data-extract="Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]"><h2><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/" target="_blank" rel="noopener">NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents</a></h2><div class="meta"><span class="ax"><i style="background:#64748b"></i>araç</span><span class="ax"><i style="background:#f59e0b"></i>model</span><span class="ax"><i style="background:#0ea5e9"></i>3D</span><span class="sep">·</span><span>nvidia-genai</span><span class="sep">·</span><span>5 saat önce</span></div><p class="sum">Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]</p><div class="foot"><div class="marks"><button data-mark="yes">✓ faydalı</button><button data-mark="no">✗ değil</button></div><details class="parts"><summary>4.83</summary><table><tr><td>corroboration</td><td>+0.00</td></tr><tr><td>kaynak</td><td>+2.00</td></tr><tr><td>eksen</td><td>+1.65</td></tr><tr><td>sinyal</td><td>+0.00</td></tr><tr><td>tazelik</td><td>+1.18</td></tr><tr><td>capraz_kaynak</td><td>+0.00</td></tr><tr><td>gurultu_cezasi</td><td>+0.00</td></tr><tr><td>hype</td><td>+0.00</td></tr></table></details></div></article><article class="" data-key="067227d546062395" data-axes="image,model,threed,video" data-hay="sampler replay: train the sampler not the trainer in reinforcement learning with verifiable rewards hf-papers image model threed video" data-url="https://huggingface.co/papers/2611.41862" data-title="Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards" data-source="hf-papers" data-embed="0" data-extract="Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer&#x27;s gradient due to the sampler&#x27;s off-policy rollouts. In this paper, we reframe the problem: we argue that RLVR should strive to train the sampler, since it is the sampler&#x27;s performance at test time that we…"><h2><a href="https://huggingface.co/papers/2611.41862" target="_blank" rel="noopener">Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards</a></h2><div class="meta"><span class="ax"><i style="background:#a855f7"></i>görsel</span><span class="ax"><i style="background:#f59e0b"></i>model</span><span class="ax"><i style="background:#0ea5e9"></i>3D</span><span class="sep">·</span><span>hf-papers</span><span class="sep">·</span><span>2 gün önce</span><span class="sep">·</span><span>13 oy</span></div><p class="sum">Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer&#x27;s gradient due to the sampler&#x27;s off-policy rollouts. In this paper, we reframe the problem: we argue that RLVR should strive to train the sampler, since it is the sampler&#x27;s performance at test time that we…</p><div class="foot"><div class="marks"><button data-mark="yes">✓ faydalı</button><button data-mark="no">✗ değil</button></div><details class="parts"><summary>4.53</summary><table><tr><td>corroboration</td><td>+0.00</td></tr><tr><td>kaynak</td><td>+2.00</td></tr><tr><td>eksen</td><td>+1.76</td></tr><tr><td>sinyal</td><td>+0.47</td></tr><tr><td>tazelik</td><td>+0.21</td></tr><tr><td>capraz_kaynak</td><td>+0.00</td></tr><tr><td>gurultu_cezasi</td><td>+0.00</td></tr><tr><td>hype</td><td>+0.10</td></tr></table></details></div></article></section><section data-kind="cat"><h3 class="cat"><i style="background:#22c55e"></i>Oyun<u>1</u></h3><article class="" data-key="a988a461d05ddc20" data-axes="game" data-hay="valve cancels february 2027&#x27;s steam next fest to address delays in review and onboarding processes gamesindustry game" data-url="https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes" data-title="Valve cancels February 2027&#x27;s Steam Next Fest to address delays in review and onboarding processes" data-source="gamesindustry" data-embed="0" data-extract="Valve cancelled February 2027&#x27;s Steam Next Fest due to a &quot;substantial increase in games and related content&quot;, which has caused delays in its submission and review process. Read more"><h2><a href="https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes" target="_blank" rel="noopener">Valve cancels February 2027&#x27;s Steam Next Fest to address delays in review and onboarding processes</a></h2><div class="meta"><span class="rise">↑ yükselişte</span><span class="rise-why">HN&#x27;de February 2027 0→7 hikâye</span><span class="ax"><i style="background:#22c55e"></i>oyun</span><span class="sep">·</span><span>gamesindustry</span><span class="sep">·</span><span>18 saat önce</span></div><p class="sum">Valve cancelled February 2027&#x27;s Steam Next Fest due to a &quot;substantial increase in games and related content&quot;, which has caused delays in its submission and review process. Read more</p><div class="foot"><div class="marks"><button data-mark="yes">✓ faydalı</button><button data-mark="no">✗ değil</button></div><details class="parts"><summary>3.92</summary><table><tr><td>corroboration</td><td>+0.00</td></tr><tr><td>kaynak</td><td>+1.00</td></tr><tr><td>eksen</td><td>+3.52</td></tr><tr><td>sinyal</td><td>+0.00</td></tr><tr><td>tazelik</td><td>+0.76</td></tr><tr><td>capraz_kaynak</td><td>+0.00</td></tr><tr><td>gurultu_cezasi</td><td>-4.00</td></tr><tr><td>hype</td><td>+2.64</td></tr></table></details></div></article></section><section data-kind="cat"><h3 class="cat"><i style="background:#f59e0b"></i>Modeller &amp; Araştırma<u>4</u></h3><article class="" data-key="25150a12eef95e93" data-axes="model" data-hay="amazon ergo: a fast, cost-effective open-weights model hackernews model" data-url="https://www.aboutamazon.com/amazon-ergo" data-title="Amazon Ergo: A fast, cost-effective open-weights model" data-source="hackernews" data-embed="1" data-extract=""><h2><a href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener">Amazon Ergo: A fast, cost-effective open-weights model</a></h2><div class="meta"><span class="rise">↑ yükselişte</span><span class="rise-why">114 oy/saat</span><span class="ax"><i style="background:#f59e0b"></i>model</span><span class="sep">·</span><span>hackernews</span><span class="sep">·</span><span>10 saat önce</span><span class="sep">·</span><span>1107 oy</span></div><div class="foot"><div class="marks"><button data-mark="yes">✓ faydalı</button><button data-mark="no">✗ değil</button></div><details class="parts"><summary>9.11</summary><table><tr><td>corroboration</td><td>+0.00</td></tr><tr><td>kaynak</td><td>+1.50</td></tr><tr><td>eksen</td><td>+2.86</td></tr><tr><td>sinyal</td><td>+1.24</td></tr><tr><td>tazelik</td><td>+1.01</td></tr><tr><td>capraz_kaynak</td><td>+0.00</td></tr><tr><td>gurultu_cezasi</td><td>+0.00</td></tr><tr><td>hype</td><td>+2.50</td></tr></table></details></div></article><article class="" data-key="be835b5339303a24" data-axes="infra,model,people" data-hay="anthropic suspended us in the busiest week of the year hackernews infra model people" data-url="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/" data-title="Anthropic suspended us in the busiest week of the year" data-source="hackernews" data-embed="0" data-extract=""><h2><a href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/" target="_blank" rel="noopener">Anthropic suspended us in the busiest week of the year</a></h2><div class="meta"><span class="rise">↑ yükselişte</span><span class="rise-why">38 oy/saat</span><span class="ax"><i style="background:#64748b"></i>araç</span><span class="ax"><i style="background:#f59e0b"></i>model</span><span class="ax"><i style="background:#f97316"></i>şirket</span><span class="sep">·</span><span>hackernews</span><span class="sep">·</span><span>12 saat önce</span><span class="sep">·</span><span>453 oy</span></div><div class="foot"><div class="marks"><button data-mark="yes">✓ faydalı</button><button data-mark="no">✗ değil</button></div><details class="parts"><summary>6.62</summary><table><tr><td>corroboration</td><td>+0.00</td></tr><tr><td>kaynak</td><td>+1.50</td></tr><tr><td>eksen</td><td>+1.43</td></tr><tr><td>sinyal</td><td>+1.08</td></tr><tr><td>tazelik</td><td>+0.94</td></tr><tr><td>capraz_kaynak</td><td>+0.00</td></tr><tr><td>gurultu_cezasi</td><td>+0.00</td></tr><tr><td>hype</td><td>+1.67</td></tr></table></details></div></article><article class="" data-key="6e83d3e6b33cc39c" data-axes="infra,model" data-hay="agentdog2: an efficient alignment framework for emergent risk in long-horizon agent tasks hf-papers infra model" data-url="https://huggingface.co/papers/2611.41434" data-title="AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks" data-source="hf-papers" data-embed="0" data-extract="Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation attack methods, which frequently occur in long-horizon agent tasks. To identify these risks more…"><h2><a href="https://huggingface.co/papers/2611.41434" target="_blank" rel="noopener">AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks</a></h2><div class="meta"><span class="ax"><i style="background:#64748b"></i>araç</span><span class="ax"><i style="background:#f59e0b"></i>model</span><span class="sep">·</span><span>hf-papers</span><span class="sep">·</span><span>2 gün önce</span><span class="sep">·</span><span>44 oy</span></div><p class="sum">Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation attack methods, which frequently occur in long-horizon agent tasks. To identify these risks more…</p><div class="foot"><div class="marks"><button data-mark="yes">✓ faydalı</button><button data-mark="no">✗ değil</button></div><details class="parts"><summary>6.57</summary><table><tr><td>corroboration</td><td>+0.00</td></tr><tr><td>kaynak</td><td>+2.00</td></tr><tr><td>eksen</td><td>+3.35</td></tr><tr><td>sinyal</td><td>+0.67</td></tr><tr><td>tazelik</td><td>+0.21</td></tr><tr><td>capraz_kaynak</td><td>+0.00</td></tr><tr><td>gurultu_cezasi</td><td>+0.00</td></tr><tr><td>hype</td><td>+0.33</td></tr></table></details></div></article><article class="" data-key="d0c404cb5899e45c" data-axes="model,people" data-hay="cellgemma: predicting cell responses to help accelerate cancer research deepmind model people" data-url="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/" data-title="CellGemma: Predicting cell responses to help accelerate cancer research" data-source="deepmind" data-embed="1" data-extract=""><h2><a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/" target="_blank" rel="noopener">CellGemma: Predicting cell responses to help accelerate cancer research</a></h2><div class="meta"><span class="ax"><i style="background:#f59e0b"></i>model</span><span class="ax"><i style="background:#f97316"></i>şirket</span><span class="sep">·</span><span>deepmind</span><span class="sep">·</span><span>11 saat önce</span></div><div class="foot"><div class="marks"><button data-mark="yes">✓ faydalı</button><button data-mark="no">✗ değil</button></div><details class="parts"><summary>5.42</summary><table><tr><td>corroboration</td><td>+0.00</td></tr><tr><td>kaynak</td><td>+3.00</td></tr><tr><td>eksen</td><td>+1.43</td></tr><tr><td>sinyal</td><td>+0.00</td></tr><tr><td>tazelik</td><td>+0.98</td></tr><tr><td>capraz_kaynak</td><td>+0.00</td></tr><tr><td>gurultu_cezasi</td><td>+0.00</td></tr><tr><td>hype</td><td>+0.00</td></tr></table></details></div></article></section><section data-kind="brief"><h3 class="cat"><i style="background:var(--rule-strong)"></i>Kısa kısa<u>8</u></h3><ul class="brief"><li><a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/" target="_blank" rel="noopener">Accurate scientific data curation and citation verification with Google Antigravity</a> <span>· deepmind</span></li><li><a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/" target="_blank" rel="noopener">Large CSV imports in Datasette (Datasette Advent Day 1)</a> <span>· simonwillison</span></li><li><a href="https://simonwillison.net/2026/Dec/1/datasette-2/" target="_blank" rel="noopener">datasette 1.0a46</a> <span>· simonwillison</span></li><li><a href="https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/" target="_blank" rel="noopener">NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit</a> <span>· nvidia-genai</span></li><li><a href="https://openai.com/index/people-must-remain-in-control-of-the-future" target="_blank" rel="noopener">People must remain in control of the future</a> <span>· openai</span></li><li><a href="https://openai.com/business/customer-stories/smart-biz-it-dots" target="_blank" rel="noopener">Smart Biz iT builds a cyber coach for small businesses with dots</a> <span>· openai</span></li><li><a href="https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/" target="_blank" rel="noopener">NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI</a> <span>· nvidia-genai</span></li><li><a href="https://huggingface.co/papers/2611.41846" target="_blank" rel="noopener">Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation</a> <span>· hf-papers</span></li></ul></section></main>
+<div id="flat" hidden></div>
+<div class="empty" id="empty" hidden>Eşleşen madde yok.</div>
+
+<footer>
+  <nav><b>2 Aralık 2026</b> <a href="2026-12-01.html">1 Aralık 2026</a> <a href="2026-11-30.html">30 Kasım 2026</a> <a href="2026-11-29.html">29 Kasım 2026</a> <a href="2026-11-28.html">28 Kasım 2026</a> <a href="2026-11-27.html">27 Kasım 2026</a> <a href="2026-11-26.html">26 Kasım 2026</a> <a href="2026-11-25.html">25 Kasım 2026</a> <a href="2026-11-24.html">24 Kasım 2026</a> <a href="2026-11-23.html">23 Kasım 2026</a></nav>
+  <div style="margin-top:10px">
+    2026-12-02 03:35 UTC · işaretler yalnız bu tarayıcıda saklanır ·
+    <a href="#" id="reset">sıfırla</a>
+  </div>
+</footer>
+
+</div>
+
+<aside class="pane" id="pane" hidden aria-label="Okuma paneli">
+  <div class="pane-bar">
+    <button id="pane-close" title="Kapat (Esc)" aria-label="Kapat">✕</button>
+    <div class="who"><b id="pane-title"></b><span id="pane-source"></span></div>
+    <div class="marks" id="pane-marks">
+      <button data-mark="yes">✓</button><button data-mark="no">✗</button>
+    </div>
+    <button id="pane-prev" title="Önceki (←)" aria-label="Önceki">‹</button>
+    <button id="pane-next" title="Sonraki (→)" aria-label="Sonraki">›</button>
+    <a class="btn" id="pane-open" href="#" target="_blank" rel="noopener" title="Yeni sekmede aç">↗</a>
+  </div>
+  <div class="pane-body" id="pane-body"></div>
+</aside>
+
+</div>
+
+<script>
+const AXIS_COLOR = {"image": "#a855f7", "video": "#ec4899", "game": "#22c55e", "threed": "#0ea5e9", "model": "#f59e0b", "infra": "#64748b", "people": "#f97316"};
+const AXIS_SHORT = {"image": "görsel", "video": "video", "game": "oyun", "threed": "3D", "model": "model", "infra": "araç", "people": "şirket"};
+
+const store = {
+  read() { try { return JSON.parse(localStorage.getItem("radar.marks") || "{}"); } catch (e) { return {}; } },
+  write(v) { try { localStorage.setItem("radar.marks", JSON.stringify(v)); } catch (e) {} }
+};
+
+function renderPrecision() {
+  const vals = Object.values(store.read());
+  const el = document.getElementById("precision");
+  if (!vals.length) { el.textContent = ""; return; }
+  const yes = vals.filter(v => v === "yes").length;
+  el.innerHTML = "faydalı <b>%" + Math.round(100 * yes / vals.length) + "</b> (" + yes + "/" + vals.length + ")";
+}
+
+function wireMarks(root) {
+  const marks = store.read();
+  root.querySelectorAll("article").forEach(card => {
+    const key = card.dataset.key;
+    if (marks[key] === "no") card.classList.add("no");
+    card.querySelectorAll(".marks button").forEach(btn => {
+      btn.setAttribute("aria-pressed", String(marks[key] === btn.dataset.mark));
+      btn.onclick = () => {
+        const m = store.read();
+        const val = btn.dataset.mark;
+        if (m[key] === val) { delete m[key]; } else { m[key] = val; }
+        store.write(m);
+        card.classList.toggle("no", m[key] === "no");
+        card.querySelectorAll(".marks button").forEach(b =>
+          b.setAttribute("aria-pressed", String(m[key] === b.dataset.mark)));
+        renderPrecision();
+      };
+    });
+  });
+}
+
+let archive = null;
+async function loadArchive() {
+  if (!archive) {
+    try { archive = await (await fetch("../data/index.json")).json(); }
+    catch (e) { archive = { items: [] }; }
+  }
+  return archive;
+}
+
+function flatRow(it) {
+  const ax = (it.axes || []).slice(0, 2).map(a =>
+    '<span class="ax"><i style="background:' + (AXIS_COLOR[a] || "#64748b") + '"></i>' +
+    (AXIS_SHORT[a] || a) + "</span>").join("");
+  return '<article data-key="' + it.key + '">' +
+    '<h2><a href="' + it.url + '" target="_blank" rel="noopener">' + it.title + "</a></h2>" +
+    '<div class="meta">' + ax + '<span class="sep">·</span><span>' + it.source +
+    '</span><span class="sep">·</span><span>' + (it.date || "") + "</span></div>" +
+    '<div class="foot"><div class="marks">' +
+    '<button data-mark="yes">✓ faydalı</button><button data-mark="no">✗ değil</button>' +
+    "</div></div></article>";
+}
+
+async function applyFilter() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const axis = document.getElementById("axis").value;
+  const scope = document.getElementById("scope").value;
+  const content = document.getElementById("content");
+  const flat = document.getElementById("flat");
+  const empty = document.getElementById("empty");
+
+  if (scope === "all") {
+    const data = await loadArchive();
+    const rows = data.items.filter(it =>
+      (!q || (it.title + " " + it.source + " " + (it.axes || []).join(" ")).toLowerCase().includes(q)) &&
+      (!axis || (it.axes || []).includes(axis)));
+    content.hidden = true;
+    flat.hidden = false;
+    flat.innerHTML = rows.slice(0, 200).map(flatRow).join("");
+    wireMarks(flat);
+    empty.hidden = rows.length > 0;
+    return;
+  }
+
+  flat.hidden = true;
+  content.hidden = false;
+  let shown = 0;
+  content.querySelectorAll("article").forEach(card => {
+    const ok = (!q || (card.dataset.hay || "").includes(q)) &&
+               (!axis || (card.dataset.axes || "").split(",").includes(axis));
+    card.classList.toggle("hidden", !ok);
+    if (ok) shown++;
+  });
+  // Tüm maddeleri gizlenen bölüm başlığı ortada kalmasın.
+  content.querySelectorAll("section").forEach(sec => {
+    const live = sec.querySelectorAll("article:not(.hidden)").length;
+    const briefHit = !q && !axis;
+    sec.hidden = sec.dataset.kind === "brief" ? !briefHit : live === 0;
+  });
+  empty.hidden = shown > 0;
+}
+
+["q", "axis", "scope"].forEach(id =>
+  document.getElementById(id).addEventListener(id === "q" ? "input" : "change", applyFilter));
+
+document.getElementById("reset").addEventListener("click", e => {
+  e.preventDefault();
+  store.write({});
+  document.querySelectorAll("article").forEach(c => c.classList.remove("no"));
+  document.querySelectorAll(".marks button").forEach(b => b.setAttribute("aria-pressed", "false"));
+  renderPrecision();
+});
+
+// --- yan panel -------------------------------------------------------------
+const shell = document.getElementById("shell");
+const pane = document.getElementById("pane");
+const paneBody = document.getElementById("pane-body");
+let current = null;
+
+function paneList() {
+  const flat = document.getElementById("flat");
+  const root = flat.hidden ? document.getElementById("content") : flat;
+  return [...root.querySelectorAll("article")].filter(a => !a.classList.contains("hidden"));
+}
+
+function esc(t) {
+  const d = document.createElement("div"); d.textContent = t || ""; return d.innerHTML;
+}
+
+function paneMarkup(card) {
+  const url = card.dataset.url;
+  if (card.dataset.embed === "1") {
+    return '<iframe src="' + esc(url) + '" title="' + esc(card.dataset.title) +
+      '" referrerpolicy="no-referrer" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>';
+  }
+  return '<div class="preview">' +
+    "<h2>" + esc(card.dataset.title) + "</h2>" +
+    '<div class="pmeta">' + esc(card.dataset.source) + "</div>" +
+    (card.dataset.extract ? "<p>" + esc(card.dataset.extract) + "</p>" : "") +
+    '<a class="go" href="' + esc(url) + '" target="_blank" rel="noopener">Sitede aç ↗</a>' +
+    '<div class="note">Bu kaynak, sayfasının başka bir sitede gömülmesine izin vermiyor ' +
+    "(X-Frame-Options), bu yüzden burada tam metin gösterilemiyor.</div></div>";
+}
+
+function syncPaneMarks(key) {
+  const marks = store.read();
+  document.querySelectorAll("#pane-marks button").forEach(b =>
+    b.setAttribute("aria-pressed", String(marks[key] === b.dataset.mark)));
+}
+
+function openPane(card) {
+  current = card;
+  document.querySelectorAll("article.active").forEach(a => a.classList.remove("active"));
+  card.classList.add("active");
+
+  document.getElementById("pane-title").textContent = card.dataset.title;
+  document.getElementById("pane-source").textContent =
+    card.dataset.source + (card.dataset.embed === "1" ? "" : " · önizleme");
+  document.getElementById("pane-open").href = card.dataset.url;
+  paneBody.innerHTML = paneMarkup(card);
+  paneBody.scrollTop = 0;
+  syncPaneMarks(card.dataset.key);
+
+  const list = paneList();
+  const at = list.indexOf(card);
+  document.getElementById("pane-prev").disabled = at <= 0;
+  document.getElementById("pane-next").disabled = at < 0 || at >= list.length - 1;
+
+  pane.hidden = false;
+  requestAnimationFrame(() => shell.classList.add("open"));
+}
+
+function closePane() {
+  shell.classList.remove("open");
+  document.querySelectorAll("article.active").forEach(a => a.classList.remove("active"));
+  current = null;
+  setTimeout(() => {
+    if (!shell.classList.contains("open")) { pane.hidden = true; paneBody.innerHTML = ""; }
+  }, 420);
+}
+
+function step(delta) {
+  if (!current) return;
+  const list = paneList();
+  const next = list[list.indexOf(current) + delta];
+  if (next) { openPane(next); next.scrollIntoView({ block: "nearest", behavior: "smooth" }); }
+}
+
+// Başlık linkleri panelde açılır; cmd/ctrl/shift/orta tık normal davranışında kalır.
+document.addEventListener("click", e => {
+  const link = e.target.closest("article h2 a");
+  if (!link || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const card = link.closest("article");
+  if (!card || !card.dataset.url) return;
+  e.preventDefault();
+  openPane(card);
+});
+
+document.getElementById("pane-close").onclick = closePane;
+document.getElementById("pane-prev").onclick = () => step(-1);
+document.getElementById("pane-next").onclick = () => step(1);
+document.querySelectorAll("#pane-marks button").forEach(btn => {
+  btn.onclick = () => {
+    if (!current) return;
+    const key = current.dataset.key;
+    const m = store.read();
+    if (m[key] === btn.dataset.mark) { delete m[key]; } else { m[key] = btn.dataset.mark; }
+    store.write(m);
+    current.classList.toggle("no", m[key] === "no");
+    current.querySelectorAll(".marks button").forEach(b =>
+      b.setAttribute("aria-pressed", String(m[key] === b.dataset.mark)));
+    syncPaneMarks(key);
+    renderPrecision();
+  };
+});
+
+document.addEventListener("keydown", e => {
+  if (!current) return;
+  if (e.key === "Escape") { closePane(); }
+  else if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
+  else if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
+});
+
+wireMarks(document);
+renderPrecision();
+</script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+[
+ {
+  "key": "25150a12eef95e93",
+  "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+  "url": "https://www.aboutamazon.com/amazon-ergo",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 9.11,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "be835b5339303a24",
+  "title": "Anthropic suspended us in the busiest week of the year",
+  "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.62,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "6e83d3e6b33cc39c",
+  "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+  "url": "https://huggingface.co/papers/2611.41434",
+  "source": "hf-papers",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 6.57,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "d0c404cb5899e45c",
+  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "source": "deepmind",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.42,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "08510f071ffd8595",
+  "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+  "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+  "source": "techcrunch-ai",
+  "axes": [
+   "threed"
+  ],
+  "score": 4.94,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "fa3a920745478f22",
+  "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+  "source": "nvidia-genai",
+  "axes": [
+   "infra",
+   "model",
+   "threed"
+  ],
+  "score": 4.86,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "a9559c8c11f0b0fc",
+  "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+  "source": "nvidia-genai",
+  "axes": [
+   "infra",
+   "model",
+   "threed"
+  ],
+  "score": 4.83,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "067227d546062395",
+  "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+  "url": "https://huggingface.co/papers/2611.41862",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.53,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "a988a461d05ddc20",
+  "title": "Valve cancels February 2027's Steam Next Fest to address delays in review and onboarding processes",
+  "url": "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
+  "source": "gamesindustry",
+  "axes": [
+   "game"
+  ],
+  "score": 3.92,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "c8a5c56a1414744a",
+  "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+  "source": "deepmind",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.41,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "7db70221ffff671c",
+  "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+  "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 5.17,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "7ae4fc5a83163c35",
+  "title": "datasette 1.0a46",
+  "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 5.14,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "375f6cbf1f7a516a",
+  "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+  "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+  "source": "nvidia-genai",
+  "axes": [
+   "infra",
+   "model",
+   "threed"
+  ],
+  "score": 4.82,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "89697d667f26244a",
+  "title": "People must remain in control of the future",
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.68,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "22c33312da930520",
+  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+  "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.68,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "a55a3fe88da09ba5",
+  "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+  "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+  "source": "nvidia-genai",
+  "axes": [
+   "infra",
+   "model",
+   "threed"
+  ],
+  "score": 4.67,
+  "date": "2026-12-02"
+ },
+ {
+  "key": "cdfa8fcfef73aa76",
+  "title": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+  "url": "https://huggingface.co/papers/2611.41846",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.53,
+  "date": "2026-12-02"
+ }
+]
