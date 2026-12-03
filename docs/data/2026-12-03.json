@@ -1,0 +1,214 @@
+[
+ {
+  "key": "4afc6b0317283b68",
+  "title": "Anthropic and OpenAI should release their secret internal models",
+  "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 9.17,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "78339a69a54d3dc0",
+  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "source": "huggingface-blog",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 7.78,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "57988473c29d468b",
+  "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+  "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.74,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "6d38279cdc5c77f8",
+  "title": "Recreating Edward Scissorhands as a Game-Ready 3D Character",
+  "url": "https://80.lv/articles/recreating-edward-scissorhands-as-a-game-ready-3d-character/",
+  "source": "80lv",
+  "axes": [
+   "game",
+   "threed"
+  ],
+  "score": 7.31,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "e994250c8d94a0af",
+  "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, D.C.",
+  "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+  "source": "nvidia-genai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 6.49,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "0f78644bf001fd92",
+  "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+  "url": "https://huggingface.co/papers/2612.01153",
+  "source": "hf-papers",
+  "axes": [
+   "image"
+  ],
+  "score": 6.36,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "534dab8a3b1755d6",
+  "title": "Diff4Diff: Differential Activation Quantization for Diffusion Transformers",
+  "url": "https://huggingface.co/papers/2611.36272",
+  "source": "hf-papers",
+  "axes": [
+   "image"
+  ],
+  "score": 6.04,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "f92885f9a2bea13f",
+  "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+  "url": "https://arxiv.org/abs/2612.02454v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "model",
+   "threed"
+  ],
+  "score": 5.87,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "ea53c9f4d9082afa",
+  "title": "The demand for frontier intelligence",
+  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.63,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "a40a2b3f110be2f5",
+  "title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "url": "https://huggingface.co/blog/voice-code-bench",
+  "source": "huggingface-blog",
+  "axes": [
+   "people"
+  ],
+  "score": 4.88,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "851d6d27f4faec73",
+  "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+  "url": "https://deepmind.google/models/gemma/cellgemma/",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 7.12,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "49d6645780fed551",
+  "title": "Objections to \"AI\"",
+  "url": "https://eugenrochko.com/robots",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.08,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "4cc3e0dbe315ff18",
+  "title": "Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers",
+  "url": "https://arxiv.org/abs/2612.02451v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 5.76,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "ddbab863240d7913",
+  "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
+  "url": "https://arxiv.org/abs/2612.02450v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed",
+   "video"
+  ],
+  "score": 5.65,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "00b6a46f3a458e77",
+  "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+  "url": "https://openai.com/business/customer-stories/leave-a-nest",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.63,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "a59e147b0007b814",
+  "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+  "url": "https://huggingface.co/papers/2612.00750",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 5.62,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "86863603ad8b8c71",
+  "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+  "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+  "source": "verge-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 5.54,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "7d9478f3b58b546e",
+  "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+  "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.49,
+  "date": "2026-12-03"
+ }
+]
