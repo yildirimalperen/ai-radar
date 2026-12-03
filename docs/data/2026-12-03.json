@@ -7,19 +7,19 @@
   "axes": [
    "model"
   ],
-  "score": 9.17,
+  "score": 8.78,
   "date": "2026-12-03"
  },
  {
-  "key": "78339a69a54d3dc0",
-  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-  "url": "https://huggingface.co/blog/allenai/molmoweb2",
-  "source": "huggingface-blog",
+  "key": "c1ba52b0a4b0f470",
+  "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+  "url": "https://huggingface.co/papers/2612.03216",
+  "source": "hf-papers",
   "axes": [
    "image",
    "model"
   ],
-  "score": 7.78,
+  "score": 7.88,
   "date": "2026-12-03"
  },
  {
@@ -32,19 +32,31 @@
    "model",
    "people"
   ],
-  "score": 7.74,
+  "score": 7.57,
   "date": "2026-12-03"
  },
  {
-  "key": "6d38279cdc5c77f8",
-  "title": "Recreating Edward Scissorhands as a Game-Ready 3D Character",
-  "url": "https://80.lv/articles/recreating-edward-scissorhands-as-a-game-ready-3d-character/",
-  "source": "80lv",
+  "key": "78339a69a54d3dc0",
+  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "source": "huggingface-blog",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 7.55,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "a2bfb0e0cfca6d5c",
+  "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+  "url": "https://huggingface.co/papers/2612.01413",
+  "source": "hf-papers",
   "axes": [
    "game",
-   "threed"
+   "model"
   ],
-  "score": 7.31,
+  "score": 7.39,
   "date": "2026-12-03"
  },
  {
@@ -56,147 +68,7 @@
    "model",
    "people"
   ],
-  "score": 6.49,
-  "date": "2026-12-03"
- },
- {
-  "key": "0f78644bf001fd92",
-  "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
-  "url": "https://huggingface.co/papers/2612.01153",
-  "source": "hf-papers",
-  "axes": [
-   "image"
-  ],
-  "score": 6.36,
-  "date": "2026-12-03"
- },
- {
-  "key": "534dab8a3b1755d6",
-  "title": "Diff4Diff: Differential Activation Quantization for Diffusion Transformers",
-  "url": "https://huggingface.co/papers/2611.36272",
-  "source": "hf-papers",
-  "axes": [
-   "image"
-  ],
-  "score": 6.04,
-  "date": "2026-12-03"
- },
- {
-  "key": "f92885f9a2bea13f",
-  "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
-  "url": "https://arxiv.org/abs/2612.02454v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "image",
-   "model",
-   "threed"
-  ],
-  "score": 5.87,
-  "date": "2026-12-03"
- },
- {
-  "key": "ea53c9f4d9082afa",
-  "title": "The demand for frontier intelligence",
-  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-  "source": "openai",
-  "axes": [
-   "model",
-   "people"
-  ],
-  "score": 5.63,
-  "date": "2026-12-03"
- },
- {
-  "key": "a40a2b3f110be2f5",
-  "title": "Voice Code Bench joins the Open ASR Leaderboard",
-  "url": "https://huggingface.co/blog/voice-code-bench",
-  "source": "huggingface-blog",
-  "axes": [
-   "people"
-  ],
-  "score": 4.88,
-  "date": "2026-12-03"
- },
- {
-  "key": "851d6d27f4faec73",
-  "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-  "url": "https://deepmind.google/models/gemma/cellgemma/",
-  "source": "hackernews",
-  "axes": [
-   "model"
-  ],
-  "score": 7.12,
-  "date": "2026-12-03"
- },
- {
-  "key": "49d6645780fed551",
-  "title": "Objections to \"AI\"",
-  "url": "https://eugenrochko.com/robots",
-  "source": "hackernews",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 6.08,
-  "date": "2026-12-03"
- },
- {
-  "key": "4cc3e0dbe315ff18",
-  "title": "Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers",
-  "url": "https://arxiv.org/abs/2612.02451v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "image",
-   "model"
-  ],
-  "score": 5.76,
-  "date": "2026-12-03"
- },
- {
-  "key": "ddbab863240d7913",
-  "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
-  "url": "https://arxiv.org/abs/2612.02450v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "threed",
-   "video"
-  ],
-  "score": 5.65,
-  "date": "2026-12-03"
- },
- {
-  "key": "00b6a46f3a458e77",
-  "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-  "url": "https://openai.com/business/customer-stories/leave-a-nest",
-  "source": "openai",
-  "axes": [
-   "model",
-   "people"
-  ],
-  "score": 5.63,
-  "date": "2026-12-03"
- },
- {
-  "key": "a59e147b0007b814",
-  "title": "Agentic Group Evolution For Frontier Scientific Discovery",
-  "url": "https://huggingface.co/papers/2612.00750",
-  "source": "hf-papers",
-  "axes": [
-   "model"
-  ],
-  "score": 5.62,
-  "date": "2026-12-03"
- },
- {
-  "key": "86863603ad8b8c71",
-  "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-  "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-  "source": "verge-ai",
-  "axes": [
-   "model"
-  ],
-  "score": 5.54,
+  "score": 6.22,
   "date": "2026-12-03"
  },
  {
@@ -209,6 +81,132 @@
    "people"
   ],
   "score": 5.49,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "55bcf70a4a7ce26a",
+  "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+  "url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+  "source": "marktechpost",
+  "axes": [
+   "image"
+  ],
+  "score": 5.36,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "9bfe2daf421114e2",
+  "title": "LoP3R: Long Sequence Panoramic 3D Reconstruction",
+  "url": "https://arxiv.org/abs/2612.04356v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed"
+  ],
+  "score": 5.2,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "a40a2b3f110be2f5",
+  "title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "url": "https://huggingface.co/blog/voice-code-bench",
+  "source": "huggingface-blog",
+  "axes": [
+   "people"
+  ],
+  "score": 4.74,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "3451d69f1922f615",
+  "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+  "url": "https://huggingface.co/papers/2612.04349",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 7.58,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "2a9ab2a164330bc9",
+  "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+  "url": "https://huggingface.co/papers/2612.04359",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 7.44,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "851d6d27f4faec73",
+  "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+  "url": "https://deepmind.google/models/gemma/cellgemma/",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 7.07,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "49d6645780fed551",
+  "title": "Objections to \"AI\"",
+  "url": "https://eugenrochko.com/robots",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.85,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "ea53c9f4d9082afa",
+  "title": "The demand for frontier intelligence",
+  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.36,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "00b6a46f3a458e77",
+  "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+  "url": "https://openai.com/business/customer-stories/leave-a-nest",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.36,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "86863603ad8b8c71",
+  "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+  "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+  "source": "verge-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 5.28,
+  "date": "2026-12-03"
+ },
+ {
+  "key": "b5328d2e9c7aec23",
+  "title": "Rover: Interaction-Preserving Video Reshooting",
+  "url": "https://arxiv.org/abs/2612.04354v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 5.2,
   "date": "2026-12-03"
  }
 ]
