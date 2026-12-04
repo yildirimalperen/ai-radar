@@ -1,18 +1,5 @@
 [
  {
-  "key": "9e80285a3df9e066",
-  "title": "Joint statement on transition to post-quantum cryptography",
-  "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-  "source": "openai",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 9.55,
-  "date": "2026-12-04"
- },
- {
   "key": "adf703e190212532",
   "title": "Prelude 9B open European model",
   "url": "https://openeurollm.eu/blog/prelude-announcement",
@@ -20,134 +7,32 @@
   "axes": [
    "model"
   ],
-  "score": 9.06,
+  "score": 8.52,
   "date": "2026-12-04"
  },
  {
-  "key": "1d66d1e6fe334660",
-  "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-  "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "key": "1187a91130329e9f",
+  "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+  "url": "https://huggingface.co/papers/2612.05524",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "video"
+  ],
+  "score": 7.64,
+  "date": "2026-12-04"
+ },
+ {
+  "key": "06f3de5c60f0d02f",
+  "title": "I quit big tech to build with AI",
+  "url": "https://drawsolve.com/blog/building-with-ai",
   "source": "hackernews",
   "axes": [
-   "model"
-  ],
-  "score": 7.74,
-  "date": "2026-12-04"
- },
- {
-  "key": "04e668707300ad68",
-  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-  "url": "https://huggingface.co/blog/allenai/molmo3",
-  "source": "huggingface-blog",
-  "axes": [
+   "infra",
    "model",
-   "threed"
+   "people"
   ],
-  "score": 7.47,
-  "date": "2026-12-04"
- },
- {
-  "key": "69a84ce32709de1c",
-  "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-  "url": "https://huggingface.co/papers/2612.04362",
-  "source": "hf-papers",
-  "axes": [
-   "model"
-  ],
-  "score": 7.47,
-  "date": "2026-12-04"
- },
- {
-  "key": "7142ae73af320839",
-  "title": "Native Autoregressive Few-step Video Diffusion Model",
-  "url": "https://huggingface.co/papers/2612.04334",
-  "source": "hf-papers",
-  "axes": [
-   "image",
-   "model",
-   "video"
-  ],
-  "score": 7.26,
-  "date": "2026-12-04"
- },
- {
-  "key": "feb6e7a6cc411ad3",
-  "title": "Steam's Discoverability Crisis: Over 80% of New Releases Never Pass 10 Concurrent Players",
-  "url": "https://80.lv/articles/steam-discoverability-crisis-over-80-of-new-releases-never-pass-10-concurrent-players/",
-  "source": "80lv",
-  "axes": [
-   "game"
-  ],
-  "score": 6.75,
-  "date": "2026-12-04"
- },
- {
-  "key": "f003fb3e17c2e6fa",
-  "title": "Unity and Google Play launch free game developer training in Nigeria, South Africa, and Kenya",
-  "url": "https://unity.com/blog/google-play-unity-program",
-  "source": "unity",
-  "axes": [
-   "game",
-   "model"
-  ],
-  "score": 6.3,
-  "date": "2026-12-04"
- },
- {
-  "key": "75618f768915da4f",
-  "title": "Early Animation & Rigging Test For Stitch In Disney's Lilo & Scratch",
-  "url": "https://80.lv/articles/early-animation-rigging-test-for-stitch-in-disney-s-lilo-scratch/",
-  "source": "80lv",
-  "axes": [
-   "threed"
-  ],
-  "score": 6.18,
-  "date": "2026-12-04"
- },
- {
-  "key": "65ff9d3d02f7ea72",
-  "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-  "url": "https://arxiv.org/abs/2612.05524v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "image",
-   "video"
-  ],
-  "score": 6.18,
-  "date": "2026-12-04"
- },
- {
-  "key": "878602642729bafc",
-  "title": "Does AI cloning mean the end of simple games? | Opinion",
-  "url": "https://www.gamesindustry.biz/does-ai-cloning-mean-the-end-of-simple-games-opinion",
-  "source": "gamesindustry",
-  "axes": [
-   "game"
-  ],
-  "score": 5.33,
-  "date": "2026-12-04"
- },
- {
-  "key": "becec72129440058",
-  "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-  "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-  "source": "verge-ai",
-  "axes": [
-   "game"
-  ],
-  "score": 5.05,
-  "date": "2026-12-04"
- },
- {
-  "key": "4f5c7bdeb48f29ba",
-  "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
-  "url": "https://huggingface.co/papers/2612.02018",
-  "source": "hf-papers",
-  "axes": [
-   "threed",
-   "video"
-  ],
-  "score": 7.05,
+  "score": 7.46,
   "date": "2026-12-04"
  },
  {
@@ -159,67 +44,148 @@
    "infra",
    "model"
   ],
-  "score": 6.88,
+  "score": 6.54,
   "date": "2026-12-04"
  },
  {
-  "key": "1931d8ed43187c48",
-  "title": "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation",
-  "url": "https://huggingface.co/papers/2612.00098",
+  "key": "feb6e7a6cc411ad3",
+  "title": "Steam's Discoverability Crisis: Over 80% of New Releases Never Pass 10 Concurrent Players",
+  "url": "https://80.lv/articles/steam-discoverability-crisis-over-80-of-new-releases-never-pass-10-concurrent-players/",
+  "source": "80lv",
+  "axes": [
+   "game"
+  ],
+  "score": 6.34,
+  "date": "2026-12-04"
+ },
+ {
+  "key": "f003fb3e17c2e6fa",
+  "title": "Unity and Google Play launch free game developer training in Nigeria, South Africa, and Kenya",
+  "url": "https://unity.com/blog/google-play-unity-program",
+  "source": "unity",
+  "axes": [
+   "game",
+   "model"
+  ],
+  "score": 6.11,
+  "date": "2026-12-04"
+ },
+ {
+  "key": "28bef4eb6efefab4",
+  "title": "Diffusion-Based View Synthesis Revisited",
+  "url": "https://arxiv.org/abs/2612.06207v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "image",
+   "video"
+  ],
+  "score": 6.04,
+  "date": "2026-12-04"
+ },
+ {
+  "key": "607b9244240b4118",
+  "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+  "url": "https://arxiv.org/abs/2612.06318v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 5.95,
+  "date": "2026-12-04"
+ },
+ {
+  "key": "07ed8d5877d713fd",
+  "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
+  "url": "https://arxiv.org/abs/2612.06320v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed",
+   "video"
+  ],
+  "score": 5.83,
+  "date": "2026-12-04"
+ },
+ {
+  "key": "84a2f711fc2ee380",
+  "title": "Steam's slop problem won't be solved by an algorithm | Opinion",
+  "url": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
+  "source": "gamesindustry",
+  "axes": [
+   "game"
+  ],
+  "score": 5.74,
+  "date": "2026-12-04"
+ },
+ {
+  "key": "7ec57e79f109bf87",
+  "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+  "url": "https://huggingface.co/papers/2612.06137",
   "source": "hf-papers",
   "axes": [
-   "model",
-   "video"
+   "infra"
   ],
-  "score": 6.59,
+  "score": 5.16,
   "date": "2026-12-04"
  },
  {
-  "key": "cbf105370f8ffc9b",
-  "title": "ContiStyle3D: Continuous Reference-Guided 3D Stylization with Texture-Color Control",
-  "url": "https://arxiv.org/abs/2612.05511v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "image",
-   "threed"
-  ],
-  "score": 6.17,
-  "date": "2026-12-04"
- },
- {
-  "key": "0091e57c0e64f9e1",
-  "title": "SARe++: Appearance-Aware 3D Fragment Reassembly with Online Diffusion Reinforcement",
-  "url": "https://arxiv.org/abs/2612.05199v1",
-  "source": "arxiv-gr",
-  "axes": [
-   "image",
-   "threed"
-  ],
-  "score": 6.08,
-  "date": "2026-12-04"
- },
- {
-  "key": "10c740097f20f222",
-  "title": "Wayfarer: Expanding Explorable 3D Worlds via Consistency-Driven Image Generation",
-  "url": "https://arxiv.org/abs/2612.04915v1",
-  "source": "arxiv-gr",
-  "axes": [
-   "image",
-   "threed"
-  ],
-  "score": 5.98,
-  "date": "2026-12-04"
- },
- {
-  "key": "16b0a4ebcbfac563",
-  "title": "Constrained Search Spaces for Cost-Efficient Video Understanding Harnesses",
-  "url": "https://arxiv.org/abs/2612.05546v1",
-  "source": "arxiv-cv",
+  "key": "51f49b052b69b870",
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "url": "https://openai.com/business/customer-stories/intuit",
+  "source": "openai",
   "axes": [
    "model",
+   "people"
+  ],
+  "score": 5.03,
+  "date": "2026-12-04"
+ },
+ {
+  "key": "748da6de021a264d",
+  "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+  "url": "https://huggingface.co/papers/2612.05163",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 7.56,
+  "date": "2026-12-04"
+ },
+ {
+  "key": "1d66d1e6fe334660",
+  "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+  "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 7.33,
+  "date": "2026-12-04"
+ },
+ {
+  "key": "a0fad1581f2725f2",
+  "title": "Agentic Geometric Perception",
+  "url": "https://huggingface.co/papers/2612.06322",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
    "video"
   ],
-  "score": 5.86,
+  "score": 6.53,
+  "date": "2026-12-04"
+ },
+ {
+  "key": "b4ec064c69e206f1",
+  "title": "Data is king: What energy & offshore leaders are saying about AI-driven opportunities in real-time 3D simulation",
+  "url": "https://unity.com/blog/unity-u-day-houston-energy-digital-twins-ai",
+  "source": "unity",
+  "axes": [
+   "threed"
+  ],
+  "score": 5.64,
   "date": "2026-12-04"
  },
  {
@@ -232,7 +198,40 @@
    "model",
    "people"
   ],
-  "score": 5.79,
+  "score": 5.47,
+  "date": "2026-12-04"
+ },
+ {
+  "key": "72a8cccde7683448",
+  "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
+  "url": "https://arxiv.org/abs/2612.06315v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image"
+  ],
+  "score": 5.23,
+  "date": "2026-12-04"
+ },
+ {
+  "key": "b11933c2cb3e2206",
+  "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+  "url": "https://arxiv.org/abs/2612.06302v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "image"
+  ],
+  "score": 5.23,
+  "date": "2026-12-04"
+ },
+ {
+  "key": "b6f57726adf155ab",
+  "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+  "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+  "source": "verge-ai",
+  "axes": [
+   "video"
+  ],
+  "score": 5.05,
   "date": "2026-12-04"
  }
 ]
