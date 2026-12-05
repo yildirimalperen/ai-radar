@@ -1,17 +1,5 @@
 [
  {
-  "key": "12223a6dae4e5771",
-  "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
-  "url": "https://huggingface.co/papers/2612.02332",
-  "source": "hf-papers",
-  "axes": [
-   "game",
-   "model"
-  ],
-  "score": 8.01,
-  "date": "2026-12-05"
- },
- {
   "key": "0cf29ac4b0a4b674",
   "title": "My OpenAI Dot made a discovery without me asking",
   "url": "https://echo.ls/dots-cwc/",
@@ -21,7 +9,40 @@
    "model",
    "people"
   ],
-  "score": 7.56,
+  "score": 7.44,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "bc66a04af4863873",
+  "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+  "url": "https://huggingface.co/papers/2612.06310",
+  "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 6.25,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "3d7fa02e431cbb1f",
+  "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+  "url": "https://huggingface.co/papers/2612.05501",
+  "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 6.0,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "193f5429ddb333dc",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "source": "huggingface-blog",
+  "axes": [
+   "model"
+  ],
+  "score": 5.98,
   "date": "2026-12-05"
  },
  {
@@ -34,29 +55,7 @@
    "model",
    "people"
   ],
-  "score": 7.05,
-  "date": "2026-12-05"
- },
- {
-  "key": "bc66a04af4863873",
-  "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-  "url": "https://huggingface.co/papers/2612.06310",
-  "source": "hf-papers",
-  "axes": [
-   "video"
-  ],
-  "score": 6.26,
-  "date": "2026-12-05"
- },
- {
-  "key": "193f5429ddb333dc",
-  "title": "Ash: a leading Physical AI model built for the edge",
-  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-  "source": "huggingface-blog",
-  "axes": [
-   "model"
-  ],
-  "score": 6.09,
+  "score": 5.89,
   "date": "2026-12-05"
  },
  {
@@ -68,7 +67,7 @@
    "model",
    "people"
   ],
-  "score": 5.18,
+  "score": 5.06,
   "date": "2026-12-05"
  },
  {
@@ -79,20 +78,7 @@
   "axes": [
    "people"
   ],
-  "score": 1.44,
-  "date": "2026-12-05"
- },
- {
-  "key": "06f3de5c60f0d02f",
-  "title": "I quit big tech to build with AI",
-  "url": "https://drawsolve.com/blog/building-with-ai",
-  "source": "hackernews",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 6.61,
+  "score": 1.35,
   "date": "2026-12-05"
  },
  {
@@ -105,18 +91,7 @@
    "model",
    "people"
   ],
-  "score": 6.36,
-  "date": "2026-12-05"
- },
- {
-  "key": "3d7fa02e431cbb1f",
-  "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
-  "url": "https://huggingface.co/papers/2612.05501",
-  "source": "hf-papers",
-  "axes": [
-   "video"
-  ],
-  "score": 6.02,
+  "score": 5.61,
   "date": "2026-12-05"
  },
  {
@@ -127,31 +102,20 @@
   "axes": [
    "model"
   ],
-  "score": 5.41,
+  "score": 5.42,
   "date": "2026-12-05"
  },
  {
-  "key": "46f147c27d9702e5",
-  "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-  "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
-  "source": "simonwillison",
+  "key": "837e9ef9c4a418e3",
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "url": "https://an.dywa.ng/ecc.html",
+  "source": "hackernews",
   "axes": [
    "infra",
-   "model"
+   "model",
+   "people"
   ],
-  "score": 4.9,
-  "date": "2026-12-05"
- },
- {
-  "key": "58beb9b9f5b704a9",
-  "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-  "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-  "source": "simonwillison",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.89,
+  "score": 5.15,
   "date": "2026-12-05"
  },
  {
@@ -163,7 +127,31 @@
    "model",
    "people"
   ],
-  "score": 4.87,
+  "score": 4.8,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "46f147c27d9702e5",
+  "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+  "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.75,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "58beb9b9f5b704a9",
+  "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+  "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.74,
   "date": "2026-12-05"
  },
  {
@@ -175,7 +163,21 @@
    "model",
    "people"
   ],
-  "score": 4.72,
+  "score": 4.68,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "d38ff49f300fafff",
+  "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+  "url": "https://huggingface.co/papers/2612.05986",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.6,
   "date": "2026-12-05"
  }
 ]
