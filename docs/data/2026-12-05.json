@@ -1,0 +1,181 @@
+[
+ {
+  "key": "12223a6dae4e5771",
+  "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+  "url": "https://huggingface.co/papers/2612.02332",
+  "source": "hf-papers",
+  "axes": [
+   "game",
+   "model"
+  ],
+  "score": 8.01,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "0cf29ac4b0a4b674",
+  "title": "My OpenAI Dot made a discovery without me asking",
+  "url": "https://echo.ls/dots-cwc/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.56,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "c59e74ddc8ae4da2",
+  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.05,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "bc66a04af4863873",
+  "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+  "url": "https://huggingface.co/papers/2612.06310",
+  "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 6.26,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "193f5429ddb333dc",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "source": "huggingface-blog",
+  "axes": [
+   "model"
+  ],
+  "score": 6.09,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "ba55e607cd51671b",
+  "title": "Expanding AI access for California’s public servants",
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.18,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "b7065996e4276af2",
+  "title": "Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO",
+  "url": "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
+  "source": "gamesindustry",
+  "axes": [
+   "people"
+  ],
+  "score": 1.44,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "06f3de5c60f0d02f",
+  "title": "I quit big tech to build with AI",
+  "url": "https://drawsolve.com/blog/building-with-ai",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.61,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "c36e90e127778402",
+  "title": "Intellectual Debt After Generative AI",
+  "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.36,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "3d7fa02e431cbb1f",
+  "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+  "url": "https://huggingface.co/papers/2612.05501",
+  "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 6.02,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "669e4d527d6adbbf",
+  "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+  "url": "https://huggingface.co/papers/2611.41408",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 5.41,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "46f147c27d9702e5",
+  "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+  "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.9,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "58beb9b9f5b704a9",
+  "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+  "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.89,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "61c5909c251f7b6e",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.87,
+  "date": "2026-12-05"
+ },
+ {
+  "key": "857f59ac0f3cbe7a",
+  "title": "How we measure alignment",
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.72,
+  "date": "2026-12-05"
+ }
+]
