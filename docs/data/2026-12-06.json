@@ -9,7 +9,7 @@
    "model",
    "people"
   ],
-  "score": 9.97,
+  "score": 9.88,
   "date": "2026-12-06"
  },
  {
@@ -20,7 +20,7 @@
   "axes": [
    "model"
   ],
-  "score": 8.88,
+  "score": 8.76,
   "date": "2026-12-06"
  },
  {
@@ -31,7 +31,7 @@
   "axes": [
    "model"
   ],
-  "score": 8.03,
+  "score": 7.91,
   "date": "2026-12-06"
  },
  {
@@ -42,7 +42,7 @@
   "axes": [
    "model"
   ],
-  "score": 6.34,
+  "score": 6.18,
   "date": "2026-12-06"
  },
  {
@@ -53,7 +53,7 @@
   "axes": [
    "people"
   ],
-  "score": 1.12,
+  "score": 1.07,
   "date": "2026-12-06"
  },
  {
@@ -66,20 +66,7 @@
    "model",
    "people"
   ],
-  "score": 7.01,
-  "date": "2026-12-06"
- },
- {
-  "key": "0cf29ac4b0a4b674",
-  "title": "My OpenAI Dot made a discovery without me asking",
-  "url": "https://echo.ls/dots-cwc/",
-  "source": "hackernews",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 6.53,
+  "score": 6.66,
   "date": "2026-12-06"
  },
  {
@@ -90,7 +77,7 @@
   "axes": [
    "model"
   ],
-  "score": 6.32,
+  "score": 6.16,
   "date": "2026-12-06"
  },
  {
@@ -102,18 +89,7 @@
    "model",
    "people"
   ],
-  "score": 4.55,
-  "date": "2026-12-06"
- },
- {
-  "key": "b8381e6208e1d3f2",
-  "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
-  "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
-  "source": "marktechpost",
-  "axes": [
-   "model"
-  ],
-  "score": 4.5,
+  "score": 4.53,
   "date": "2026-12-06"
  },
  {
@@ -153,7 +129,29 @@
    "threed",
    "video"
   ],
-  "score": 4.37,
+  "score": 4.36,
+  "date": "2026-12-06"
+ },
+ {
+  "key": "b8381e6208e1d3f2",
+  "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+  "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+  "source": "marktechpost",
+  "axes": [
+   "model"
+  ],
+  "score": 4.31,
+  "date": "2026-12-06"
+ },
+ {
+  "key": "a623c1c45115093f",
+  "title": "\"They're making entertainment in a factory, not a studio\" – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model",
+  "url": "https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model",
+  "source": "gamesindustry",
+  "axes": [
+   "model"
+  ],
+  "score": 4.15,
   "date": "2026-12-06"
  }
 ]
