@@ -1,0 +1,159 @@
+[
+ {
+  "key": "31d91ed8974ed1c8",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "source": "openai",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 9.97,
+  "date": "2026-12-06"
+ },
+ {
+  "key": "8073b1df029786ec",
+  "title": "The bitter lesson for agent memory",
+  "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 8.88,
+  "date": "2026-12-06"
+ },
+ {
+  "key": "18904c4e72f7eda5",
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "url": "https://mistral.ai/products/vibe/",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 8.03,
+  "date": "2026-12-06"
+ },
+ {
+  "key": "b5ecedb0f471679d",
+  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+  "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+  "source": "simonwillison",
+  "axes": [
+   "model"
+  ],
+  "score": 6.34,
+  "date": "2026-12-06"
+ },
+ {
+  "key": "b7065996e4276af2",
+  "title": "Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO",
+  "url": "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
+  "source": "gamesindustry",
+  "axes": [
+   "people"
+  ],
+  "score": 1.12,
+  "date": "2026-12-06"
+ },
+ {
+  "key": "236804a84af73804",
+  "title": "Anthropic is not living up to its ideals",
+  "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.01,
+  "date": "2026-12-06"
+ },
+ {
+  "key": "0cf29ac4b0a4b674",
+  "title": "My OpenAI Dot made a discovery without me asking",
+  "url": "https://echo.ls/dots-cwc/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.53,
+  "date": "2026-12-06"
+ },
+ {
+  "key": "936da1af5181e300",
+  "title": "datasette-llm 0.2a0",
+  "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+  "source": "simonwillison",
+  "axes": [
+   "model"
+  ],
+  "score": 6.32,
+  "date": "2026-12-06"
+ },
+ {
+  "key": "42f8e9e492cf03bf",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "url": "https://openai.com/business/customer-stories/pillsbury",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.55,
+  "date": "2026-12-06"
+ },
+ {
+  "key": "b8381e6208e1d3f2",
+  "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+  "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+  "source": "marktechpost",
+  "axes": [
+   "model"
+  ],
+  "score": 4.5,
+  "date": "2026-12-06"
+ },
+ {
+  "key": "f6ff7d24b0edcc7c",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.49,
+  "date": "2026-12-06"
+ },
+ {
+  "key": "42be661e14452231",
+  "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+  "url": "https://huggingface.co/papers/2611.40817",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.43,
+  "date": "2026-12-06"
+ },
+ {
+  "key": "4f88c126909ec182",
+  "title": "Probabilistic Transformers for Generative Models",
+  "url": "https://huggingface.co/papers/2612.05810",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.37,
+  "date": "2026-12-06"
+ }
+]
