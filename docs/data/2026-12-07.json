@@ -1,0 +1,180 @@
+[
+ {
+  "key": "da97006a5e4452cf",
+  "title": "LLM UI Smells & How to Avoid Them",
+  "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+  "source": "simonwillison",
+  "axes": [
+   "model"
+  ],
+  "score": 10.62,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "b9318b10b07c18b0",
+  "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+  "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.42,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "2478d9096087f4fd",
+  "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+  "url": "https://huggingface.co/papers/2612.07628",
+  "source": "hf-papers",
+  "axes": [
+   "game",
+   "model",
+   "video"
+  ],
+  "score": 7.11,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "1ac2c168424aa10c",
+  "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+  "url": "https://chetaslua.github.io/pelican-ride/",
+  "source": "hackernews",
+  "axes": [
+   "threed"
+  ],
+  "score": 6.36,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "8ba2f9a02f800be0",
+  "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+  "url": "https://arxiv.org/abs/2612.07981v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "infra",
+   "video"
+  ],
+  "score": 4.96,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "4f3389dda7527f36",
+  "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+  "url": "https://huggingface.co/papers/2612.07395",
+  "source": "hf-papers",
+  "axes": [
+   "infra"
+  ],
+  "score": 4.9,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "9ad40b031f15f06b",
+  "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+  "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.81,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "5d2da423a8e58825",
+  "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+  "url": "https://twitter.com/game00dev/status/2129709935953076495",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.96,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "e605da38456186ac",
+  "title": "CodeV: Taming Video Generation via Agentic Coding",
+  "url": "https://huggingface.co/papers/2612.07890",
+  "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 6.14,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "c8cb0b0482826dca",
+  "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+  "url": "https://huggingface.co/papers/2612.03822",
+  "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 6.0,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "709ce87e49c31aa8",
+  "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "url": "https://openai.com/business/customer-stories/godaddy",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.49,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "c610405c84f365bb",
+  "title": "Momentic builds software tests that adapt as products change",
+  "url": "https://openai.com/business/customer-stories/momentic",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.49,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "2d99be8609be29a5",
+  "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+  "url": "https://arxiv.org/abs/2612.07976v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 4.46,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "47b95085fda7a669",
+  "title": "Human Motion Tracking with a Kinematic Parameterization of Extremal Contours",
+  "url": "https://arxiv.org/abs/2612.07108v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "video"
+  ],
+  "score": 4.42,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "fdc232f8e9eba400",
+  "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+  "url": "https://arxiv.org/abs/2612.07983v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "game",
+   "image",
+   "threed",
+   "video"
+  ],
+  "score": 4.12,
+  "date": "2026-12-07"
+ }
+]
