@@ -7,20 +7,18 @@
   "axes": [
    "model"
   ],
-  "score": 10.62,
+  "score": 10.35,
   "date": "2026-12-07"
  },
  {
-  "key": "b9318b10b07c18b0",
-  "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-  "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-  "source": "hackernews",
+  "key": "4e1a296b2aabf11c",
+  "title": "In 2026, Games Industry Loyalty Hits Record Low Amid Ongoing Layoffs",
+  "url": "https://80.lv/articles/in-2026-games-industry-loyalty-hits-record-low-amid-ongoing-layoffs/",
+  "source": "80lv",
   "axes": [
-   "infra",
-   "model",
-   "people"
+   "game"
   ],
-  "score": 7.42,
+  "score": 9.11,
   "date": "2026-12-07"
  },
  {
@@ -33,18 +31,65 @@
    "model",
    "video"
   ],
-  "score": 7.11,
+  "score": 7.12,
   "date": "2026-12-07"
  },
  {
-  "key": "1ac2c168424aa10c",
-  "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
-  "url": "https://chetaslua.github.io/pelican-ride/",
+  "key": "b9318b10b07c18b0",
+  "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+  "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
   "source": "hackernews",
   "axes": [
-   "threed"
+   "infra",
+   "model",
+   "people"
   ],
-  "score": 6.36,
+  "score": 6.12,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "408dfda0838507ba",
+  "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+  "url": "https://huggingface.co/papers/2612.06392",
+  "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 5.93,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "eada14e78d2b596d",
+  "title": "\"The games that had delays of a year usually got worse\" – industry veterans Bing Gordon and Danny Bilson on GTA 6, Saints Row, and the eternal value of game design",
+  "url": "https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually-got-worse-industry-veterans-bing-gordon-and-danny-bilson-on-gta-6-saints-row-and-the-eternal-value-of-game-design",
+  "source": "gamesindustry",
+  "axes": [
+   "game"
+  ],
+  "score": 5.79,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "3a732316047ee0fb",
+  "title": "We're rolling out a new model training control for Search Services History.",
+  "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "source": "google-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 5.42,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "618f6f1b92ea1529",
+  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "source": "google-ai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.23,
   "date": "2026-12-07"
  },
  {
@@ -56,30 +101,29 @@
    "infra",
    "video"
   ],
-  "score": 4.96,
+  "score": 4.92,
   "date": "2026-12-07"
  },
  {
-  "key": "4f3389dda7527f36",
-  "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
-  "url": "https://huggingface.co/papers/2612.07395",
-  "source": "hf-papers",
+  "key": "c7a3b2e77265b8f8",
+  "title": "Materia-UI: A Final Fantasy VII UI component library",
+  "url": "https://www.materia-ui.com/",
+  "source": "hackernews",
   "axes": [
    "infra"
   ],
-  "score": 4.9,
+  "score": 4.28,
   "date": "2026-12-07"
  },
  {
-  "key": "9ad40b031f15f06b",
-  "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-  "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-  "source": "simonwillison",
+  "key": "8d69257f1f9adc10",
+  "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+  "url": "https://huggingface.co/papers/2612.04464",
+  "source": "hf-papers",
   "axes": [
-   "infra",
    "model"
   ],
-  "score": 4.81,
+  "score": 5.92,
   "date": "2026-12-07"
  },
  {
@@ -92,29 +136,55 @@
    "model",
    "people"
   ],
-  "score": 6.96,
+  "score": 5.92,
   "date": "2026-12-07"
  },
  {
-  "key": "e605da38456186ac",
-  "title": "CodeV: Taming Video Generation via Agentic Coding",
-  "url": "https://huggingface.co/papers/2612.07890",
-  "source": "hf-papers",
+  "key": "7e62315c46c297a6",
+  "title": "NSA weighing restrictions on AI-powered cryptography work",
+  "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+  "source": "hackernews",
   "axes": [
-   "video"
+   "infra",
+   "model",
+   "people"
   ],
-  "score": 6.14,
+  "score": 5.54,
   "date": "2026-12-07"
  },
  {
-  "key": "c8cb0b0482826dca",
-  "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
-  "url": "https://huggingface.co/papers/2612.03822",
-  "source": "hf-papers",
+  "key": "50b7d3e80714f43c",
+  "title": "Harness Adapters for All, Now!",
+  "url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "source": "huggingface-blog",
   "axes": [
-   "video"
+   "infra",
+   "model"
   ],
-  "score": 6.0,
+  "score": 4.64,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "9ad40b031f15f06b",
+  "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+  "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.59,
+  "date": "2026-12-07"
+ },
+ {
+  "key": "a977505f361508df",
+  "title": "Cohere updates its open source transcription model, launches a nano version",
+  "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+  "source": "techcrunch-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 4.5,
   "date": "2026-12-07"
  },
  {
@@ -139,42 +209,6 @@
    "people"
   ],
   "score": 4.49,
-  "date": "2026-12-07"
- },
- {
-  "key": "2d99be8609be29a5",
-  "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
-  "url": "https://arxiv.org/abs/2612.07976v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "video"
-  ],
-  "score": 4.46,
-  "date": "2026-12-07"
- },
- {
-  "key": "47b95085fda7a669",
-  "title": "Human Motion Tracking with a Kinematic Parameterization of Extremal Contours",
-  "url": "https://arxiv.org/abs/2612.07108v1",
-  "source": "arxiv-gr",
-  "axes": [
-   "video"
-  ],
-  "score": 4.42,
-  "date": "2026-12-07"
- },
- {
-  "key": "fdc232f8e9eba400",
-  "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
-  "url": "https://arxiv.org/abs/2612.07983v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "game",
-   "image",
-   "threed",
-   "video"
-  ],
-  "score": 4.12,
   "date": "2026-12-07"
  }
 ]
