@@ -1,14 +1,26 @@
 [
  {
-  "key": "32e86d8a00c0efc4",
-  "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
-  "url": "https://huggingface.co/papers/2612.11222",
+  "key": "aba83e030b50a3c5",
+  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "source": "google-ai",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 8.04,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "be6149aee7c619cc",
+  "title": "Unified Continuous Diffusion for Multimodal Modeling",
+  "url": "https://huggingface.co/papers/2612.06732",
   "source": "hf-papers",
   "axes": [
-   "model",
-   "video"
+   "image",
+   "model"
   ],
-  "score": 8.09,
+  "score": 7.02,
   "date": "2026-12-08"
  },
  {
@@ -21,7 +33,7 @@
    "threed",
    "video"
   ],
-  "score": 6.74,
+  "score": 6.59,
   "date": "2026-12-08"
  },
  {
@@ -32,7 +44,7 @@
   "axes": [
    "threed"
   ],
-  "score": 6.65,
+  "score": 6.42,
   "date": "2026-12-08"
  },
  {
@@ -43,19 +55,7 @@
   "axes": [
    "model"
   ],
-  "score": 6.25,
-  "date": "2026-12-08"
- },
- {
-  "key": "e25078efb3a0b4ee",
-  "title": "LoopViM: Looped Visual Memory Transformer",
-  "url": "https://arxiv.org/abs/2612.11715v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "image",
-   "model"
-  ],
-  "score": 5.99,
+  "score": 6.1,
   "date": "2026-12-08"
  },
  {
@@ -67,7 +67,7 @@
    "image",
    "threed"
   ],
-  "score": 5.97,
+  "score": 5.86,
   "date": "2026-12-08"
  },
  {
@@ -78,7 +78,7 @@
   "axes": [
    "model"
   ],
-  "score": 5.87,
+  "score": 5.78,
   "date": "2026-12-08"
  },
  {
@@ -89,66 +89,54 @@
   "axes": [
    "infra"
   ],
-  "score": 5.19,
+  "score": 5.52,
   "date": "2026-12-08"
  },
  {
-  "key": "578684e695149e65",
-  "title": "Post-quantum SSH on the Hub",
-  "url": "https://huggingface.co/blog/ssh-post-quantum",
-  "source": "huggingface-blog",
+  "key": "78cf70833975437b",
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "source": "openai",
   "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.83,
-  "date": "2026-12-08"
- },
- {
-  "key": "32ae14abda440e7b",
-  "title": "Ten years ago I asked HN for help",
-  "url": "https://news.ycombinator.com/item?id=50805617",
-  "source": "hackernews",
-  "axes": [
-   "infra",
    "model",
    "people"
   ],
-  "score": 3.76,
+  "score": 5.4,
   "date": "2026-12-08"
  },
  {
-  "key": "c7a3b2e77265b8f8",
-  "title": "Materia-UI: A Final Fantasy VII UI component library",
-  "url": "https://www.materia-ui.com/",
-  "source": "hackernews",
+  "key": "7fcd72b6fb77a0b4",
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "url": "https://openai.com/index/millennium-expands-openai-access",
+  "source": "openai",
   "axes": [
-   "infra"
+   "model",
+   "people"
   ],
-  "score": 3.31,
+  "score": 5.3,
   "date": "2026-12-08"
  },
  {
-  "key": "be6149aee7c619cc",
-  "title": "Unified Continuous Diffusion for Multimodal Modeling",
-  "url": "https://huggingface.co/papers/2612.06732",
+  "key": "76347db0c361bc5b",
+  "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+  "url": "https://huggingface.co/papers/2612.11709",
   "source": "hf-papers",
+  "axes": [
+   "threed"
+  ],
+  "score": 6.16,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "e25078efb3a0b4ee",
+  "title": "LoopViM: Looped Visual Memory Transformer",
+  "url": "https://arxiv.org/abs/2612.11715v1",
+  "source": "arxiv-cv",
   "axes": [
    "image",
    "model"
   ],
-  "score": 6.96,
-  "date": "2026-12-08"
- },
- {
-  "key": "288abdeec5633e23",
-  "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
-  "url": "https://huggingface.co/papers/2612.10531",
-  "source": "hf-papers",
-  "axes": [
-   "video"
-  ],
-  "score": 6.4,
+  "score": 5.86,
   "date": "2026-12-08"
  },
  {
@@ -160,7 +148,7 @@
    "image",
    "model"
   ],
-  "score": 5.86,
+  "score": 5.75,
   "date": "2026-12-08"
  },
  {
@@ -172,53 +160,55 @@
    "image",
    "infra"
   ],
-  "score": 5.77,
+  "score": 5.64,
   "date": "2026-12-08"
  },
  {
-  "key": "f37509cee5163ddf",
-  "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-  "url": "https://arxiv.org/abs/2612.11716v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "infra",
-   "threed"
-  ],
-  "score": 5.55,
-  "date": "2026-12-08"
- },
- {
-  "key": "a7ec73217d0cbe54",
-  "title": "TaskPart: Downstream-Oriented Part Decomposition of 3D Assets",
-  "url": "https://arxiv.org/abs/2612.11164v1",
-  "source": "arxiv-gr",
-  "axes": [
-   "threed"
-  ],
-  "score": 4.95,
-  "date": "2026-12-08"
- },
- {
-  "key": "f4fed80fbbba9db1",
-  "title": "A web app for running live transcription through Cohere Transcribe 2",
-  "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-  "source": "simonwillison",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.76,
-  "date": "2026-12-08"
- },
- {
-  "key": "397ab18bf134e4e5",
-  "title": "Instinct and DoorDash team up for agent-led deliveries",
-  "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+  "key": "cf36982799db1221",
+  "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+  "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
   "source": "techcrunch-ai",
   "axes": [
-   "model"
+   "image"
   ],
-  "score": 4.24,
+  "score": 5.33,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "1a3d48b4f281bf1d",
+  "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+  "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+  "source": "verge-ai",
+  "axes": [
+   "image"
+  ],
+  "score": 5.33,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "c034a214fd2736e9",
+  "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "source": "google-ai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.24,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "7961578cfdb3901e",
+  "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+  "url": "https://huggingface.co/papers/2612.11007",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.94,
   "date": "2026-12-08"
  }
 ]
