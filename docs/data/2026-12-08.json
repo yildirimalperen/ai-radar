@@ -1,0 +1,224 @@
+[
+ {
+  "key": "32e86d8a00c0efc4",
+  "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+  "url": "https://huggingface.co/papers/2612.11222",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 8.09,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "be6b6d7d8e84c3ed",
+  "title": "2D vs 3D? What each choice means when you build video games with AI",
+  "url": "https://unity.com/blog/2d-vs-3d-games",
+  "source": "unity",
+  "axes": [
+   "game",
+   "threed",
+   "video"
+  ],
+  "score": 6.74,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "2357f7bf707481eb",
+  "title": "Sketchfab Founders Are Back With a New 3D Platform Called lepoly",
+  "url": "https://80.lv/articles/sketchfab-founders-are-back-with-a-new-3d-platform-called-lepoly/",
+  "source": "80lv",
+  "axes": [
+   "threed"
+  ],
+  "score": 6.65,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "90c28a52c61e9d94",
+  "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+  "url": "https://simonwillison.net/2026/Dec/7/llm/",
+  "source": "simonwillison",
+  "axes": [
+   "model"
+  ],
+  "score": 6.25,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "e25078efb3a0b4ee",
+  "title": "LoopViM: Looped Visual Memory Transformer",
+  "url": "https://arxiv.org/abs/2612.11715v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 5.99,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "0bd8b2c4bdf1645d",
+  "title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image",
+  "url": "https://arxiv.org/abs/2612.11034v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "image",
+   "threed"
+  ],
+  "score": 5.97,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "44002b7b59e323ae",
+  "title": "datasette-llm 0.3a0",
+  "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+  "source": "simonwillison",
+  "axes": [
+   "model"
+  ],
+  "score": 5.87,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "18d22a8dcc4c7380",
+  "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+  "url": "https://huggingface.co/papers/2612.11533",
+  "source": "hf-papers",
+  "axes": [
+   "infra"
+  ],
+  "score": 5.19,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "578684e695149e65",
+  "title": "Post-quantum SSH on the Hub",
+  "url": "https://huggingface.co/blog/ssh-post-quantum",
+  "source": "huggingface-blog",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.83,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "32ae14abda440e7b",
+  "title": "Ten years ago I asked HN for help",
+  "url": "https://news.ycombinator.com/item?id=50805617",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 3.76,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "c7a3b2e77265b8f8",
+  "title": "Materia-UI: A Final Fantasy VII UI component library",
+  "url": "https://www.materia-ui.com/",
+  "source": "hackernews",
+  "axes": [
+   "infra"
+  ],
+  "score": 3.31,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "be6149aee7c619cc",
+  "title": "Unified Continuous Diffusion for Multimodal Modeling",
+  "url": "https://huggingface.co/papers/2612.06732",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 6.96,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "288abdeec5633e23",
+  "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+  "url": "https://huggingface.co/papers/2612.10531",
+  "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 6.4,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "4262727c583f60ff",
+  "title": "Inspiration Sliders: Exploring Inspiration with Training-Free Image Editing",
+  "url": "https://arxiv.org/abs/2612.11002v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 5.86,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "57a46f4d36ae469d",
+  "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+  "url": "https://arxiv.org/abs/2612.11710v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "infra"
+  ],
+  "score": 5.77,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "f37509cee5163ddf",
+  "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+  "url": "https://arxiv.org/abs/2612.11716v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "infra",
+   "threed"
+  ],
+  "score": 5.55,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "a7ec73217d0cbe54",
+  "title": "TaskPart: Downstream-Oriented Part Decomposition of 3D Assets",
+  "url": "https://arxiv.org/abs/2612.11164v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "threed"
+  ],
+  "score": 4.95,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "f4fed80fbbba9db1",
+  "title": "A web app for running live transcription through Cohere Transcribe 2",
+  "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.76,
+  "date": "2026-12-08"
+ },
+ {
+  "key": "397ab18bf134e4e5",
+  "title": "Instinct and DoorDash team up for agent-led deliveries",
+  "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+  "source": "techcrunch-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 4.24,
+  "date": "2026-12-08"
+ }
+]
