@@ -1,0 +1,224 @@
+[
+ {
+  "key": "ba988ad57977e681",
+  "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+  "url": "https://huggingface.co/papers/2612.13700",
+  "source": "hf-papers",
+  "axes": [
+   "infra",
+   "video"
+  ],
+  "score": 8.1,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "81f41fb4835bcbf6",
+  "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+  "url": "https://arxiv.org/abs/2612.13678v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "video"
+  ],
+  "score": 7.26,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "443f954e7697960e",
+  "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+  "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.91,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "4a7f81fe93a8fccb",
+  "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+  "url": "https://huggingface.co/papers/2612.13005",
+  "source": "hf-papers",
+  "axes": [
+   "threed"
+  ],
+  "score": 6.66,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "9206828a09162e92",
+  "title": "Nano Banana 3",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "source": "hackernews",
+  "axes": [
+   "image"
+  ],
+  "score": 6.32,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "cb614cefd68e3f76",
+  "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "url": "https://huggingface.co/blog/recall-eval",
+  "source": "huggingface-blog",
+  "axes": [
+   "model"
+  ],
+  "score": 6.21,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "25faba9172dd39d8",
+  "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+  "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+  "source": "import-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 6.13,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "a8d410067992ce38",
+  "title": "From games YouTuber to game dev studio: How Fateless built a community first, then made a game for them",
+  "url": "https://www.gamesindustry.biz/from-games-youtuber-to-game-dev-studio-how-fateless-built-a-community-first-then-made-a-game-for-them",
+  "source": "gamesindustry",
+  "axes": [
+   "game"
+  ],
+  "score": 5.86,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "f550212c62c97bfb",
+  "title": "CDPR developing internal AI tools for efficiency, \"everything the player sees and experiences is created by people for people\"",
+  "url": "https://www.gamesindustry.biz/cdpr-developing-internal-ai-tools-for-efficiency-everything-the-player-sees-and-experiences-is-created-by-people-for-people",
+  "source": "gamesindustry",
+  "axes": [
+   "game"
+  ],
+  "score": 5.7,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "35a9161c3abd205d",
+  "title": "The Datasette JSON API (Datasette Advent Day 8)",
+  "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+  "source": "simonwillison",
+  "axes": [
+   "infra"
+  ],
+  "score": 5.33,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "5af5195105aebf12",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.12,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "afca391537451a60",
+  "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+  "url": "https://huggingface.co/papers/2612.12838",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 6.36,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "7add989dbb6046d6",
+  "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+  "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.21,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "054276c7b7d5929f",
+  "title": "State of AI, 2026",
+  "url": "https://openrouter.ai/state-of-ai/2026",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.01,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "c5cdb61be0628260",
+  "title": "TAG-Edit3D: Learning Transferable Edit Directions with Adaptive Geometric Guidance for 3D Scene Editing",
+  "url": "https://arxiv.org/abs/2612.13320v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "image",
+   "threed"
+  ],
+  "score": 5.97,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "fdb701e0c17ba37c",
+  "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+  "url": "https://arxiv.org/abs/2612.13699v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 5.95,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "d7b62b0175293bed",
+  "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+  "url": "https://arxiv.org/abs/2612.13701v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 5.73,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "073b3b03f82e3694",
+  "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
+  "url": "https://huggingface.co/papers/2612.09718",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 5.61,
+  "date": "2026-12-09"
+ },
+ {
+  "key": "0284924ef81c198b",
+  "title": "datasette 1.0a48",
+  "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.96,
+  "date": "2026-12-09"
+ }
+]
