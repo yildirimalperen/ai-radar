@@ -1,0 +1,203 @@
+[
+ {
+  "key": "d1e6ea40bbd9faae",
+  "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+  "url": "https://huggingface.co/papers/2612.15485",
+  "source": "hf-papers",
+  "axes": [
+   "threed"
+  ],
+  "score": 7.46,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "4279baf1f9a41f3c",
+  "title": "Search Live adds new visual responses for your voice conversations.",
+  "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "source": "google-ai",
+  "axes": [
+   "image"
+  ],
+  "score": 7.14,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "ef124243b0b972c1",
+  "title": "Gemini Transcribe 1",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.02,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "0de5b6a9a30d0ebc",
+  "title": "Hi3D Releases V3.0 Flash, a Faster Model Built for 3D Printing and Rapid Prototyping",
+  "url": "https://80.lv/articles/hi3d-releases-v3-0-flash-a-faster-model-built-for-3d-printing-and-rapid-prototyping/",
+  "source": "80lv",
+  "axes": [
+   "model",
+   "threed"
+  ],
+  "score": 6.98,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "abf5df3b735fe701",
+  "title": "Qwen-SVG",
+  "url": "https://github.com/QwenLM/Qwen-SVG",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.89,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "cd0114614572ab70",
+  "title": "Nano Banana 3 brings precise creative control to your images",
+  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+  "source": "deepmind",
+  "axes": [
+   "image"
+  ],
+  "score": 6.73,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "0cb8f39e7b9a72f5",
+  "title": "Training the next Olmo with Google Cloud TPUs",
+  "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "source": "huggingface-blog",
+  "axes": [
+   "model"
+  ],
+  "score": 6.42,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "63ca7d9b8b064fef",
+  "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
+  "url": "https://huggingface.co/papers/2612.10052",
+  "source": "hf-papers",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 5.85,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "006dac64709d7649",
+  "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+  "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "source": "huggingface-blog",
+  "axes": [
+   "infra"
+  ],
+  "score": 5.35,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "bc09b378bd77e981",
+  "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+  "url": "https://github.com/facebookresearch/universal-brain",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 6.6,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "fc06ea1850530f8a",
+  "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+  "url": "https://arxiv.org/abs/2612.15487v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed"
+  ],
+  "score": 6.04,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "2a4395ee4f091033",
+  "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+  "url": "https://huggingface.co/papers/2612.15486",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 6.01,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "0c935a3de3f1b079",
+  "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
+  "url": "https://huggingface.co/papers/2612.07627",
+  "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 5.77,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "4ec93dc569a4d24c",
+  "title": "Accurate, robust transcription for real-world audio",
+  "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+  "source": "deepmind",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.56,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "b78c97f89127a7dc",
+  "title": "Investing in San Francisco",
+  "url": "https://openai.com/index/investing-in-san-francisco-housing",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.48,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "9e0a181ffe02fc4e",
+  "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+  "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.46,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "66d8e4b068a7ceb3",
+  "title": "Honoring human rights defenders",
+  "url": "https://openai.com/index/honoring-human-rights-defenders",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.45,
+  "date": "2026-12-11"
+ }
+]
