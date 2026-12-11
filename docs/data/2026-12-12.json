@@ -1,0 +1,213 @@
+[
+ {
+  "key": "fa61b62c78a49477",
+  "title": "Introducing GPT‑6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "source": "openai",
+  "axes": [
+   "model"
+  ],
+  "score": 9.55,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "997c8e975ff199c0",
+  "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+  "url": "https://huggingface.co/papers/2612.17346",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 8.52,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "996f31873802588a",
+  "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+  "url": "https://huggingface.co/papers/2612.17181",
+  "source": "hf-papers",
+  "axes": [
+   "threed"
+  ],
+  "score": 8.49,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "24e7b6dd55dd721e",
+  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "source": "verge-ai",
+  "axes": [
+   "video"
+  ],
+  "score": 7.57,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "b9db2e5b1748f200",
+  "title": "OpenFace – A permanent archive for open-source AI models",
+  "url": "https://openface.co/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.71,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "fe82647655b62717",
+  "title": "How to Build Game-Ready 3D Model of WWII RAF Pilot in Unreal Engine",
+  "url": "https://80.lv/articles/how-to-build-game-ready-3d-model-of-wwii-raf-pilot-in-unreal-engine/",
+  "source": "80lv",
+  "axes": [
+   "game",
+   "model",
+   "threed"
+  ],
+  "score": 6.56,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "b4bc83b07c699f94",
+  "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
+  "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
+  "source": "unity",
+  "axes": [
+   "game",
+   "threed"
+  ],
+  "score": 6.47,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "db16fd4a6f98746b",
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 6.07,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "8685bdd35e973c05",
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "source": "google-ai",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 5.91,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "e5399029ede56a5d",
+  "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+  "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+  "source": "marktechpost",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 5.68,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "8f65e11ff06d48cb",
+  "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+  "url": "https://huggingface.co/papers/2612.16321",
+  "source": "hf-papers",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 6.45,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "0df8543d09141797",
+  "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+  "url": "https://huggingface.co/papers/2612.17172",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 6.18,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "6d0d30289ee6761f",
+  "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+  "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 5.79,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "24e9080c47aa1953",
+  "title": "GitLab pushes a prompt injection to every instance",
+  "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.51,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "89f8b844ed367e38",
+  "title": "A Judge Is All You Need: Adding Control to Editing Models without Paired Data",
+  "url": "https://arxiv.org/abs/2612.17229v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "image"
+  ],
+  "score": 5.04,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "c27d3ebfdd1cc353",
+  "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
+  "url": "https://arxiv.org/abs/2612.16323v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "image"
+  ],
+  "score": 4.89,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "ce5a73110884c67d",
+  "title": "Additional privacy information for Australian users",
+  "url": "https://openai.com/policies/au-privacy-information",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.85,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "685411bd71f49cd4",
+  "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+  "url": "https://arxiv.org/abs/2612.17344v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 4.83,
+  "date": "2026-12-12"
+ }
+]
