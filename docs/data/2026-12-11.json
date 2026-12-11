@@ -1,203 +1,215 @@
 [
  {
-  "key": "d1e6ea40bbd9faae",
-  "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
-  "url": "https://huggingface.co/papers/2612.15485",
+  "key": "996f31873802588a",
+  "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+  "url": "https://huggingface.co/papers/2612.17181",
   "source": "hf-papers",
   "axes": [
    "threed"
   ],
-  "score": 7.46,
+  "score": 8.54,
   "date": "2026-12-11"
  },
  {
-  "key": "4279baf1f9a41f3c",
-  "title": "Search Live adds new visual responses for your voice conversations.",
-  "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-  "source": "google-ai",
-  "axes": [
-   "image"
-  ],
-  "score": 7.14,
-  "date": "2026-12-11"
- },
- {
-  "key": "ef124243b0b972c1",
-  "title": "Gemini Transcribe 1",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "key": "b9db2e5b1748f200",
+  "title": "OpenFace – A permanent archive for open-source AI models",
+  "url": "https://openface.co/",
   "source": "hackernews",
   "axes": [
    "infra",
    "model",
    "people"
   ],
-  "score": 7.02,
+  "score": 7.33,
   "date": "2026-12-11"
  },
  {
-  "key": "0de5b6a9a30d0ebc",
-  "title": "Hi3D Releases V3.0 Flash, a Faster Model Built for 3D Printing and Rapid Prototyping",
-  "url": "https://80.lv/articles/hi3d-releases-v3-0-flash-a-faster-model-built-for-3d-printing-and-rapid-prototyping/",
+  "key": "fe82647655b62717",
+  "title": "How to Build Game-Ready 3D Model of WWII RAF Pilot in Unreal Engine",
+  "url": "https://80.lv/articles/how-to-build-game-ready-3d-model-of-wwii-raf-pilot-in-unreal-engine/",
   "source": "80lv",
   "axes": [
+   "game",
    "model",
    "threed"
   ],
-  "score": 6.98,
+  "score": 6.77,
   "date": "2026-12-11"
  },
  {
-  "key": "abf5df3b735fe701",
-  "title": "Qwen-SVG",
-  "url": "https://github.com/QwenLM/Qwen-SVG",
+  "key": "b4bc83b07c699f94",
+  "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
+  "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
+  "source": "unity",
+  "axes": [
+   "game",
+   "threed"
+  ],
+  "score": 6.61,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "6d0d30289ee6761f",
+  "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+  "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
   "source": "hackernews",
   "axes": [
+   "model"
+  ],
+  "score": 6.58,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "8f65e11ff06d48cb",
+  "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+  "url": "https://huggingface.co/papers/2612.16321",
+  "source": "hf-papers",
+  "axes": [
    "infra",
+   "model"
+  ],
+  "score": 6.53,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "db16fd4a6f98746b",
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "source": "openai",
+  "axes": [
    "model",
    "people"
   ],
-  "score": 6.89,
+  "score": 6.2,
   "date": "2026-12-11"
  },
  {
-  "key": "cd0114614572ab70",
-  "title": "Nano Banana 3 brings precise creative control to your images",
-  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-  "source": "deepmind",
+  "key": "1b31fe281dc86ebd",
+  "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+  "url": "https://arxiv.org/abs/2612.17346v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 5.88,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "e5399029ede56a5d",
+  "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+  "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+  "source": "marktechpost",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 5.87,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "89f8b844ed367e38",
+  "title": "A Judge Is All You Need: Adding Control to Editing Models without Paired Data",
+  "url": "https://arxiv.org/abs/2612.17229v1",
+  "source": "arxiv-gr",
   "axes": [
    "image"
   ],
-  "score": 6.73,
+  "score": 5.15,
   "date": "2026-12-11"
  },
  {
-  "key": "0cb8f39e7b9a72f5",
-  "title": "Training the next Olmo with Google Cloud TPUs",
-  "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-  "source": "huggingface-blog",
+  "key": "0df8543d09141797",
+  "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+  "url": "https://huggingface.co/papers/2612.17172",
+  "source": "hf-papers",
   "axes": [
    "model"
   ],
-  "score": 6.42,
+  "score": 6.27,
   "date": "2026-12-11"
  },
  {
-  "key": "63ca7d9b8b064fef",
-  "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
-  "url": "https://huggingface.co/papers/2612.10052",
-  "source": "hf-papers",
+  "key": "24e9080c47aa1953",
+  "title": "GitLab pushes a prompt injection to every instance",
+  "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.99,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "8685bdd35e973c05",
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "source": "google-ai",
   "axes": [
    "infra",
    "model"
   ],
-  "score": 5.85,
+  "score": 5.91,
   "date": "2026-12-11"
  },
  {
-  "key": "006dac64709d7649",
-  "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-  "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-  "source": "huggingface-blog",
-  "axes": [
-   "infra"
-  ],
-  "score": 5.35,
-  "date": "2026-12-11"
- },
- {
-  "key": "bc09b378bd77e981",
-  "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-  "url": "https://github.com/facebookresearch/universal-brain",
-  "source": "hackernews",
+  "key": "f0997332d3e993c5",
+  "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+  "url": "https://huggingface.co/papers/2612.15631",
+  "source": "hf-papers",
   "axes": [
    "model"
   ],
-  "score": 6.6,
+  "score": 5.91,
   "date": "2026-12-11"
  },
  {
-  "key": "fc06ea1850530f8a",
-  "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-  "url": "https://arxiv.org/abs/2612.15487v1",
+  "key": "a2eb1ccd31ae0a36",
+  "title": "Is your son an open source AI hacker?",
+  "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.75,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "c27d3ebfdd1cc353",
+  "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
+  "url": "https://arxiv.org/abs/2612.16323v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "image"
+  ],
+  "score": 4.97,
+  "date": "2026-12-11"
+ },
+ {
+  "key": "685411bd71f49cd4",
+  "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+  "url": "https://arxiv.org/abs/2612.17344v1",
   "source": "arxiv-cv",
   "axes": [
-   "threed"
-  ],
-  "score": 6.04,
-  "date": "2026-12-11"
- },
- {
-  "key": "2a4395ee4f091033",
-  "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
-  "url": "https://huggingface.co/papers/2612.15486",
-  "source": "hf-papers",
-  "axes": [
-   "image",
-   "model",
-   "threed",
    "video"
   ],
-  "score": 6.01,
+  "score": 4.94,
   "date": "2026-12-11"
  },
  {
-  "key": "0c935a3de3f1b079",
-  "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
-  "url": "https://huggingface.co/papers/2612.07627",
-  "source": "hf-papers",
-  "axes": [
-   "video"
-  ],
-  "score": 5.77,
-  "date": "2026-12-11"
- },
- {
-  "key": "4ec93dc569a4d24c",
-  "title": "Accurate, robust transcription for real-world audio",
-  "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-  "source": "deepmind",
-  "axes": [
-   "model",
-   "people"
-  ],
-  "score": 5.56,
-  "date": "2026-12-11"
- },
- {
-  "key": "b78c97f89127a7dc",
-  "title": "Investing in San Francisco",
-  "url": "https://openai.com/index/investing-in-san-francisco-housing",
+  "key": "ce5a73110884c67d",
+  "title": "Additional privacy information for Australian users",
+  "url": "https://openai.com/policies/au-privacy-information",
   "source": "openai",
   "axes": [
    "model",
    "people"
   ],
-  "score": 5.48,
-  "date": "2026-12-11"
- },
- {
-  "key": "9e0a181ffe02fc4e",
-  "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-  "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-  "source": "hackernews",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 5.46,
-  "date": "2026-12-11"
- },
- {
-  "key": "66d8e4b068a7ceb3",
-  "title": "Honoring human rights defenders",
-  "url": "https://openai.com/index/honoring-human-rights-defenders",
-  "source": "openai",
-  "axes": [
-   "model",
-   "people"
-  ],
-  "score": 5.45,
+  "score": 4.94,
   "date": "2026-12-11"
  }
 ]
