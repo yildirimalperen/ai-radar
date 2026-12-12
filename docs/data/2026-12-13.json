@@ -1,0 +1,200 @@
+[
+ {
+  "key": "fa61b62c78a49477",
+  "title": "Introducing GPT‑6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "source": "openai",
+  "axes": [
+   "model"
+  ],
+  "score": 8.91,
+  "date": "2026-12-13"
+ },
+ {
+  "key": "b9d735ddff3cd917",
+  "title": "Search smuggling: AI rigs its research to prove its point",
+  "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.39,
+  "date": "2026-12-13"
+ },
+ {
+  "key": "24e7b6dd55dd721e",
+  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "source": "verge-ai",
+  "axes": [
+   "video"
+  ],
+  "score": 6.93,
+  "date": "2026-12-13"
+ },
+ {
+  "key": "e27b7ea6d5ee9074",
+  "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+  "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.84,
+  "date": "2026-12-13"
+ },
+ {
+  "key": "a14d5a745ac0cd43",
+  "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+  "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+  "source": "marktechpost",
+  "axes": [
+   "model"
+  ],
+  "score": 6.15,
+  "date": "2026-12-13"
+ },
+ {
+  "key": "01d07f07f2636d2e",
+  "title": "Researchers derailed AI cyberattacks with video games",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "source": "verge-ai",
+  "axes": [
+   "game",
+   "video"
+  ],
+  "score": 6.09,
+  "date": "2026-12-13"
+ },
+ {
+  "key": "a87ec55b80994178",
+  "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+  "url": "https://huggingface.co/papers/2612.17246",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 5.13,
+  "date": "2026-12-13"
+ },
+ {
+  "key": "2de4f214a02829ff",
+  "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+  "url": "https://huggingface.co/papers/2612.16918",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.71,
+  "date": "2026-12-13"
+ },
+ {
+  "key": "b424644c603a55b0",
+  "title": "GPT-6.3 Astra",
+  "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 6.46,
+  "date": "2026-12-13"
+ },
+ {
+  "key": "d94e38941cdf2458",
+  "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+  "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+  "source": "simonwillison",
+  "axes": [
+   "model"
+  ],
+  "score": 6.01,
+  "date": "2026-12-13"
+ },
+ {
+  "key": "4cd341f9d77534c0",
+  "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+  "url": "https://twitter.com/jcenters/status/2131159012800626885",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.59,
+  "date": "2026-12-13"
+ },
+ {
+  "key": "025574198023640b",
+  "title": "How US and Chinese LLMs Build on Each Other",
+  "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+  "source": "ahead-of-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 4.92,
+  "date": "2026-12-13"
+ },
+ {
+  "key": "846777d3eefc1db2",
+  "title": "Easing power grid congestion",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "source": "deepmind",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.92,
+  "date": "2026-12-13"
+ },
+ {
+  "key": "258b3bb330b9afe6",
+  "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+  "url": "https://huggingface.co/papers/2612.15910",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.64,
+  "date": "2026-12-13"
+ },
+ {
+  "key": "2a026a58bf00be81",
+  "title": "Reconstructing molecular structures with AI",
+  "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.6,
+  "date": "2026-12-13"
+ },
+ {
+  "key": "edc56771722731e3",
+  "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+  "url": "https://huggingface.co/papers/2612.15230",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.58,
+  "date": "2026-12-13"
+ }
+]
