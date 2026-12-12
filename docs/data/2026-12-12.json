@@ -7,30 +7,7 @@
   "axes": [
    "model"
   ],
-  "score": 9.55,
-  "date": "2026-12-12"
- },
- {
-  "key": "997c8e975ff199c0",
-  "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-  "url": "https://huggingface.co/papers/2612.17346",
-  "source": "hf-papers",
-  "axes": [
-   "image",
-   "model"
-  ],
-  "score": 8.52,
-  "date": "2026-12-12"
- },
- {
-  "key": "996f31873802588a",
-  "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-  "url": "https://huggingface.co/papers/2612.17181",
-  "source": "hf-papers",
-  "axes": [
-   "threed"
-  ],
-  "score": 8.49,
+  "score": 9.03,
   "date": "2026-12-12"
  },
  {
@@ -41,7 +18,7 @@
   "axes": [
    "video"
   ],
-  "score": 7.57,
+  "score": 7.05,
   "date": "2026-12-12"
  },
  {
@@ -54,91 +31,58 @@
    "model",
    "people"
   ],
-  "score": 6.71,
+  "score": 7.03,
   "date": "2026-12-12"
  },
  {
-  "key": "fe82647655b62717",
-  "title": "How to Build Game-Ready 3D Model of WWII RAF Pilot in Unreal Engine",
-  "url": "https://80.lv/articles/how-to-build-game-ready-3d-model-of-wwii-raf-pilot-in-unreal-engine/",
-  "source": "80lv",
-  "axes": [
-   "game",
-   "model",
-   "threed"
-  ],
-  "score": 6.56,
-  "date": "2026-12-12"
- },
- {
-  "key": "b4bc83b07c699f94",
-  "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
-  "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
-  "source": "unity",
-  "axes": [
-   "game",
-   "threed"
-  ],
-  "score": 6.47,
-  "date": "2026-12-12"
- },
- {
-  "key": "db16fd4a6f98746b",
-  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-  "source": "openai",
-  "axes": [
-   "model",
-   "people"
-  ],
-  "score": 6.07,
-  "date": "2026-12-12"
- },
- {
-  "key": "8685bdd35e973c05",
-  "title": "Introducing mid-conversation instructions in the Gemini API",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-  "source": "google-ai",
+  "key": "b424644c603a55b0",
+  "title": "GPT-6.3 Astra",
+  "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+  "source": "simonwillison",
   "axes": [
    "infra",
    "model"
   ],
-  "score": 5.91,
+  "score": 6.6,
   "date": "2026-12-12"
  },
  {
-  "key": "e5399029ede56a5d",
-  "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
-  "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+  "key": "a14d5a745ac0cd43",
+  "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+  "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
   "source": "marktechpost",
   "axes": [
+   "model"
+  ],
+  "score": 6.29,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "a87ec55b80994178",
+  "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+  "url": "https://huggingface.co/papers/2612.17246",
+  "source": "hf-papers",
+  "axes": [
    "image",
-   "model"
+   "model",
+   "threed",
+   "video"
   ],
-  "score": 5.68,
+  "score": 5.2,
   "date": "2026-12-12"
  },
  {
-  "key": "8f65e11ff06d48cb",
-  "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
-  "url": "https://huggingface.co/papers/2612.16321",
+  "key": "2de4f214a02829ff",
+  "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+  "url": "https://huggingface.co/papers/2612.16918",
   "source": "hf-papers",
   "axes": [
-   "infra",
-   "model"
+   "image",
+   "model",
+   "threed",
+   "video"
   ],
-  "score": 6.45,
-  "date": "2026-12-12"
- },
- {
-  "key": "0df8543d09141797",
-  "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-  "url": "https://huggingface.co/papers/2612.17172",
-  "source": "hf-papers",
-  "axes": [
-   "model"
-  ],
-  "score": 6.18,
+  "score": 4.75,
   "date": "2026-12-12"
  },
  {
@@ -149,65 +93,91 @@
   "axes": [
    "model"
   ],
-  "score": 5.79,
+  "score": 6.16,
   "date": "2026-12-12"
  },
  {
-  "key": "24e9080c47aa1953",
-  "title": "GitLab pushes a prompt injection to every instance",
-  "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+  "key": "d94e38941cdf2458",
+  "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+  "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+  "source": "simonwillison",
+  "axes": [
+   "model"
+  ],
+  "score": 6.15,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "ff6e6fa4957021ef",
+  "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+  "url": "https://twitter.com/echinaceous/status/2130878499208724658",
   "source": "hackernews",
   "axes": [
    "infra",
    "model",
    "people"
   ],
-  "score": 5.51,
+  "score": 5.5,
   "date": "2026-12-12"
  },
  {
-  "key": "89f8b844ed367e38",
-  "title": "A Judge Is All You Need: Adding Control to Editing Models without Paired Data",
-  "url": "https://arxiv.org/abs/2612.17229v1",
-  "source": "arxiv-gr",
+  "key": "025574198023640b",
+  "title": "How US and Chinese LLMs Build on Each Other",
+  "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+  "source": "ahead-of-ai",
   "axes": [
-   "image"
+   "model"
   ],
-  "score": 5.04,
+  "score": 5.13,
   "date": "2026-12-12"
  },
  {
-  "key": "c27d3ebfdd1cc353",
-  "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
-  "url": "https://arxiv.org/abs/2612.16323v1",
-  "source": "arxiv-gr",
-  "axes": [
-   "image"
-  ],
-  "score": 4.89,
-  "date": "2026-12-12"
- },
- {
-  "key": "ce5a73110884c67d",
-  "title": "Additional privacy information for Australian users",
-  "url": "https://openai.com/policies/au-privacy-information",
-  "source": "openai",
+  "key": "846777d3eefc1db2",
+  "title": "Easing power grid congestion",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "source": "deepmind",
   "axes": [
    "model",
    "people"
   ],
-  "score": 4.85,
+  "score": 5.02,
   "date": "2026-12-12"
  },
  {
-  "key": "685411bd71f49cd4",
-  "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
-  "url": "https://arxiv.org/abs/2612.17344v1",
-  "source": "arxiv-cv",
+  "key": "81082de13ea91a38",
+  "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2509.24372",
+  "source": "lobsters",
   "axes": [
+   "model"
+  ],
+  "score": 4.67,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "0ac7fc92e3df323d",
+  "title": "datasette-graphql 3.2a0",
+  "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.66,
+  "date": "2026-12-12"
+ },
+ {
+  "key": "258b3bb330b9afe6",
+  "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+  "url": "https://huggingface.co/papers/2612.15910",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
    "video"
   ],
-  "score": 4.83,
+  "score": 4.66,
   "date": "2026-12-12"
  }
 ]
