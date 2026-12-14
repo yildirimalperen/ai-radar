@@ -1,13 +1,144 @@
 [
  {
-  "key": "24e7b6dd55dd721e",
-  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-  "source": "verge-ai",
+  "key": "8d9ce3637efcc52e",
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "source": "simonwillison",
+  "axes": [
+   "threed",
+   "video"
+  ],
+  "score": 9.94,
+  "date": "2026-12-14"
+ },
+ {
+  "key": "6607cf4ef4d6080d",
+  "title": "Young viewers are losing interest in AI-made content",
+  "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.37,
+  "date": "2026-12-14"
+ },
+ {
+  "key": "db9b6dc872e5a3f9",
+  "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+  "url": "https://huggingface.co/papers/2612.18985",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 6.87,
+  "date": "2026-12-14"
+ },
+ {
+  "key": "4b4e55dc384943c2",
+  "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+  "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+  "source": "simonwillison",
   "axes": [
    "video"
   ],
-  "score": 6.63,
+  "score": 6.57,
+  "date": "2026-12-14"
+ },
+ {
+  "key": "c51551a842c70cf8",
+  "title": "AI-powered game engine Immens announces \"initial investment\" and shows first trailer",
+  "url": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
+  "source": "gamesindustry",
+  "axes": [
+   "game",
+   "people"
+  ],
+  "score": 6.24,
+  "date": "2026-12-14"
+ },
+ {
+  "key": "108736210f30e46d",
+  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+  "url": "https://openai.com/index/norad-tracks-santa-2026",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.83,
+  "date": "2026-12-14"
+ },
+ {
+  "key": "a14d5a745ac0cd43",
+  "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+  "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+  "source": "marktechpost",
+  "axes": [
+   "model"
+  ],
+  "score": 5.63,
+  "date": "2026-12-14"
+ },
+ {
+  "key": "ef8609a8723923f5",
+  "title": "From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars",
+  "url": "https://arxiv.org/abs/2612.18661v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "image",
+   "threed",
+   "video"
+  ],
+  "score": 5.46,
+  "date": "2026-12-14"
+ },
+ {
+  "key": "880108dd9d8a8f1f",
+  "title": "Google’s new Gemini agent takes on Muse and Instinct",
+  "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+  "source": "techcrunch-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 4.73,
+  "date": "2026-12-14"
+ },
+ {
+  "key": "e941b225fd24a986",
+  "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+  "url": "https://huggingface.co/papers/2612.18769",
+  "source": "hf-papers",
+  "axes": [
+   "infra"
+  ],
+  "score": 4.6,
+  "date": "2026-12-14"
+ },
+ {
+  "key": "eec5212db482cdfd",
+  "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+  "url": "https://huggingface.co/papers/2612.16318",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 6.74,
+  "date": "2026-12-14"
+ },
+ {
+  "key": "58e86a27b5221694",
+  "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+  "url": "https://huggingface.co/papers/2612.18226",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 6.69,
   "date": "2026-12-14"
  },
  {
@@ -19,147 +150,63 @@
    "infra",
    "model"
   ],
-  "score": 6.12,
+  "score": 5.99,
   "date": "2026-12-14"
  },
  {
-  "key": "b2bf8dd461cfb7f0",
-  "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-  "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-  "source": "techcrunch-ai",
-  "axes": [
-   "game",
-   "video"
-  ],
-  "score": 5.94,
-  "date": "2026-12-14"
- },
- {
-  "key": "a14d5a745ac0cd43",
-  "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
-  "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
-  "source": "marktechpost",
-  "axes": [
-   "model"
-  ],
-  "score": 5.78,
-  "date": "2026-12-14"
- },
- {
-  "key": "97b5a2e520b80c13",
-  "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-  "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-  "source": "simonwillison",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.59,
-  "date": "2026-12-14"
- },
- {
-  "key": "fc7165fccd330ad9",
-  "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
-  "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
-  "source": "marktechpost",
-  "axes": [
-   "model"
-  ],
-  "score": 4.53,
-  "date": "2026-12-14"
- },
- {
-  "key": "ffebd320fa215be9",
-  "title": "Unpatched critical vulnerabilities in orjson",
-  "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-  "source": "simonwillison",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.11,
-  "date": "2026-12-14"
- },
- {
-  "key": "210893a788c523d9",
-  "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
-  "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
-  "source": "marktechpost",
-  "axes": [
-   "model"
-  ],
-  "score": 4.09,
-  "date": "2026-12-14"
- },
- {
-  "key": "b0b2663d28e6948d",
-  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-  "url": "https://huggingface.co/blog/hf-s3ream",
-  "source": "huggingface-blog",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.06,
-  "date": "2026-12-14"
- },
- {
-  "key": "b3f0d4aa2f1d9a3c",
-  "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-  "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-  "source": "simonwillison",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.06,
-  "date": "2026-12-14"
- },
- {
-  "key": "32937fa943b1bf88",
-  "title": "The Open Data Behind Nemotron Models",
-  "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-  "source": "huggingface-blog",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.04,
-  "date": "2026-12-14"
- },
- {
-  "key": "2522247811152416",
-  "title": "New updates to SynthID Detector",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-  "source": "google-ai",
+  "key": "42c462d11d998ecd",
+  "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+  "url": "https://arxiv.org/abs/2612.19038v1",
+  "source": "arxiv-cv",
   "axes": [
    "model",
-   "people"
+   "threed"
   ],
-  "score": 4.04,
+  "score": 5.15,
   "date": "2026-12-14"
  },
  {
-  "key": "eef5e76549119834",
-  "title": "Playground is expanding to more countries and languages around the world.",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-  "source": "google-ai",
+  "key": "01dc81a389158858",
+  "title": "VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication",
+  "url": "https://arxiv.org/abs/2612.18012v1",
+  "source": "arxiv-gr",
   "axes": [
-   "model",
-   "people"
+   "image"
   ],
-  "score": 4.04,
+  "score": 4.61,
   "date": "2026-12-14"
  },
  {
-  "key": "0c333464176ca9bc",
-  "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-  "url": "https://arxiv.org/abs/2612.17347v1",
+  "key": "36f32741dd1a5175",
+  "title": "MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models",
+  "url": "https://arxiv.org/abs/2612.18467v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "threed"
+  ],
+  "score": 4.41,
+  "date": "2026-12-14"
+ },
+ {
+  "key": "3ccf8bd8850a9586",
+  "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+  "url": "https://gravitylinux.org/blog/m4-release/",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 4.31,
+  "date": "2026-12-14"
+ },
+ {
+  "key": "76408fd36413625b",
+  "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+  "url": "https://arxiv.org/abs/2612.19037v1",
   "source": "arxiv-cv",
   "axes": [
    "model"
   ],
-  "score": 3.97,
+  "score": 3.99,
   "date": "2026-12-14"
  }
 ]
