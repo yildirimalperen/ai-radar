@@ -1,0 +1,217 @@
+[
+ {
+  "key": "b790784dbdf2caca",
+  "title": "Meet Skydive",
+  "url": "https://openai.com/index/meet-skydive",
+  "source": "openai",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 10.42,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "8d9ce3637efcc52e",
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "source": "simonwillison",
+  "axes": [
+   "threed",
+   "video"
+  ],
+  "score": 9.74,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "bf3c4b572bb0cbf4",
+  "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+  "url": "https://huggingface.co/papers/2612.18943",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 7.1,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "d6b6ce10fd0001e7",
+  "title": "ZibraGDS 1.0 Tackles the Handoff Between Houdini and Unreal Engine",
+  "url": "https://80.lv/articles/zibragds-1-0-tackles-the-handoff-between-houdini-and-unreal-engine/",
+  "source": "80lv",
+  "axes": [
+   "game"
+  ],
+  "score": 6.62,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "673d7dfce530a30a",
+  "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+  "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
+  "source": "marktechpost",
+  "axes": [
+   "infra"
+  ],
+  "score": 5.97,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "3a9a66866c0f2f21",
+  "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+  "url": "https://huggingface.co/papers/2612.13193",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.91,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "e0dc445f805ae372",
+  "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+  "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+  "source": "openai",
+  "axes": [
+   "infra"
+  ],
+  "score": 5.55,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "8a52e52672c9361f",
+  "title": "DuoCache: Sparse Evaluation Grid Caching for Accelerating Diffusion Models",
+  "url": "https://arxiv.org/abs/2612.19733v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "infra",
+   "video"
+  ],
+  "score": 5.5,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "f2bd114be80ddef6",
+  "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+  "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 5.2,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "62945e4fa5d0310e",
+  "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+  "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "source": "huggingface-blog",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 5.12,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "bf5c7a424467af04",
+  "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+  "url": "https://huggingface.co/papers/2612.17541",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 5.71,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "1c451bf2937d907c",
+  "title": "Preserving human understanding in the age of superintelligence",
+  "url": "https://openai.com/index/preserving-human-understanding",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.29,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "3de5e4cde6d593d6",
+  "title": "How teams across MIXI build software with Codex",
+  "url": "https://openai.com/business/customer-stories/mixi-codex",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.0,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "9afd19324c3e8451",
+  "title": "AI is writing the equivalent of the public internet every 15 days",
+  "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 4.9,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "2c7289dd1aa7af9d",
+  "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+  "url": "https://huggingface.co/papers/2612.17072",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.83,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "3b48362b03955dc9",
+  "title": "Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection",
+  "url": "https://arxiv.org/abs/2612.19737v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 4.45,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "e0a69953f6ca991a",
+  "title": "FlexVAD: Flexible Video Anomaly Detection with a Mixture of Anomaly Experts",
+  "url": "https://arxiv.org/abs/2612.19716v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 4.45,
+  "date": "2026-12-15"
+ },
+ {
+  "key": "6632e9949d39038d",
+  "title": "Try your Google AI Ultra plan in eligible coding agents",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "source": "google-ai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 3.99,
+  "date": "2026-12-15"
+ }
+]
