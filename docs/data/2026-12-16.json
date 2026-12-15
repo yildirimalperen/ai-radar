@@ -1,0 +1,236 @@
+[
+ {
+  "key": "8d9ce3637efcc52e",
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "source": "simonwillison",
+  "axes": [
+   "threed",
+   "video"
+  ],
+  "score": 12.09,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "b790784dbdf2caca",
+  "title": "Meet Skydive",
+  "url": "https://openai.com/index/meet-skydive",
+  "source": "openai",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 10.0,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "038b6669f619291e",
+  "title": "Ask HN: How do I stop getting dumber",
+  "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 9.87,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "c9daaf7fde155168",
+  "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+  "url": "https://huggingface.co/papers/2612.22942",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "threed"
+  ],
+  "score": 8.28,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "ba618e54666083d9",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+  "source": "deepmind",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 7.88,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "ea126e2d9a5f6b78",
+  "title": "Gemini Agent",
+  "url": "https://gemini.google/overview/agent/",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 7.38,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "1f234c3d098a5f93",
+  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "url": "https://huggingface.co/blog/diffusersjs",
+  "source": "huggingface-blog",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 7.19,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "f3bb551f6b3fe3a7",
+  "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+  "url": "https://huggingface.co/papers/2612.22396",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 7.05,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "a9649e95cb1bc7ae",
+  "title": "Our new XR e-book is here: Build XR with Unity: Android XR XREAL AURA",
+  "url": "https://unity.com/blog/our-new-xr-e-book-is-here-build-xr-with-unity:-android-xr-xreal-aura",
+  "source": "unity",
+  "axes": [
+   "game"
+  ],
+  "score": 6.42,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "c61a7db86150a4ac",
+  "title": "Inside the Unity Spark internal game jam: 5 winners, 5 very different games",
+  "url": "https://unity.com/blog/unity-spark-internal-game-jam-2026",
+  "source": "unity",
+  "axes": [
+   "game"
+  ],
+  "score": 5.7,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "673d7dfce530a30a",
+  "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+  "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
+  "source": "marktechpost",
+  "axes": [
+   "infra"
+  ],
+  "score": 5.37,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "e0dc445f805ae372",
+  "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+  "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+  "source": "openai",
+  "axes": [
+   "infra"
+  ],
+  "score": 5.28,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "aba83e030b50a3c5",
+  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "source": "google-ai",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 6.79,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "c622a41e9b1205d0",
+  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "source": "huggingface-blog",
+  "axes": [
+   "model"
+  ],
+  "score": 6.59,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "9f9f07889058c9a6",
+  "title": "A more helpful creative agent in Google Flow",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "source": "google-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 6.59,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "16d39f332c1eb0dc",
+  "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+  "url": "https://huggingface.co/papers/2612.18082",
+  "source": "hf-papers",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 6.17,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "4d17daccdc073fa4",
+  "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
+  "url": "https://arxiv.org/abs/2612.22772v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "image",
+   "video"
+  ],
+  "score": 5.89,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "fa62ddbb61652605",
+  "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+  "url": "https://huggingface.co/papers/2612.21487",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 5.82,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "f102bd76dae6539e",
+  "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+  "url": "https://arxiv.org/abs/2612.22925v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed",
+   "video"
+  ],
+  "score": 5.7,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "6e830a6b8b57c34a",
+  "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+  "url": "https://arxiv.org/abs/2612.22924v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed",
+   "video"
+  ],
+  "score": 5.7,
+  "date": "2026-12-16"
+ }
+]
