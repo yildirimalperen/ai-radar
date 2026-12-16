@@ -1,30 +1,5 @@
 [
  {
-  "key": "8d9ce3637efcc52e",
-  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-  "source": "hackernews",
-  "axes": [
-   "threed",
-   "video"
-  ],
-  "score": 10.62,
-  "date": "2026-12-16"
- },
- {
-  "key": "b790784dbdf2caca",
-  "title": "Meet Skydive",
-  "url": "https://openai.com/index/meet-skydive",
-  "source": "openai",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 9.91,
-  "date": "2026-12-16"
- },
- {
   "key": "038b6669f619291e",
   "title": "Ask HN: How do I stop getting dumber",
   "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
@@ -34,53 +9,111 @@
    "model",
    "people"
   ],
-  "score": 9.74,
+  "score": 9.45,
   "date": "2026-12-16"
  },
  {
-  "key": "6c948ee05b410d1d",
-  "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-  "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-  "source": "simonwillison",
+  "key": "c66bb3c21438b377",
+  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+  "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+  "source": "hackernews",
   "axes": [
    "model"
+  ],
+  "score": 9.19,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "01ec16d5ce4ee6e3",
+  "title": "We call upon Congress to protect open source and open-weight A.I.",
+  "url": "https://openintelligence.foundation/protect-open-models/",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 8.98,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "32b0c50da2da6f80",
+  "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+  "url": "https://huggingface.co/papers/2612.11004",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 7.57,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "b4fb24384bd4066c",
+  "title": "Epic COO Says AI Could Build a Game Like GTA 6 Game in Months",
+  "url": "https://80.lv/articles/epic-coo-says-ai-could-build-a-game-like-gta-6-game-in-months/",
+  "source": "80lv",
+  "axes": [
+   "game"
   ],
   "score": 6.64,
   "date": "2026-12-16"
  },
  {
-  "key": "0b752c3115a86364",
-  "title": "What Does an LLM Know about a Corgi? Discovering Interpretable Visual Properties through Self-Guided Counterexample Reasoning",
-  "url": "https://arxiv.org/abs/2612.23368v1",
-  "source": "arxiv-gr",
+  "key": "d4da6d0289825e0f",
+  "title": "Gemini Decision 2: A frontier decision model",
+  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+  "source": "deepmind",
+  "axes": [
+   "model"
+  ],
+  "score": 6.42,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "5760905ef9b04f40",
+  "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+  "url": "https://arxiv.org/abs/2612.25141v1",
+  "source": "arxiv-cv",
   "axes": [
    "image",
    "model"
+  ],
+  "score": 5.99,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "ae363edd2bcd07e4",
+  "title": "Controllable Fluid Motion Synthesis with Video Diffusion Model",
+  "url": "https://arxiv.org/abs/2612.24213v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "image",
+   "model",
+   "video"
+  ],
+  "score": 5.92,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "655bf11dc5d5ad31",
+  "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+  "url": "https://arxiv.org/abs/2612.25148v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "model",
+   "video"
   ],
   "score": 5.77,
   "date": "2026-12-16"
  },
  {
-  "key": "1156d5a27f2d2ab3",
-  "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
-  "url": "https://huggingface.co/papers/2612.20551",
+  "key": "fb2618e88ae5ce6c",
+  "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+  "url": "https://huggingface.co/papers/2612.24800",
   "source": "hf-papers",
   "axes": [
-   "model"
+   "infra"
   ],
-  "score": 5.7,
-  "date": "2026-12-16"
- },
- {
-  "key": "9763364ca192141b",
-  "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
-  "url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
-  "source": "marktechpost",
-  "axes": [
-   "model",
-   "video"
-  ],
-  "score": 5.39,
+  "score": 5.22,
   "date": "2026-12-16"
  },
  {
@@ -91,21 +124,41 @@
   "axes": [
    "infra"
   ],
-  "score": 5.26,
+  "score": 5.09,
   "date": "2026-12-16"
  },
  {
-  "key": "c94a8b398725dac4",
-  "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-  "url": "https://huggingface.co/papers/2612.21728",
+  "key": "736ec0486106b2ee",
+  "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+  "url": "https://huggingface.co/papers/2612.22951",
   "source": "hf-papers",
   "axes": [
-   "image",
    "model",
-   "threed",
    "video"
   ],
-  "score": 4.97,
+  "score": 7.21,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "93f9e735561805fa",
+  "title": "Go Contributions in the LLM Era",
+  "url": "https://go.dev/blog/llm-era",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 6.81,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "6c948ee05b410d1d",
+  "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+  "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+  "source": "simonwillison",
+  "axes": [
+   "model"
+  ],
+  "score": 6.25,
   "date": "2026-12-16"
  },
  {
@@ -116,88 +169,54 @@
   "axes": [
    "model"
   ],
-  "score": 6.6,
+  "score": 6.22,
   "date": "2026-12-16"
  },
  {
-  "key": "4332f526dae142a3",
-  "title": "datasette-agent-sandbox 0.1a0",
-  "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-  "source": "simonwillison",
+  "key": "2a2c305ee88ec488",
+  "title": "Former Disney Animator Launches Web-Based 2D Animation App",
+  "url": "https://80.lv/articles/former-disney-animator-launches-web-based-2d-animation-app/",
+  "source": "80lv",
   "axes": [
    "model"
   ],
-  "score": 6.59,
+  "score": 6.21,
   "date": "2026-12-16"
  },
  {
-  "key": "26a37d0c5c4134ed",
-  "title": "The judgement bubble",
-  "url": "https://openai.com/index/the-judgement-bubble",
+  "key": "3fad88632f5fc16c",
+  "title": "Gemini Decision 2",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.96,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "3ad3f654eadd8016",
+  "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+  "url": "https://huggingface.co/papers/2612.21257",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 5.84,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "08b7d87655c3e84f",
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
   "source": "openai",
   "axes": [
    "model",
    "people"
   ],
-  "score": 5.48,
-  "date": "2026-12-16"
- },
- {
-  "key": "ae7112b5634745fd",
-  "title": "Dynamic Weird Machine Programming",
-  "url": "https://openai.com/index/dynamic-weird-machine-programming",
-  "source": "openai",
-  "axes": [
-   "model",
-   "people"
-  ],
-  "score": 5.48,
-  "date": "2026-12-16"
- },
- {
-  "key": "0afd4ed72436be92",
-  "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
-  "url": "https://www.namtao.com/it-s-not-wasted-data",
-  "source": "lobsters",
-  "axes": [
-   "model"
-  ],
-  "score": 5.06,
-  "date": "2026-12-16"
- },
- {
-  "key": "db205c2adf95fdc8",
-  "title": "Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction",
-  "url": "https://arxiv.org/abs/2612.23658v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "threed"
-  ],
-  "score": 4.95,
-  "date": "2026-12-16"
- },
- {
-  "key": "7e86ca66e1c8a315",
-  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-  "source": "huggingface-blog",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.91,
-  "date": "2026-12-16"
- },
- {
-  "key": "dc2df79fef5e3ce0",
-  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-  "source": "huggingface-blog",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.89,
+  "score": 5.32,
   "date": "2026-12-16"
  }
 ]
