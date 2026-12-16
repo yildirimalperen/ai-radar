@@ -9,7 +9,7 @@
    "model",
    "people"
   ],
-  "score": 9.45,
+  "score": 9.37,
   "date": "2026-12-16"
  },
  {
@@ -20,7 +20,7 @@
   "axes": [
    "model"
   ],
-  "score": 9.19,
+  "score": 9.1,
   "date": "2026-12-16"
  },
  {
@@ -31,7 +31,7 @@
   "axes": [
    "model"
   ],
-  "score": 8.98,
+  "score": 8.89,
   "date": "2026-12-16"
  },
  {
@@ -43,29 +43,18 @@
    "image",
    "model"
   ],
-  "score": 7.57,
+  "score": 7.5,
   "date": "2026-12-16"
  },
  {
-  "key": "b4fb24384bd4066c",
-  "title": "Epic COO Says AI Could Build a Game Like GTA 6 Game in Months",
-  "url": "https://80.lv/articles/epic-coo-says-ai-could-build-a-game-like-gta-6-game-in-months/",
-  "source": "80lv",
-  "axes": [
-   "game"
-  ],
-  "score": 6.64,
-  "date": "2026-12-16"
- },
- {
-  "key": "d4da6d0289825e0f",
-  "title": "Gemini Decision 2: A frontier decision model",
-  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-  "source": "deepmind",
+  "key": "6c948ee05b410d1d",
+  "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+  "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+  "source": "simonwillison",
   "axes": [
    "model"
   ],
-  "score": 6.42,
+  "score": 6.14,
   "date": "2026-12-16"
  },
  {
@@ -77,7 +66,7 @@
    "image",
    "model"
   ],
-  "score": 5.99,
+  "score": 5.89,
   "date": "2026-12-16"
  },
  {
@@ -90,7 +79,7 @@
    "model",
    "video"
   ],
-  "score": 5.92,
+  "score": 5.85,
   "date": "2026-12-16"
  },
  {
@@ -102,7 +91,7 @@
    "model",
    "video"
   ],
-  "score": 5.77,
+  "score": 5.67,
   "date": "2026-12-16"
  },
  {
@@ -113,18 +102,7 @@
   "axes": [
    "infra"
   ],
-  "score": 5.22,
-  "date": "2026-12-16"
- },
- {
-  "key": "673d7dfce530a30a",
-  "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
-  "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
-  "source": "marktechpost",
-  "axes": [
-   "infra"
-  ],
-  "score": 5.09,
+  "score": 5.15,
   "date": "2026-12-16"
  },
  {
@@ -147,18 +125,21 @@
   "axes": [
    "model"
   ],
-  "score": 6.81,
+  "score": 6.76,
   "date": "2026-12-16"
  },
  {
-  "key": "6c948ee05b410d1d",
-  "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-  "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-  "source": "simonwillison",
+  "key": "2f0b0f50e6271e17",
+  "title": "360°-JEPA: Latent Prediction Is All You Need",
+  "url": "https://huggingface.co/papers/2612.22573",
+  "source": "hf-papers",
   "axes": [
-   "model"
+   "image",
+   "model",
+   "threed",
+   "video"
   ],
-  "score": 6.25,
+  "score": 6.12,
   "date": "2026-12-16"
  },
  {
@@ -169,7 +150,18 @@
   "axes": [
    "model"
   ],
-  "score": 6.22,
+  "score": 6.11,
+  "date": "2026-12-16"
+ },
+ {
+  "key": "4332f526dae142a3",
+  "title": "datasette-agent-sandbox 0.1a0",
+  "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+  "source": "simonwillison",
+  "axes": [
+   "model"
+  ],
+  "score": 6.11,
   "date": "2026-12-16"
  },
  {
@@ -180,43 +172,32 @@
   "axes": [
    "model"
   ],
-  "score": 6.21,
+  "score": 6.04,
   "date": "2026-12-16"
  },
  {
-  "key": "3fad88632f5fc16c",
-  "title": "Gemini Decision 2",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "key": "a5491603a7c68a07",
+  "title": "AI attack tools are making margin calls on tech debt",
+  "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
   "source": "hackernews",
   "axes": [
    "infra",
    "model",
    "people"
   ],
-  "score": 5.96,
+  "score": 6.01,
   "date": "2026-12-16"
  },
  {
-  "key": "3ad3f654eadd8016",
-  "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
-  "url": "https://huggingface.co/papers/2612.21257",
-  "source": "hf-papers",
-  "axes": [
-   "model"
-  ],
-  "score": 5.84,
-  "date": "2026-12-16"
- },
- {
-  "key": "08b7d87655c3e84f",
-  "title": "How Deutsche Telekom turns conversation into connection",
-  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-  "source": "openai",
+  "key": "2f738edb4813e96d",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "source": "google-ai",
   "axes": [
    "model",
    "people"
   ],
-  "score": 5.32,
+  "score": 5.26,
   "date": "2026-12-16"
  }
 ]
