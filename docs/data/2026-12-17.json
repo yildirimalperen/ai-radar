@@ -9,7 +9,7 @@
    "model",
    "people"
   ],
-  "score": 7.76,
+  "score": 7.61,
   "date": "2026-12-17"
  },
  {
@@ -21,7 +21,7 @@
    "model",
    "video"
   ],
-  "score": 7.51,
+  "score": 7.57,
   "date": "2026-12-17"
  },
  {
@@ -33,19 +33,19 @@
    "model",
    "video"
   ],
-  "score": 7.14,
+  "score": 7.4,
   "date": "2026-12-17"
  },
  {
-  "key": "be81482e67ba218c",
-  "title": "How BlendAnything Transfers Motion Between Different Character Rigs",
-  "url": "https://80.lv/articles/how-blendanything-transfers-motion-between-different-character-rigs/",
-  "source": "80lv",
+  "key": "aca1d3d5425586b9",
+  "title": "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine",
+  "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
+  "source": "gamesindustry",
   "axes": [
-   "threed",
-   "video"
+   "game",
+   "people"
   ],
-  "score": 7.03,
+  "score": 6.25,
   "date": "2026-12-17"
  },
  {
@@ -57,7 +57,7 @@
    "image",
    "model"
   ],
-  "score": 6.12,
+  "score": 5.98,
   "date": "2026-12-17"
  },
  {
@@ -70,18 +70,30 @@
    "model",
    "people"
   ],
-  "score": 5.5,
+  "score": 5.39,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "d741e97481d35eae",
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "url": "https://openai.com/business/customer-stories/perfectted",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.31,
   "date": "2026-12-17"
  },
  {
   "key": "ec8e9926acb85fd7",
-  "title": "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
+  "title": "Epic Games COO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
   "url": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
   "source": "gamesindustry",
   "axes": [
    "game"
   ],
-  "score": 5.42,
+  "score": 5.28,
   "date": "2026-12-17"
  },
  {
@@ -93,19 +105,18 @@
    "model",
    "people"
   ],
-  "score": 5.35,
+  "score": 5.21,
   "date": "2026-12-17"
  },
  {
-  "key": "814de2e8b0a8fc3b",
-  "title": "Datasette Enrichments (Datasette Advent Day 16)",
-  "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-  "source": "simonwillison",
+  "key": "31a0215dc239c65a",
+  "title": "NanoRelive: Interactive Video Replay in Real Time",
+  "url": "https://arxiv.org/abs/2612.27224v1",
+  "source": "arxiv-cv",
   "axes": [
-   "infra",
-   "model"
+   "video"
   ],
-  "score": 4.98,
+  "score": 5.05,
   "date": "2026-12-17"
  },
  {
@@ -121,14 +132,27 @@
   "date": "2026-12-17"
  },
  {
-  "key": "1750215160c087cc",
-  "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-  "url": "https://huggingface.co/papers/2612.26190",
+  "key": "b957aacb9e26a271",
+  "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+  "url": "https://huggingface.co/papers/2612.21936",
   "source": "hf-papers",
   "axes": [
-   "video"
+   "model"
   ],
-  "score": 6.42,
+  "score": 6.72,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "617d9c26389919fa",
+  "title": "AI undermines decades of research on effective problem solving",
+  "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.34,
   "date": "2026-12-17"
  },
  {
@@ -141,18 +165,7 @@
    "model",
    "people"
   ],
-  "score": 5.35,
-  "date": "2026-12-17"
- },
- {
-  "key": "31a0215dc239c65a",
-  "title": "NanoRelive: Interactive Video Replay in Real Time",
-  "url": "https://arxiv.org/abs/2612.27224v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "video"
-  ],
-  "score": 5.19,
+  "score": 5.29,
   "date": "2026-12-17"
  },
  {
@@ -163,7 +176,7 @@
   "axes": [
    "threed"
   ],
-  "score": 5.19,
+  "score": 5.04,
   "date": "2026-12-17"
  },
  {
@@ -174,7 +187,7 @@
   "axes": [
    "video"
   ],
-  "score": 5.07,
+  "score": 4.95,
   "date": "2026-12-17"
  },
  {
@@ -185,19 +198,19 @@
   "axes": [
    "video"
   ],
-  "score": 5.04,
+  "score": 4.84,
   "date": "2026-12-17"
  },
  {
-  "key": "5e4a38953f7b01b4",
-  "title": "xkcd 3338: Internet Friends",
-  "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-  "source": "simonwillison",
+  "key": "845d810e0d517fef",
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "source": "openai",
   "axes": [
-   "infra",
-   "model"
+   "model",
+   "people"
   ],
-  "score": 4.92,
+  "score": 4.83,
   "date": "2026-12-17"
  }
 ]
