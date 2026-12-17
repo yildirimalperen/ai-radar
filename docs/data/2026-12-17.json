@@ -1,0 +1,203 @@
+[
+ {
+  "key": "c9214da11a3f1fbc",
+  "title": "I don't want your goddamn Claude output",
+  "url": "https://news.ycombinator.com/item?id=50927814",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.76,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "e47ed40ae04d2e55",
+  "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+  "url": "https://huggingface.co/papers/2612.25958",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 7.51,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "4173616ea2320c6d",
+  "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+  "url": "https://huggingface.co/papers/2612.26075",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 7.14,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "be81482e67ba218c",
+  "title": "How BlendAnything Transfers Motion Between Different Character Rigs",
+  "url": "https://80.lv/articles/how-blendanything-transfers-motion-between-different-character-rigs/",
+  "source": "80lv",
+  "axes": [
+   "threed",
+   "video"
+  ],
+  "score": 7.03,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "2b7583c795603d29",
+  "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+  "url": "https://arxiv.org/abs/2612.27228v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 6.12,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "c6d9370e7bdb3683",
+  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+  "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.5,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "ec8e9926acb85fd7",
+  "title": "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
+  "url": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
+  "source": "gamesindustry",
+  "axes": [
+   "game"
+  ],
+  "score": 5.42,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "ab9c44593c7433c8",
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "source": "deepmind",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.35,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "814de2e8b0a8fc3b",
+  "title": "Datasette Enrichments (Datasette Advent Day 16)",
+  "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.98,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "3cbb9eb243ed70a8",
+  "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+  "url": "https://huggingface.co/papers/2612.23913",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 6.95,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "1750215160c087cc",
+  "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+  "url": "https://huggingface.co/papers/2612.26190",
+  "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 6.42,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "bfe895fa59fa427a",
+  "title": "Opensky – Open-source alternative to OpenAI Skydive",
+  "url": "https://github.com/saadkamal/opensky",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.35,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "31a0215dc239c65a",
+  "title": "NanoRelive: Interactive Video Replay in Real Time",
+  "url": "https://arxiv.org/abs/2612.27224v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 5.19,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "61999f22d852f77b",
+  "title": "Perceptually Uniform Sliders for 3D Editing",
+  "url": "https://arxiv.org/abs/2612.27192v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "threed"
+  ],
+  "score": 5.19,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "a344e8b8c051ebcd",
+  "title": "PMM: Physicalizing the Motion Manifold through Supervised Tracking",
+  "url": "https://arxiv.org/abs/2612.26671v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "video"
+  ],
+  "score": 5.07,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "55f59d4bdd5d7605",
+  "title": "How Higgsfield built a fast-growing business around AI video",
+  "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+  "source": "techcrunch-ai",
+  "axes": [
+   "video"
+  ],
+  "score": 5.04,
+  "date": "2026-12-17"
+ },
+ {
+  "key": "5e4a38953f7b01b4",
+  "title": "xkcd 3338: Internet Friends",
+  "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.92,
+  "date": "2026-12-17"
+ }
+]
