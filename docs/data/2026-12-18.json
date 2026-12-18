@@ -1,0 +1,226 @@
+[
+ {
+  "key": "80ea76fd34423453",
+  "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+  "url": "https://huggingface.co/papers/2612.29238",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 8.37,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "f6257d65c372a4f5",
+  "title": "Mistral 5 Nano and Flash",
+  "url": "https://mistral.ai/news/mistral-5/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.58,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "46cecfc883ef16fc",
+  "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
+  "url": "https://huggingface.co/papers/2612.21694",
+  "source": "hf-papers",
+  "axes": [
+   "game",
+   "video"
+  ],
+  "score": 6.94,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "f257f91bfe8761a7",
+  "title": "Epic COO Outlines How AI Could Make a GTA-Style Game in Months",
+  "url": "https://80.lv/articles/epic-coo-outlines-how-ai-could-make-a-gta-style-game-in-months/",
+  "source": "80lv",
+  "axes": [
+   "game"
+  ],
+  "score": 6.89,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "802d56c6296960d2",
+  "title": "Claude Conjectures",
+  "url": "https://www.anthropic.com/conjectures",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.8,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "5caffdecca2a350e",
+  "title": "llm-openai-via-codex 0.1a1",
+  "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+  "source": "simonwillison",
+  "axes": [
+   "model"
+  ],
+  "score": 6.7,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "cd0114614572ab70",
+  "title": "Nano Banana 3 brings precise creative control to your images",
+  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+  "source": "deepmind",
+  "axes": [
+   "image"
+  ],
+  "score": 6.58,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "e611b6ebd468216f",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "source": "google-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 6.2,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "bcbfd4212a7d2b12",
+  "title": "SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing",
+  "url": "https://arxiv.org/abs/2612.29054v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "image",
+   "threed"
+  ],
+  "score": 6.16,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "4279baf1f9a41f3c",
+  "title": "Search Live adds new visual responses for your voice conversations.",
+  "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "source": "google-ai",
+  "axes": [
+   "image"
+  ],
+  "score": 6.08,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "2055053e9c7919d8",
+  "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
+  "url": "https://huggingface.co/papers/2612.25719",
+  "source": "hf-papers",
+  "axes": [
+   "people"
+  ],
+  "score": 4.51,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "ef4523ea5c705f14",
+  "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+  "url": "https://huggingface.co/papers/2612.27404",
+  "source": "hf-papers",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 6.77,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "496e329c31e92236",
+  "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+  "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.26,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "d4e5b12e63464a75",
+  "title": "PEAR-Go: Learning to Use Robots Efficiently",
+  "url": "https://huggingface.co/papers/2612.29072",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 5.73,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "27a69315d4a64261",
+  "title": "Global post-election report",
+  "url": "https://openai.com/index/global-post-election-report",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.27,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "c2fa9775326d5d3d",
+  "title": "AMoMo: The Future as a Query for World Motion Models",
+  "url": "https://arxiv.org/abs/2612.29449v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 5.19,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "72999df36c3077a4",
+  "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+  "url": "https://arxiv.org/abs/2612.29448v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 5.19,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "cc170df2d882b19e",
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "source": "huggingface-blog",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 5.18,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "fe80ecd294924105",
+  "title": "PhysPony: Physics-Aware Global Horse Motion Reconstruction from In-the-Wild Videos",
+  "url": "https://arxiv.org/abs/2612.29285v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "video"
+  ],
+  "score": 5.17,
+  "date": "2026-12-18"
+ }
+]
