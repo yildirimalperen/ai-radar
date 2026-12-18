@@ -8,7 +8,7 @@
    "model",
    "video"
   ],
-  "score": 8.37,
+  "score": 8.19,
   "date": "2026-12-18"
  },
  {
@@ -21,19 +21,7 @@
    "model",
    "people"
   ],
-  "score": 7.58,
-  "date": "2026-12-18"
- },
- {
-  "key": "46cecfc883ef16fc",
-  "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
-  "url": "https://huggingface.co/papers/2612.21694",
-  "source": "hf-papers",
-  "axes": [
-   "game",
-   "video"
-  ],
-  "score": 6.94,
+  "score": 7.47,
   "date": "2026-12-18"
  },
  {
@@ -44,20 +32,30 @@
   "axes": [
    "game"
   ],
-  "score": 6.89,
+  "score": 6.68,
   "date": "2026-12-18"
  },
  {
-  "key": "802d56c6296960d2",
-  "title": "Claude Conjectures",
-  "url": "https://www.anthropic.com/conjectures",
-  "source": "hackernews",
+  "key": "1cccce48f3f88bb2",
+  "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+  "url": "https://huggingface.co/papers/2612.29160",
+  "source": "hf-papers",
   "axes": [
    "infra",
-   "model",
    "people"
   ],
-  "score": 6.8,
+  "score": 6.62,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "6cf2458d6e80c165",
+  "title": "Artist Shows Handmade Paper Stop-Motion Short \"Knight and the Snail\"",
+  "url": "https://80.lv/articles/artist-shows-handmade-paper-stop-motion-short-knight-and-the-snail/",
+  "source": "80lv",
+  "axes": [
+   "video"
+  ],
+  "score": 6.52,
   "date": "2026-12-18"
  },
  {
@@ -68,41 +66,7 @@
   "axes": [
    "model"
   ],
-  "score": 6.7,
-  "date": "2026-12-18"
- },
- {
-  "key": "cd0114614572ab70",
-  "title": "Nano Banana 3 brings precise creative control to your images",
-  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-  "source": "deepmind",
-  "axes": [
-   "image"
-  ],
-  "score": 6.58,
-  "date": "2026-12-18"
- },
- {
-  "key": "e611b6ebd468216f",
-  "title": "Introducing EmbeddingGemma for Biomedicine",
-  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-  "source": "google-ai",
-  "axes": [
-   "model"
-  ],
-  "score": 6.2,
-  "date": "2026-12-18"
- },
- {
-  "key": "bcbfd4212a7d2b12",
-  "title": "SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing",
-  "url": "https://arxiv.org/abs/2612.29054v1",
-  "source": "arxiv-gr",
-  "axes": [
-   "image",
-   "threed"
-  ],
-  "score": 6.16,
+  "score": 6.5,
   "date": "2026-12-18"
  },
  {
@@ -117,26 +81,61 @@
   "date": "2026-12-18"
  },
  {
-  "key": "2055053e9c7919d8",
-  "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
-  "url": "https://huggingface.co/papers/2612.25719",
-  "source": "hf-papers",
+  "key": "802d56c6296960d2",
+  "title": "Claude Conjectures",
+  "url": "https://www.anthropic.com/conjectures",
+  "source": "hackernews",
   "axes": [
+   "infra",
+   "model",
    "people"
   ],
-  "score": 4.51,
+  "score": 6.08,
   "date": "2026-12-18"
  },
  {
-  "key": "ef4523ea5c705f14",
-  "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-  "url": "https://huggingface.co/papers/2612.27404",
-  "source": "hf-papers",
+  "key": "e611b6ebd468216f",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "source": "google-ai",
   "axes": [
-   "infra",
    "model"
   ],
-  "score": 6.77,
+  "score": 6.07,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "bcbfd4212a7d2b12",
+  "title": "SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing",
+  "url": "https://arxiv.org/abs/2612.29054v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "image",
+   "threed"
+  ],
+  "score": 6.04,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "919a03e99b931b8b",
+  "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+  "url": "https://huggingface.co/papers/2612.23279",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 6.78,
+  "date": "2026-12-18"
+ },
+ {
+  "key": "14df6b9777e9e2a9",
+  "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+  "url": "https://huggingface.co/papers/2612.28590",
+  "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 6.67,
   "date": "2026-12-18"
  },
  {
@@ -149,21 +148,18 @@
    "model",
    "people"
   ],
-  "score": 6.26,
+  "score": 5.62,
   "date": "2026-12-18"
  },
  {
-  "key": "d4e5b12e63464a75",
-  "title": "PEAR-Go: Learning to Use Robots Efficiently",
-  "url": "https://huggingface.co/papers/2612.29072",
-  "source": "hf-papers",
+  "key": "a253c65923c16b7e",
+  "title": "How Elm Park Labs used AI to put experts in charge of VR training",
+  "url": "https://unity.com/blog/elm-park-labs-vr-training",
+  "source": "unity",
   "axes": [
-   "image",
-   "model",
-   "threed",
-   "video"
+   "model"
   ],
-  "score": 5.73,
+  "score": 5.26,
   "date": "2026-12-18"
  },
  {
@@ -175,7 +171,7 @@
    "model",
    "people"
   ],
-  "score": 5.27,
+  "score": 5.14,
   "date": "2026-12-18"
  },
  {
@@ -186,7 +182,7 @@
   "axes": [
    "video"
   ],
-  "score": 5.19,
+  "score": 5.06,
   "date": "2026-12-18"
  },
  {
@@ -197,19 +193,7 @@
   "axes": [
    "video"
   ],
-  "score": 5.19,
-  "date": "2026-12-18"
- },
- {
-  "key": "cc170df2d882b19e",
-  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-  "source": "huggingface-blog",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 5.18,
+  "score": 5.06,
   "date": "2026-12-18"
  },
  {
@@ -220,7 +204,7 @@
   "axes": [
    "video"
   ],
-  "score": 5.17,
+  "score": 5.04,
   "date": "2026-12-18"
  }
 ]
