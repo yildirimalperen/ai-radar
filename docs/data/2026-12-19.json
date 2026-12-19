@@ -1,0 +1,207 @@
+[
+ {
+  "key": "7073e6969bb381ea",
+  "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+  "url": "https://huggingface.co/papers/2612.28817",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "threed"
+  ],
+  "score": 7.74,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "f574301e12057f50",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "source": "openai",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 7.64,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "c94ac4ab44d765f3",
+  "title": "Gemini Helium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.3,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "3bddf4ebb73ff8f7",
+  "title": "Anthropic's Rattle Language",
+  "url": "https://github.com/anthropics/rattle",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.11,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "a5e503edbc6f616b",
+  "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+  "url": "https://huggingface.co/papers/2612.29130",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 7.05,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "aaef22d0a9cb33cb",
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "source": "huggingface-blog",
+  "axes": [
+   "image"
+  ],
+  "score": 6.5,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "9730b63cad4dac66",
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "url": "https://openai.com/business/customer-stories/qodo",
+  "source": "openai",
+  "axes": [
+   "people"
+  ],
+  "score": 5.24,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "117af210775ede1f",
+  "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+  "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.92,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "a7048ce7c206b45e",
+  "title": "datasette-import-from-url 0.1a1",
+  "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.87,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "57e11d200e19d158",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "url": "https://openai.com/index/human-oversight-of-ai-research",
+  "source": "openai",
+  "axes": [
+   "model"
+  ],
+  "score": 6.57,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "ffc25ee85d30ace2",
+  "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+  "url": "https://huggingface.co/papers/2612.29005",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 6.21,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "9e9527a9a9af41fa",
+  "title": "Lies, damned lies, and AI benchmarks",
+  "url": "https://hamel.dev/blog/posts/benchmarks/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.91,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "7d8ed6409d8698ff",
+  "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+  "url": "https://huggingface.co/papers/2612.29132",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 5.22,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "dd5c95fbbb948e31",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.06,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "758c76a97bef665c",
+  "title": "datasette-open-data-search 0.1a0",
+  "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.87,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "09cfabee118ff63a",
+  "title": "ijson-pyodide 3.6.0.post1",
+  "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.79,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "fd1fd3d73d973653",
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "source": "google-ai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.75,
+  "date": "2026-12-19"
+ }
+]
