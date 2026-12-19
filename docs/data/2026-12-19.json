@@ -1,5 +1,18 @@
 [
  {
+  "key": "b5a67b345ea67434",
+  "title": "Expanding our safeguards on AI research",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 8.72,
+  "date": "2026-12-19"
+ },
+ {
   "key": "7073e6969bb381ea",
   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
   "url": "https://huggingface.co/papers/2612.28817",
@@ -8,7 +21,7 @@
    "model",
    "threed"
   ],
-  "score": 7.74,
+  "score": 7.68,
   "date": "2026-12-19"
  },
  {
@@ -20,7 +33,101 @@
    "model",
    "video"
   ],
-  "score": 7.64,
+  "score": 7.55,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "a5e503edbc6f616b",
+  "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+  "url": "https://huggingface.co/papers/2612.29130",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 6.98,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "aaef22d0a9cb33cb",
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "source": "huggingface-blog",
+  "axes": [
+   "image"
+  ],
+  "score": 6.43,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "429829991abf703f",
+  "title": "GTA VI Now Playable at 30 FPS on Linux",
+  "url": "https://portwatch-vi.xyz/",
+  "source": "hackernews",
+  "axes": [
+   "game"
+  ],
+  "score": 5.38,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "9730b63cad4dac66",
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "url": "https://openai.com/business/customer-stories/qodo",
+  "source": "openai",
+  "axes": [
+   "people"
+  ],
+  "score": 5.17,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "117af210775ede1f",
+  "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+  "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.77,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "a7048ce7c206b45e",
+  "title": "datasette-import-from-url 0.1a1",
+  "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.73,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "fd1fd3d73d973653",
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "source": "google-ai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.63,
+  "date": "2026-12-19"
+ },
+ {
+  "key": "70215847edb485e9",
+  "title": "Three bugs in Anthropic's verified Rattle parser",
+  "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.81,
   "date": "2026-12-19"
  },
  {
@@ -33,78 +140,7 @@
    "model",
    "people"
   ],
-  "score": 7.3,
-  "date": "2026-12-19"
- },
- {
-  "key": "3bddf4ebb73ff8f7",
-  "title": "Anthropic's Rattle Language",
-  "url": "https://github.com/anthropics/rattle",
-  "source": "hackernews",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 7.11,
-  "date": "2026-12-19"
- },
- {
-  "key": "a5e503edbc6f616b",
-  "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-  "url": "https://huggingface.co/papers/2612.29130",
-  "source": "hf-papers",
-  "axes": [
-   "model",
-   "video"
-  ],
-  "score": 7.05,
-  "date": "2026-12-19"
- },
- {
-  "key": "aaef22d0a9cb33cb",
-  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-  "source": "huggingface-blog",
-  "axes": [
-   "image"
-  ],
-  "score": 6.5,
-  "date": "2026-12-19"
- },
- {
-  "key": "9730b63cad4dac66",
-  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-  "url": "https://openai.com/business/customer-stories/qodo",
-  "source": "openai",
-  "axes": [
-   "people"
-  ],
-  "score": 5.24,
-  "date": "2026-12-19"
- },
- {
-  "key": "117af210775ede1f",
-  "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-  "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-  "source": "simonwillison",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.92,
-  "date": "2026-12-19"
- },
- {
-  "key": "a7048ce7c206b45e",
-  "title": "datasette-import-from-url 0.1a1",
-  "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-  "source": "simonwillison",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.87,
+  "score": 6.67,
   "date": "2026-12-19"
  },
  {
@@ -115,7 +151,7 @@
   "axes": [
    "model"
   ],
-  "score": 6.57,
+  "score": 6.46,
   "date": "2026-12-19"
  },
  {
@@ -126,20 +162,7 @@
   "axes": [
    "model"
   ],
-  "score": 6.21,
-  "date": "2026-12-19"
- },
- {
-  "key": "9e9527a9a9af41fa",
-  "title": "Lies, damned lies, and AI benchmarks",
-  "url": "https://hamel.dev/blog/posts/benchmarks/",
-  "source": "hackernews",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 5.91,
+  "score": 6.14,
   "date": "2026-12-19"
  },
  {
@@ -153,7 +176,7 @@
    "threed",
    "video"
   ],
-  "score": 5.22,
+  "score": 5.13,
   "date": "2026-12-19"
  },
  {
@@ -165,7 +188,7 @@
    "model",
    "people"
   ],
-  "score": 5.06,
+  "score": 4.97,
   "date": "2026-12-19"
  },
  {
@@ -177,7 +200,7 @@
    "infra",
    "model"
   ],
-  "score": 4.87,
+  "score": 4.73,
   "date": "2026-12-19"
  },
  {
@@ -189,19 +212,7 @@
    "infra",
    "model"
   ],
-  "score": 4.79,
-  "date": "2026-12-19"
- },
- {
-  "key": "fd1fd3d73d973653",
-  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-  "source": "google-ai",
-  "axes": [
-   "model",
-   "people"
-  ],
-  "score": 4.75,
+  "score": 4.67,
   "date": "2026-12-19"
  }
 ]
