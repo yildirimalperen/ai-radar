@@ -1,16 +1,5 @@
 [
  {
-  "key": "a2d2ac6e890ad8f6",
-  "title": "Don't pay Claude API rates",
-  "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-  "source": "hackernews",
-  "axes": [
-   "infra"
-  ],
-  "score": 7.64,
-  "date": "2026-12-20"
- },
- {
   "key": "000a87a8c79e48e3",
   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
   "url": "https://github.com/the-shop/mitnc",
@@ -20,7 +9,18 @@
    "model",
    "people"
   ],
-  "score": 7.58,
+  "score": 7.48,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "a2d2ac6e890ad8f6",
+  "title": "Don't pay Claude API rates",
+  "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "source": "hackernews",
+  "axes": [
+   "infra"
+  ],
+  "score": 7.41,
   "date": "2026-12-20"
  },
  {
@@ -31,7 +31,7 @@
   "axes": [
    "model"
   ],
-  "score": 6.09,
+  "score": 5.99,
   "date": "2026-12-20"
  },
  {
@@ -43,18 +43,7 @@
    "infra",
    "model"
   ],
-  "score": 4.99,
-  "date": "2026-12-20"
- },
- {
-  "key": "06a8ade71570a706",
-  "title": "Of course AI can’t make GTA VI",
-  "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-  "source": "verge-ai",
-  "axes": [
-   "game"
-  ],
-  "score": 4.78,
+  "score": 4.84,
   "date": "2026-12-20"
  },
  {
@@ -72,14 +61,26 @@
   "date": "2026-12-20"
  },
  {
-  "key": "de142d52b0487bd4",
-  "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-  "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
-  "source": "marktechpost",
+  "key": "06a8ade71570a706",
+  "title": "Of course AI can’t make GTA VI",
+  "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+  "source": "verge-ai",
   "axes": [
-   "model"
+   "game"
   ],
   "score": 4.67,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "c4e1d59cdd9296d1",
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.61,
   "date": "2026-12-20"
  },
  {
@@ -92,19 +93,7 @@
    "model",
    "people"
   ],
-  "score": 7.57,
-  "date": "2026-12-20"
- },
- {
-  "key": "c4e1d59cdd9296d1",
-  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-  "source": "openai",
-  "axes": [
-   "model",
-   "people"
-  ],
-  "score": 4.64,
+  "score": 7.47,
   "date": "2026-12-20"
  },
  {
@@ -116,31 +105,30 @@
    "model",
    "people"
   ],
-  "score": 4.64,
+  "score": 4.61,
   "date": "2026-12-20"
  },
  {
-  "key": "8f5a132f5e47a457",
-  "title": "Lyria 4: Evolving music generation into co-production",
-  "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-  "source": "deepmind",
+  "key": "cc20da5f96a87558",
+  "title": "From better models to faster inference with Etched",
+  "url": "https://openai.com/index/faster-inference-with-etched",
+  "source": "openai",
   "axes": [
    "model",
    "people"
   ],
-  "score": 4.49,
+  "score": 4.61,
   "date": "2026-12-20"
  },
  {
-  "key": "846777d3eefc1db2",
-  "title": "Easing power grid congestion",
-  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-  "source": "deepmind",
+  "key": "de142d52b0487bd4",
+  "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+  "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+  "source": "marktechpost",
   "axes": [
-   "model",
-   "people"
+   "model"
   ],
-  "score": 4.49,
+  "score": 4.48,
   "date": "2026-12-20"
  },
  {
@@ -151,7 +139,7 @@
   "axes": [
    "video"
   ],
-  "score": 4.48,
+  "score": 4.46,
   "date": "2026-12-20"
  },
  {
@@ -162,7 +150,7 @@
   "axes": [
    "video"
   ],
-  "score": 4.48,
+  "score": 4.46,
   "date": "2026-12-20"
  },
  {
@@ -177,6 +165,18 @@
    "video"
   ],
   "score": 4.45,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "df97e71028e0f9f2",
+  "title": "datasette-unsafe-root-for-all 0.1a0",
+  "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.24,
   "date": "2026-12-20"
  }
 ]
