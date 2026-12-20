@@ -1,0 +1,182 @@
+[
+ {
+  "key": "a2d2ac6e890ad8f6",
+  "title": "Don't pay Claude API rates",
+  "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "source": "hackernews",
+  "axes": [
+   "infra"
+  ],
+  "score": 7.64,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "000a87a8c79e48e3",
+  "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+  "url": "https://github.com/the-shop/mitnc",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.58,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "fb84a056dbf7b44d",
+  "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+  "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+  "source": "ahead-of-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 6.09,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "33b4743fd64e6316",
+  "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+  "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.99,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "06a8ade71570a706",
+  "title": "Of course AI can’t make GTA VI",
+  "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+  "source": "verge-ai",
+  "axes": [
+   "game"
+  ],
+  "score": 4.78,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "135251983d89f47c",
+  "title": "FEAL: The First Exam for Agentic Laboratories",
+  "url": "https://huggingface.co/papers/2612.25628",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.68,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "de142d52b0487bd4",
+  "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+  "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+  "source": "marktechpost",
+  "axes": [
+   "model"
+  ],
+  "score": 4.67,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "e4103272ae67c3e6",
+  "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+  "url": "https://twitter.com/mark_k/status/2134189805395120497",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.57,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "c4e1d59cdd9296d1",
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.64,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "4857f16b7a7f419a",
+  "title": "Market beyond your means",
+  "url": "https://openai.com/index/market-beyond-your-means",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.64,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "8f5a132f5e47a457",
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+  "source": "deepmind",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.49,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "846777d3eefc1db2",
+  "title": "Easing power grid congestion",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "source": "deepmind",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.49,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "f987ef521d797afb",
+  "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+  "url": "https://arxiv.org/abs/2612.29444v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 4.48,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "8ddf718cd09e0460",
+  "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+  "url": "https://arxiv.org/abs/2612.29445v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 4.48,
+  "date": "2026-12-20"
+ },
+ {
+  "key": "32db922d4ac77da0",
+  "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+  "url": "https://huggingface.co/papers/2612.26210",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.45,
+  "date": "2026-12-20"
+ }
+]
