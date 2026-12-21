@@ -1,0 +1,154 @@
+[
+ {
+  "key": "bcc8316c82db07ab",
+  "title": "Goodbye, Anthropic",
+  "url": "https://verne.sh/goodbye-anthropic/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.72,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "f2ae93921a213f43",
+  "title": "Anthropic to block Claude from being used to pretrain new AI models",
+  "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.63,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "f488dc9f4668adc5",
+  "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+  "url": "https://huggingface.co/papers/2612.31363",
+  "source": "hf-papers",
+  "axes": [
+   "threed"
+  ],
+  "score": 7.42,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "668d2e84f43d51f0",
+  "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+  "url": "https://huggingface.co/papers/2612.28863",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 5.61,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "dc00d97ed6b17936",
+  "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+  "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+  "source": "marktechpost",
+  "axes": [
+   "model"
+  ],
+  "score": 5.51,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "8a7b7c558edf9709",
+  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+  "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.46,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "13414c74f3a67ad7",
+  "title": "Block Anthropic traffic from your websites",
+  "url": "https://github.com/LEXUGE/robotic",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.44,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "18ebe434ea61027e",
+  "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+  "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+  "source": "lobsters",
+  "axes": [
+   "model"
+  ],
+  "score": 5.01,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "888a724edf1d659b",
+  "title": "The Web Component (Datasette Advent Day 20)",
+  "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.92,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "3402752bda14b820",
+  "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+  "url": "https://arxiv.org/abs/2612.31360v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed"
+  ],
+  "score": 4.48,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "ac1e2d277234ca21",
+  "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+  "source": "verge-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 4.47,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "09fb6c50e74a9bc7",
+  "title": "Fast Normal Integration for Photometric Stereo Using Coarse-to-Fine Meshing",
+  "url": "https://arxiv.org/abs/2612.30313v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "threed"
+  ],
+  "score": 4.43,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "546dd44971e5e557",
+  "title": "Generative World Chronology",
+  "url": "https://arxiv.org/abs/2612.29737v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "video"
+  ],
+  "score": 4.39,
+  "date": "2026-12-21"
+ }
+]
