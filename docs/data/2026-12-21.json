@@ -1,28 +1,15 @@
 [
  {
-  "key": "bcc8316c82db07ab",
-  "title": "Goodbye, Anthropic",
-  "url": "https://verne.sh/goodbye-anthropic/",
+  "key": "27b9061071c1973e",
+  "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+  "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
   "source": "hackernews",
   "axes": [
    "infra",
    "model",
    "people"
   ],
-  "score": 7.72,
-  "date": "2026-12-21"
- },
- {
-  "key": "f2ae93921a213f43",
-  "title": "Anthropic to block Claude from being used to pretrain new AI models",
-  "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-  "source": "hackernews",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 7.63,
+  "score": 7.77,
   "date": "2026-12-21"
  },
  {
@@ -33,7 +20,42 @@
   "axes": [
    "threed"
   ],
-  "score": 7.42,
+  "score": 7.68,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "bcc8316c82db07ab",
+  "title": "Goodbye, Anthropic",
+  "url": "https://verne.sh/goodbye-anthropic/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.55,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "f8468d02ca0ce418",
+  "title": "The next generation of game development",
+  "url": "https://openai.com/index/next-generation-game-development",
+  "source": "openai",
+  "axes": [
+   "game"
+  ],
+  "score": 7.51,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "28862bd967868f91",
+  "title": "Introducing OpenAI Voyager",
+  "url": "https://openai.com/index/voyager",
+  "source": "openai",
+  "axes": [
+   "model"
+  ],
+  "score": 7.16,
   "date": "2026-12-21"
  },
  {
@@ -44,31 +66,18 @@
   "axes": [
    "model"
   ],
-  "score": 5.61,
+  "score": 5.75,
   "date": "2026-12-21"
  },
  {
-  "key": "dc00d97ed6b17936",
-  "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
-  "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
-  "source": "marktechpost",
+  "key": "173adead4a081755",
+  "title": "Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review",
+  "url": "https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review",
+  "source": "gamesindustry",
   "axes": [
-   "model"
+   "game"
   ],
-  "score": 5.51,
-  "date": "2026-12-21"
- },
- {
-  "key": "8a7b7c558edf9709",
-  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-  "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-  "source": "hackernews",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 7.46,
+  "score": 5.75,
   "date": "2026-12-21"
  },
  {
@@ -81,18 +90,78 @@
    "model",
    "people"
   ],
-  "score": 7.44,
+  "score": 7.29,
   "date": "2026-12-21"
  },
  {
-  "key": "18ebe434ea61027e",
-  "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
-  "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-  "source": "lobsters",
+  "key": "0da6105bda699bfe",
+  "title": "I got a live feed of everyone's Gemini chat titles",
+  "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.72,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "d7e18d5f93af15b4",
+  "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+  "url": "https://huggingface.co/papers/2612.29491",
+  "source": "hf-papers",
   "axes": [
    "model"
   ],
-  "score": 5.01,
+  "score": 5.61,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "f6d451a222825d37",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "url": "https://openai.com/index/gpt-ada-physics",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.42,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "dc00d97ed6b17936",
+  "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+  "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+  "source": "marktechpost",
+  "axes": [
+   "model"
+  ],
+  "score": 5.26,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "52558208cd20984d",
+  "title": "Instinct is the first AI agent given access to Amazon listings",
+  "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+  "source": "verge-ai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.1,
+  "date": "2026-12-21"
+ },
+ {
+  "key": "06948f5bfd1cca15",
+  "title": "Can Video Generation Models Really Learn to Reason?",
+  "url": "https://huggingface.co/papers/2612.19990",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 5.06,
   "date": "2026-12-21"
  },
  {
@@ -104,51 +173,7 @@
    "infra",
    "model"
   ],
-  "score": 4.92,
-  "date": "2026-12-21"
- },
- {
-  "key": "3402752bda14b820",
-  "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
-  "url": "https://arxiv.org/abs/2612.31360v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "threed"
-  ],
-  "score": 4.48,
-  "date": "2026-12-21"
- },
- {
-  "key": "ac1e2d277234ca21",
-  "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-  "source": "verge-ai",
-  "axes": [
-   "model"
-  ],
-  "score": 4.47,
-  "date": "2026-12-21"
- },
- {
-  "key": "09fb6c50e74a9bc7",
-  "title": "Fast Normal Integration for Photometric Stereo Using Coarse-to-Fine Meshing",
-  "url": "https://arxiv.org/abs/2612.30313v1",
-  "source": "arxiv-gr",
-  "axes": [
-   "threed"
-  ],
-  "score": 4.43,
-  "date": "2026-12-21"
- },
- {
-  "key": "546dd44971e5e557",
-  "title": "Generative World Chronology",
-  "url": "https://arxiv.org/abs/2612.29737v1",
-  "source": "arxiv-gr",
-  "axes": [
-   "video"
-  ],
-  "score": 4.39,
+  "score": 4.71,
   "date": "2026-12-21"
  }
 ]
