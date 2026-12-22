@@ -1,26 +1,40 @@
 [
  {
-  "key": "592fd89f2e9c2e1a",
-  "title": "Upload your agent logs to accelerate open-source LLM research",
-  "url": "https://commontraces.org/",
-  "source": "hackernews",
-  "axes": [
-   "model"
-  ],
-  "score": 8.01,
-  "date": "2026-12-22"
- },
- {
-  "key": "0be9d5625fcba151",
-  "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-  "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+  "key": "02bfc78d6ca903dd",
+  "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+  "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
   "source": "hackernews",
   "axes": [
    "infra",
    "model",
    "people"
   ],
-  "score": 7.68,
+  "score": 7.73,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "822de9751b872f39",
+  "title": "I'm canceling my Anthropic Max subscription",
+  "url": "https://news.ycombinator.com/item?id=51002983",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.42,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "a2e3d78e0d83026c",
+  "title": "Epic Games Updates Its Terms to Ban Generative AI Training on Its Products",
+  "url": "https://80.lv/articles/epic-games-updates-its-terms-to-ban-generative-ai-training-on-its-products/",
+  "source": "80lv",
+  "axes": [
+   "game",
+   "model"
+  ],
+  "score": 7.41,
   "date": "2026-12-22"
  },
  {
@@ -31,7 +45,7 @@
   "axes": [
    "threed"
   ],
-  "score": 6.37,
+  "score": 6.52,
   "date": "2026-12-22"
  },
  {
@@ -42,7 +56,7 @@
   "axes": [
    "model"
   ],
-  "score": 6.32,
+  "score": 6.25,
   "date": "2026-12-22"
  },
  {
@@ -54,7 +68,7 @@
    "image",
    "video"
   ],
-  "score": 6.22,
+  "score": 6.07,
   "date": "2026-12-22"
  },
  {
@@ -66,7 +80,7 @@
    "model",
    "people"
   ],
-  "score": 6.13,
+  "score": 6.05,
   "date": "2026-12-22"
  },
  {
@@ -78,7 +92,7 @@
    "infra",
    "video"
   ],
-  "score": 5.67,
+  "score": 5.52,
   "date": "2026-12-22"
  },
  {
@@ -90,7 +104,7 @@
    "model",
    "threed"
   ],
-  "score": 5.36,
+  "score": 5.3,
   "date": "2026-12-22"
  },
  {
@@ -112,20 +126,54 @@
   "axes": [
    "model"
   ],
-  "score": 6.72,
+  "score": 7.3,
   "date": "2026-12-22"
  },
  {
-  "key": "60591cc36bfc8f16",
-  "title": "I hope Anthropic don’t bring an end to our luck",
-  "url": "https://simmsreeve.com/blog/lucky/",
+  "key": "592fd89f2e9c2e1a",
+  "title": "Upload your agent logs to accelerate open-source LLM research",
+  "url": "https://commontraces.org/",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 7.18,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "9031b77ccae897f5",
+  "title": "Ask HN: Where did you move to from Claude Code",
+  "url": "https://news.ycombinator.com/item?id=51002896",
   "source": "hackernews",
   "axes": [
    "infra",
    "model",
    "people"
   ],
-  "score": 6.33,
+  "score": 7.1,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "f11c42efaa155fc2",
+  "title": "Bringing real-time security oversight to AI agents",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "source": "deepmind",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.8,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "df80355aefd4830d",
+  "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+  "url": "https://huggingface.co/papers/2612.33656",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 5.78,
   "date": "2026-12-22"
  },
  {
@@ -137,21 +185,7 @@
    "infra",
    "threed"
   ],
-  "score": 5.18,
-  "date": "2026-12-22"
- },
- {
-  "key": "1970f5093b345fab",
-  "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
-  "url": "https://huggingface.co/papers/2612.34071",
-  "source": "hf-papers",
-  "axes": [
-   "image",
-   "model",
-   "threed",
-   "video"
-  ],
-  "score": 5.11,
+  "score": 5.04,
   "date": "2026-12-22"
  },
  {
@@ -162,19 +196,7 @@
   "axes": [
    "threed"
   ],
-  "score": 4.98,
-  "date": "2026-12-22"
- },
- {
-  "key": "3e27bd74c66e86e2",
-  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-  "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-  "source": "simonwillison",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.96,
+  "score": 4.87,
   "date": "2026-12-22"
  },
  {
@@ -185,19 +207,7 @@
   "axes": [
    "threed"
   ],
-  "score": 4.93,
-  "date": "2026-12-22"
- },
- {
-  "key": "0ad1f75f51432626",
-  "title": "Datasette Files (Datasette Advent Day 21)",
-  "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-  "source": "simonwillison",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.85,
+  "score": 4.83,
   "date": "2026-12-22"
  }
 ]
