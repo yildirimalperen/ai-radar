@@ -1,0 +1,203 @@
+[
+ {
+  "key": "592fd89f2e9c2e1a",
+  "title": "Upload your agent logs to accelerate open-source LLM research",
+  "url": "https://commontraces.org/",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 8.01,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "0be9d5625fcba151",
+  "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+  "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.68,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "724358954138ed88",
+  "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+  "url": "https://huggingface.co/papers/2612.34577",
+  "source": "hf-papers",
+  "axes": [
+   "threed"
+  ],
+  "score": 6.37,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "ad37a6b1998f48d7",
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "source": "openai",
+  "axes": [
+   "model"
+  ],
+  "score": 6.32,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "d0695cd05c1a46d0",
+  "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+  "url": "https://arxiv.org/abs/2612.35523v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "video"
+  ],
+  "score": 6.22,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "9944260b66c02a4b",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 6.13,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "f35e5bef5936f3aa",
+  "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+  "url": "https://arxiv.org/abs/2612.35525v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "infra",
+   "video"
+  ],
+  "score": 5.67,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "3843a754bd7093d5",
+  "title": "FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks",
+  "url": "https://arxiv.org/abs/2612.33372v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "model",
+   "threed"
+  ],
+  "score": 5.36,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "34cb662b30f19de5",
+  "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+  "url": "https://huggingface.co/papers/2612.29342",
+  "source": "hf-papers",
+  "axes": [
+   "infra"
+  ],
+  "score": 4.75,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "fea0bf843e2c4923",
+  "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+  "url": "https://huggingface.co/papers/2612.34628",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 6.72,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "60591cc36bfc8f16",
+  "title": "I hope Anthropic don’t bring an end to our luck",
+  "url": "https://simmsreeve.com/blog/lucky/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.33,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "f8007cc06eff3437",
+  "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+  "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+  "source": "techcrunch-ai",
+  "axes": [
+   "infra",
+   "threed"
+  ],
+  "score": 5.18,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "1970f5093b345fab",
+  "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+  "url": "https://huggingface.co/papers/2612.34071",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 5.11,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "571d15fafafcebf2",
+  "title": "NeuralCut: Data-Free Learning of Neural Reduced-Order Cut Simulation",
+  "url": "https://arxiv.org/abs/2612.34570v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "threed"
+  ],
+  "score": 4.98,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "3e27bd74c66e86e2",
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.96,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "8ebffac8892a64a5",
+  "title": "Watertightization of Defective Mesh via Single-Cross Consistency",
+  "url": "https://arxiv.org/abs/2612.34364v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "threed"
+  ],
+  "score": 4.93,
+  "date": "2026-12-22"
+ },
+ {
+  "key": "0ad1f75f51432626",
+  "title": "Datasette Files (Datasette Advent Day 21)",
+  "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.85,
+  "date": "2026-12-22"
+ }
+]
