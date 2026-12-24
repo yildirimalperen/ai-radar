@@ -1,0 +1,203 @@
+[
+ {
+  "key": "452f3a2043609ecd",
+  "title": "A Sonnet for Another Machine",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "source": "openai",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 9.64,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "84a2f8c1dc452255",
+  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 8.97,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "b53c06a17ec30701",
+  "title": "Tell HN: Claude is stopping my everything",
+  "url": "https://news.ycombinator.com/item?id=51019938",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.35,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "89ba13f828ac720a",
+  "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+  "url": "https://huggingface.co/papers/2612.38306",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 7.3,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "cb2eee51f24aef86",
+  "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+  "url": "https://huggingface.co/papers/2612.32044",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 7.01,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "d4da6d0289825e0f",
+  "title": "Gemini Decision 2: A frontier decision model",
+  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+  "source": "deepmind",
+  "axes": [
+   "model"
+  ],
+  "score": 5.92,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "5621451ebc661f59",
+  "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+  "url": "https://arxiv.org/abs/2612.39765v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 5.18,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "7f447b3be1809bd9",
+  "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+  "url": "https://arxiv.org/abs/2612.39734v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed"
+  ],
+  "score": 5.17,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "91c9698360278b9a",
+  "title": "Gears of War Creator Cliff Bleszinski Says \"Vast Majority\" of Devs Use AI",
+  "url": "https://80.lv/articles/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-use-ai/",
+  "source": "80lv",
+  "axes": [
+   "game",
+   "image",
+   "threed"
+  ],
+  "score": 5.08,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "a5c4031a39559e32",
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "url": "https://news.ycombinator.com/item?id=51027707",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.95,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "8352195b4fd60fe8",
+  "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+  "url": "https://huggingface.co/papers/2612.39625",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 6.46,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "5ba4c69c84a1a076",
+  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+  "url": "https://huggingface.co/papers/2612.37536",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 6.37,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "b129788b68331296",
+  "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+  "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.3,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "34b353ad1bcd580a",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+  "source": "deepmind",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.69,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "7c33aa76f07a9b82",
+  "title": "TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State",
+  "url": "https://arxiv.org/abs/2612.39669v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed"
+  ],
+  "score": 5.16,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "2fdd8a1fac0f7861",
+  "title": "TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching",
+  "url": "https://arxiv.org/abs/2612.39026v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "video"
+  ],
+  "score": 5.01,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "d828906e9df0f129",
+  "title": "Datasette Edit (Datasette Advent Day 23)",
+  "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.96,
+  "date": "2026-12-24"
+ }
+]
