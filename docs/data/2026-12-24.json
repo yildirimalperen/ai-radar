@@ -9,7 +9,7 @@
    "model",
    "people"
   ],
-  "score": 9.64,
+  "score": 9.59,
   "date": "2026-12-24"
  },
  {
@@ -20,7 +20,19 @@
   "axes": [
    "model"
   ],
-  "score": 8.97,
+  "score": 8.84,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "cb2eee51f24aef86",
+  "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+  "url": "https://huggingface.co/papers/2612.32044",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 7.21,
   "date": "2026-12-24"
  },
  {
@@ -33,31 +45,75 @@
    "model",
    "people"
   ],
-  "score": 7.35,
+  "score": 7.1,
   "date": "2026-12-24"
  },
  {
-  "key": "89ba13f828ac720a",
-  "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-  "url": "https://huggingface.co/papers/2612.38306",
+  "key": "5ba4c69c84a1a076",
+  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+  "url": "https://huggingface.co/papers/2612.37536",
   "source": "hf-papers",
   "axes": [
-   "model",
-   "video"
-  ],
-  "score": 7.3,
-  "date": "2026-12-24"
- },
- {
-  "key": "cb2eee51f24aef86",
-  "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-  "url": "https://huggingface.co/papers/2612.32044",
-  "source": "hf-papers",
-  "axes": [
-   "image",
    "model"
   ],
-  "score": 7.01,
+  "score": 6.4,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "5621451ebc661f59",
+  "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+  "url": "https://arxiv.org/abs/2612.39765v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 5.03,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "7f447b3be1809bd9",
+  "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+  "url": "https://arxiv.org/abs/2612.39734v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed"
+  ],
+  "score": 5.03,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "2fdd8a1fac0f7861",
+  "title": "TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching",
+  "url": "https://arxiv.org/abs/2612.39026v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "video"
+  ],
+  "score": 4.9,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "8352195b4fd60fe8",
+  "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+  "url": "https://huggingface.co/papers/2612.39625",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 6.38,
+  "date": "2026-12-24"
+ },
+ {
+  "key": "a5c4031a39559e32",
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "url": "https://news.ycombinator.com/item?id=51027707",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.06,
   "date": "2026-12-24"
  },
  {
@@ -72,86 +128,16 @@
   "date": "2026-12-24"
  },
  {
-  "key": "5621451ebc661f59",
-  "title": "SolarWM-Lite: Less Is More for Interactive World Models",
-  "url": "https://arxiv.org/abs/2612.39765v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "video"
-  ],
-  "score": 5.18,
-  "date": "2026-12-24"
- },
- {
-  "key": "7f447b3be1809bd9",
-  "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
-  "url": "https://arxiv.org/abs/2612.39734v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "threed"
-  ],
-  "score": 5.17,
-  "date": "2026-12-24"
- },
- {
-  "key": "91c9698360278b9a",
-  "title": "Gears of War Creator Cliff Bleszinski Says \"Vast Majority\" of Devs Use AI",
-  "url": "https://80.lv/articles/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-use-ai/",
-  "source": "80lv",
-  "axes": [
-   "game",
-   "image",
-   "threed"
-  ],
-  "score": 5.08,
-  "date": "2026-12-24"
- },
- {
-  "key": "a5c4031a39559e32",
-  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-  "url": "https://news.ycombinator.com/item?id=51027707",
+  "key": "9cdc17f88fa3737d",
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
   "source": "hackernews",
   "axes": [
    "infra",
    "model",
    "people"
   ],
-  "score": 6.95,
-  "date": "2026-12-24"
- },
- {
-  "key": "8352195b4fd60fe8",
-  "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-  "url": "https://huggingface.co/papers/2612.39625",
-  "source": "hf-papers",
-  "axes": [
-   "model"
-  ],
-  "score": 6.46,
-  "date": "2026-12-24"
- },
- {
-  "key": "5ba4c69c84a1a076",
-  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "url": "https://huggingface.co/papers/2612.37536",
-  "source": "hf-papers",
-  "axes": [
-   "model"
-  ],
-  "score": 6.37,
-  "date": "2026-12-24"
- },
- {
-  "key": "b129788b68331296",
-  "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-  "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-  "source": "hackernews",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 6.3,
+  "score": 5.71,
   "date": "2026-12-24"
  },
  {
@@ -167,6 +153,20 @@
   "date": "2026-12-24"
  },
  {
+  "key": "40e03699038bf4a5",
+  "title": "Parallelizing Flows for One-Pass Action Generation",
+  "url": "https://huggingface.co/papers/2612.37079",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 5.11,
+  "date": "2026-12-24"
+ },
+ {
   "key": "7c33aa76f07a9b82",
   "title": "TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State",
   "url": "https://arxiv.org/abs/2612.39669v1",
@@ -174,30 +174,19 @@
   "axes": [
    "threed"
   ],
-  "score": 5.16,
+  "score": 5.02,
   "date": "2026-12-24"
  },
  {
-  "key": "2fdd8a1fac0f7861",
-  "title": "TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching",
-  "url": "https://arxiv.org/abs/2612.39026v1",
-  "source": "arxiv-gr",
+  "key": "710b49cd898313d6",
+  "title": "Animating worlds",
+  "url": "https://openai.com/index/animating-worlds",
+  "source": "openai",
   "axes": [
-   "video"
+   "model",
+   "people"
   ],
-  "score": 5.01,
-  "date": "2026-12-24"
- },
- {
-  "key": "d828906e9df0f129",
-  "title": "Datasette Edit (Datasette Advent Day 23)",
-  "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-  "source": "simonwillison",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.96,
+  "score": 4.82,
   "date": "2026-12-24"
  }
 ]
