@@ -7,7 +7,7 @@
   "axes": [
    "model"
   ],
-  "score": 8.78,
+  "score": 8.7,
   "date": "2026-12-25"
  },
  {
@@ -18,18 +18,30 @@
   "axes": [
    "model"
   ],
-  "score": 8.41,
+  "score": 8.36,
   "date": "2026-12-25"
  },
  {
-  "key": "dc9436c297711bf2",
-  "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-  "url": "https://huggingface.co/papers/2612.41443",
+  "key": "0f45fd76f8f15b6e",
+  "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+  "url": "https://huggingface.co/papers/2612.41291",
   "source": "hf-papers",
   "axes": [
-   "game"
+   "game",
+   "model"
   ],
-  "score": 6.69,
+  "score": 7.74,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "292f9d5fc2335149",
+  "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+  "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+  "source": "simonwillison",
+  "axes": [
+   "model"
+  ],
+  "score": 6.64,
   "date": "2026-12-25"
  },
  {
@@ -40,7 +52,7 @@
   "axes": [
    "video"
   ],
-  "score": 6.32,
+  "score": 6.3,
   "date": "2026-12-25"
  },
  {
@@ -52,7 +64,7 @@
    "image",
    "model"
   ],
-  "score": 6.11,
+  "score": 5.97,
   "date": "2026-12-25"
  },
  {
@@ -64,7 +76,7 @@
    "threed",
    "video"
   ],
-  "score": 5.69,
+  "score": 5.6,
   "date": "2026-12-25"
  },
  {
@@ -86,7 +98,7 @@
   "axes": [
    "video"
   ],
-  "score": 5.17,
+  "score": 5.04,
   "date": "2026-12-25"
  },
  {
@@ -97,19 +109,7 @@
   "axes": [
    "game"
   ],
-  "score": 5.0,
-  "date": "2026-12-25"
- },
- {
-  "key": "8d03f1ac9589e281",
-  "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-  "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-  "source": "simonwillison",
-  "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.93,
+  "score": 4.85,
   "date": "2026-12-25"
  },
  {
@@ -122,7 +122,7 @@
    "model",
    "people"
   ],
-  "score": 6.59,
+  "score": 6.27,
   "date": "2026-12-25"
  },
  {
@@ -133,7 +133,7 @@
   "axes": [
    "model"
   ],
-  "score": 5.76,
+  "score": 5.85,
   "date": "2026-12-25"
  },
  {
@@ -144,7 +144,7 @@
   "axes": [
    "model"
   ],
-  "score": 5.74,
+  "score": 5.77,
   "date": "2026-12-25"
  },
  {
@@ -155,7 +155,7 @@
   "axes": [
    "threed"
   ],
-  "score": 4.99,
+  "score": 4.88,
   "date": "2026-12-25"
  },
  {
@@ -167,7 +167,19 @@
    "infra",
    "model"
   ],
-  "score": 4.92,
+  "score": 4.83,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "8d03f1ac9589e281",
+  "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+  "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.77,
   "date": "2026-12-25"
  },
  {
@@ -178,7 +190,7 @@
   "axes": [
    "model"
   ],
-  "score": 4.73,
+  "score": 4.59,
   "date": "2026-12-25"
  },
  {
@@ -189,19 +201,7 @@
   "axes": [
    "model"
   ],
-  "score": 4.73,
-  "date": "2026-12-25"
- },
- {
-  "key": "ab9c44593c7433c8",
-  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-  "source": "deepmind",
-  "axes": [
-   "model",
-   "people"
-  ],
-  "score": 4.49,
+  "score": 4.59,
   "date": "2026-12-25"
  }
 ]
