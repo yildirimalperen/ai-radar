@@ -1,0 +1,207 @@
+[
+ {
+  "key": "2b0a04a6c099a8ca",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 8.78,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "84a2f8c1dc452255",
+  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 8.41,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "dc9436c297711bf2",
+  "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+  "url": "https://huggingface.co/papers/2612.41443",
+  "source": "hf-papers",
+  "axes": [
+   "game"
+  ],
+  "score": 6.69,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "961b4fd1a071aab8",
+  "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+  "url": "https://huggingface.co/papers/2612.39578",
+  "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 6.32,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "14559c0c2207f48d",
+  "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+  "url": "https://arxiv.org/abs/2612.41457v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 6.11,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "fdcf846d7f954147",
+  "title": "PNEO: Pairwise Neural Energy Operators for Scalable Collision Dynamics of 3D Deformable Objects",
+  "url": "https://arxiv.org/abs/2612.40383v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "threed",
+   "video"
+  ],
+  "score": 5.69,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "e611b6ebd468216f",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "source": "google-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 5.42,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "f65475f5b9de8b6b",
+  "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+  "url": "https://arxiv.org/abs/2612.41453v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 5.17,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "2d308593689a6e13",
+  "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+  "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "source": "techcrunch-ai",
+  "axes": [
+   "game"
+  ],
+  "score": 5.0,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "8d03f1ac9589e281",
+  "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+  "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.93,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "40278e46de2b7857",
+  "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+  "url": "https://github.com/openai/codex/issues/70477",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.59,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "3b6b4cf006cae4f2",
+  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+  "url": "https://huggingface.co/papers/2612.32186",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 5.76,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "87614d4bf9ba0fbe",
+  "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+  "url": "https://huggingface.co/papers/2612.38897",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 5.74,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "dcf3eae26ab03d52",
+  "title": "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction",
+  "url": "https://arxiv.org/abs/2612.40857v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "threed"
+  ],
+  "score": 4.99,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "2d0a6d82aaf6d899",
+  "title": "PercepTune: Human-Perception-Guided Code Search for Graphics Programming",
+  "url": "https://arxiv.org/abs/2612.40376v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.92,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "08425f6f3c32874f",
+  "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+  "url": "https://arxiv.org/abs/2612.41456v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "model"
+  ],
+  "score": 4.73,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "26279fb9f69c9f48",
+  "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+  "url": "https://arxiv.org/abs/2612.41455v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "model"
+  ],
+  "score": 4.73,
+  "date": "2026-12-25"
+ },
+ {
+  "key": "ab9c44593c7433c8",
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "source": "deepmind",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.49,
+  "date": "2026-12-25"
+ }
+]
