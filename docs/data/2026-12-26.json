@@ -9,20 +9,7 @@
    "model",
    "people"
   ],
-  "score": 7.38,
-  "date": "2026-12-26"
- },
- {
-  "key": "f21e6696aeb97bdb",
-  "title": "Inference Cooperative",
-  "url": "https://docs.inference.coop/",
-  "source": "hackernews",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 6.08,
+  "score": 7.27,
   "date": "2026-12-26"
  },
  {
@@ -48,17 +35,16 @@
   "date": "2026-12-26"
  },
  {
-  "key": "1ecdc51ea1ce71cb",
-  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-  "url": "https://huggingface.co/papers/2612.31967",
-  "source": "hf-papers",
+  "key": "f21e6696aeb97bdb",
+  "title": "Inference Cooperative",
+  "url": "https://docs.inference.coop/",
+  "source": "hackernews",
   "axes": [
-   "image",
+   "infra",
    "model",
-   "threed",
-   "video"
+   "people"
   ],
-  "score": 5.25,
+  "score": 5.89,
   "date": "2026-12-26"
  },
  {
@@ -69,7 +55,21 @@
   "axes": [
    "model"
   ],
-  "score": 4.8,
+  "score": 5.23,
+  "date": "2026-12-26"
+ },
+ {
+  "key": "1ecdc51ea1ce71cb",
+  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+  "url": "https://huggingface.co/papers/2612.31967",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 5.18,
   "date": "2026-12-26"
  },
  {
@@ -83,7 +83,7 @@
    "threed",
    "video"
   ],
-  "score": 4.76,
+  "score": 4.73,
   "date": "2026-12-26"
  },
  {
@@ -97,7 +97,7 @@
    "threed",
    "video"
   ],
-  "score": 4.75,
+  "score": 4.73,
   "date": "2026-12-26"
  },
  {
@@ -109,7 +109,7 @@
    "infra",
    "model"
   ],
-  "score": 4.72,
+  "score": 4.6,
   "date": "2026-12-26"
  },
  {
@@ -120,7 +120,7 @@
   "axes": [
    "model"
   ],
-  "score": 4.64,
+  "score": 4.52,
   "date": "2026-12-26"
  },
  {
@@ -147,28 +147,27 @@
   "date": "2026-12-26"
  },
  {
-  "key": "44c58252914332d5",
-  "title": "datasette-export-database 0.3a3",
-  "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-  "source": "simonwillison",
+  "key": "fd1fd3d73d973653",
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "source": "google-ai",
   "axes": [
-   "infra",
-   "model"
-  ],
-  "score": 4.03,
-  "date": "2026-12-26"
- },
- {
-  "key": "bbf7fc690c43306a",
-  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-  "url": "https://news.ycombinator.com/item?id=51050528",
-  "source": "hackernews",
-  "axes": [
-   "infra",
    "model",
    "people"
   ],
-  "score": 4.02,
+  "score": 3.99,
+  "date": "2026-12-26"
+ },
+ {
+  "key": "473906a51ebba630",
+  "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+  "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "source": "google-ai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 3.99,
   "date": "2026-12-26"
  }
 ]
