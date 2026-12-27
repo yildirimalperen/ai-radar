@@ -9,7 +9,7 @@
    "model",
    "people"
   ],
-  "score": 7.46,
+  "score": 7.35,
   "date": "2026-12-27"
  },
  {
@@ -33,18 +33,53 @@
    "model",
    "people"
   ],
-  "score": 5.83,
+  "score": 5.69,
   "date": "2026-12-27"
  },
  {
-  "key": "bfe16b49bc72e22e",
-  "title": "Rust’s LLM policy doesn’t work",
-  "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
-  "source": "lobsters",
+  "key": "a402a975accd6e89",
+  "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+  "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+  "source": "simonwillison",
+  "axes": [
+   "people"
+  ],
+  "score": 5.49,
+  "date": "2026-12-27"
+ },
+ {
+  "key": "95f5b4648caa0596",
+  "title": "Publishing Git repos with a static site generator",
+  "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 5.26,
+  "date": "2026-12-27"
+ },
+ {
+  "key": "e4a2d065070244de",
+  "title": "Endings and Beginnings",
+  "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 5.24,
+  "date": "2026-12-27"
+ },
+ {
+  "key": "3383890b585c50c7",
+  "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+  "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+  "source": "marktechpost",
   "axes": [
    "model"
   ],
-  "score": 5.23,
+  "score": 4.62,
   "date": "2026-12-27"
  },
  {
@@ -84,6 +119,30 @@
   "date": "2026-12-27"
  },
  {
+  "key": "81d93b583ae20845",
+  "title": "The Confinement Problem in the Age of Agents",
+  "url": "https://nvidia.github.io/OpenShell-Research/dev-notes/posts/2026-12-18-confinement-problem-part-1/",
+  "source": "lobsters",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 3.81,
+  "date": "2026-12-27"
+ },
+ {
+  "key": "558f3af1dcd9b238",
+  "title": "Endings and Beginnings of Software Development",
+  "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+  "source": "lobsters",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 3.79,
+  "date": "2026-12-27"
+ },
+ {
   "key": "d47c1cb2352db868",
   "title": "Is It Still Worth Learning to Code in the Age of AI?",
   "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
@@ -92,55 +151,6 @@
    "model"
   ],
   "score": 3.62,
-  "date": "2026-12-27"
- },
- {
-  "key": "f5a438f06f950f6b",
-  "title": "Tell HN: Everyone is building something and no one is using anything",
-  "url": "https://news.ycombinator.com/item?id=51061881",
-  "source": "hackernews",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 3.52,
-  "date": "2026-12-27"
- },
- {
-  "key": "481eb778b8313599",
-  "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-  "source": "verge-ai",
-  "axes": [
-   "model"
-  ],
-  "score": 3.5,
-  "date": "2026-12-27"
- },
- {
-  "key": "d52c4d2847cc2bd0",
-  "title": "If using Opus 5.6, check your projects and skills with a different provider",
-  "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-  "source": "hackernews",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 3.34,
-  "date": "2026-12-27"
- },
- {
-  "key": "d2501019ceb953ae",
-  "title": "r188",
-  "url": "https://github.com/mrdoob/three.js/releases/tag/r188",
-  "source": "threejs",
-  "axes": [
-   "infra",
-   "threed"
-  ],
-  "score": 3.21,
   "date": "2026-12-27"
  }
 ]
