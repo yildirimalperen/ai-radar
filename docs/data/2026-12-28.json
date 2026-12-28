@@ -1,0 +1,150 @@
+[
+ {
+  "key": "7180e3f5fe0f1c06",
+  "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.81,
+  "date": "2026-12-28"
+ },
+ {
+  "key": "5a93dc8e30ba5eac",
+  "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+  "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.54,
+  "date": "2026-12-28"
+ },
+ {
+  "key": "e17cda73a65b8127",
+  "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+  "url": "https://huggingface.co/papers/2612.37610",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 5.54,
+  "date": "2026-12-28"
+ },
+ {
+  "key": "32375cfd62a4e77e",
+  "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+  "url": "https://huggingface.co/papers/2612.34357",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.62,
+  "date": "2026-12-28"
+ },
+ {
+  "key": "0addd6e32ff7ad92",
+  "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+  "url": "https://www.nippon.com/en/articles/-/58275",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.66,
+  "date": "2026-12-28"
+ },
+ {
+  "key": "945d10d70f4eaab1",
+  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.59,
+  "date": "2026-12-28"
+ },
+ {
+  "key": "e723e0b80f480ce0",
+  "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+  "url": "https://huggingface.co/papers/2612.40097",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 5.43,
+  "date": "2026-12-28"
+ },
+ {
+  "key": "bf5e642ff5570c6f",
+  "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+  "url": "https://huggingface.co/papers/2612.40502",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.37,
+  "date": "2026-12-28"
+ },
+ {
+  "key": "5f918dd638efe46d",
+  "title": "70 of our most helpful tips and prompts of 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "source": "google-ai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 3.19,
+  "date": "2026-12-28"
+ },
+ {
+  "key": "6113b0842c45eef3",
+  "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+  "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+  "source": "lobsters",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 3.17,
+  "date": "2026-12-28"
+ },
+ {
+  "key": "e61b716d6004a8bc",
+  "title": "v0.50.0",
+  "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+  "source": "comfyui",
+  "axes": [
+   "image"
+  ],
+  "score": 3.08,
+  "date": "2026-12-28"
+ },
+ {
+  "key": "c118cdf1be301e03",
+  "title": "v0.49.3",
+  "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.3",
+  "source": "comfyui",
+  "axes": [
+   "image"
+  ],
+  "score": 3.08,
+  "date": "2026-12-28"
+ }
+]
