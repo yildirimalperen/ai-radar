@@ -1,0 +1,209 @@
+[
+ {
+  "key": "2ada92a72fdd36e7",
+  "title": "Removing a fraud prevention test from Claude",
+  "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.43,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "454c746c066bb282",
+  "title": "Check if Claude Desktop's hidden device check ran on your computer",
+  "url": "https://github.com/LayoutXML/Umber-Finch-check",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.39,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "7a9f36f62659cd54",
+  "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+  "url": "https://huggingface.co/papers/2612.37545",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 6.83,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "a276b6efec35a280",
+  "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+  "url": "https://arxiv.org/abs/2612.45386v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 6.09,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "74d25810d27ac3c9",
+  "title": "SABER: Hierarchical Macro-to-Micro 2D Sprite Animation via Programmatic Block Editing and Palette-Aligned Pixel Refinement",
+  "url": "https://arxiv.org/abs/2612.44427v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "game",
+   "image",
+   "threed"
+  ],
+  "score": 5.99,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "1b3d341871ee4f11",
+  "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+  "url": "https://arxiv.org/abs/2612.45392v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed",
+   "video"
+  ],
+  "score": 5.98,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "ad37a6b1998f48d7",
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "source": "openai",
+  "axes": [
+   "model"
+  ],
+  "score": 5.92,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "9944260b66c02a4b",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.72,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "52b561f817b4aeab",
+  "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+  "url": "https://huggingface.co/papers/2612.44721",
+  "source": "hf-papers",
+  "axes": [
+   "infra"
+  ],
+  "score": 5.39,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "695f7ff3a5c4812f",
+  "title": "Anthropic is stealing researchers' work and banning their accounts?",
+  "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.67,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "e4562c88f1fc57a2",
+  "title": "Inferring Purpose from Visual Gaze",
+  "url": "https://arxiv.org/abs/2612.45369v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image"
+  ],
+  "score": 5.37,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "650af72c4c4283fb",
+  "title": "How to Gamify Occupational Safety Training: A VR Case Study from a National Power Grid",
+  "url": "https://80.lv/articles/how-to-gamify-occupational-safety-training-a-vr-case-study-from-a-national-power-grid/",
+  "source": "80lv",
+  "axes": [
+   "model"
+  ],
+  "score": 4.89,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "fb452abccfa6df7d",
+  "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+  "url": "https://huggingface.co/papers/2612.27098",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.35,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "4123fbc2b4b82396",
+  "title": "Time to DeClaude",
+  "url": "https://de-claude.net/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 3.65,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "3f7ec354f0c7c73e",
+  "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+  "url": "https://arxiv.org/abs/2612.45387v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "video"
+  ],
+  "score": 3.62,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "5e75a8150eb9d148",
+  "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
+  "url": "https://arxiv.org/abs/2612.43824v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "model",
+   "threed"
+  ],
+  "score": 3.58,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "58658cf030310727",
+  "title": "TriDO: Learning Neural Deformable Optimizers in Seconds",
+  "url": "https://arxiv.org/abs/2612.45087v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "game",
+   "threed"
+  ],
+  "score": 3.54,
+  "date": "2026-12-29"
+ }
+]
