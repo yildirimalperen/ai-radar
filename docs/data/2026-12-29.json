@@ -9,7 +9,7 @@
    "model",
    "people"
   ],
-  "score": 7.43,
+  "score": 7.52,
   "date": "2026-12-29"
  },
  {
@@ -22,7 +22,7 @@
    "model",
    "people"
   ],
-  "score": 7.39,
+  "score": 7.41,
   "date": "2026-12-29"
  },
  {
@@ -34,7 +34,7 @@
    "image",
    "model"
   ],
-  "score": 6.83,
+  "score": 6.84,
   "date": "2026-12-29"
  },
  {
@@ -46,7 +46,18 @@
    "image",
    "model"
   ],
-  "score": 6.09,
+  "score": 5.94,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "ad37a6b1998f48d7",
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "source": "openai",
+  "axes": [
+   "model"
+  ],
+  "score": 5.92,
   "date": "2026-12-29"
  },
  {
@@ -59,7 +70,7 @@
    "image",
    "threed"
   ],
-  "score": 5.99,
+  "score": 5.89,
   "date": "2026-12-29"
  },
  {
@@ -71,18 +82,7 @@
    "threed",
    "video"
   ],
-  "score": 5.98,
-  "date": "2026-12-29"
- },
- {
-  "key": "ad37a6b1998f48d7",
-  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-  "source": "openai",
-  "axes": [
-   "model"
-  ],
-  "score": 5.92,
+  "score": 5.83,
   "date": "2026-12-29"
  },
  {
@@ -105,20 +105,58 @@
   "axes": [
    "infra"
   ],
-  "score": 5.39,
+  "score": 5.51,
   "date": "2026-12-29"
  },
  {
-  "key": "695f7ff3a5c4812f",
-  "title": "Anthropic is stealing researchers' work and banning their accounts?",
-  "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+  "key": "7b4f3ce010653141",
+  "title": "Every \"rogue AI\" incident was prompted to go rogue",
+  "url": "https://emeraldbook.org/news/dec-2526-2/",
   "source": "hackernews",
   "axes": [
    "infra",
    "model",
    "people"
   ],
-  "score": 5.67,
+  "score": 6.63,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "0dff85fa04f624f1",
+  "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+  "url": "https://huggingface.co/papers/2612.45387",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 6.1,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "4bc290e6fb8d0164",
+  "title": "Fraude – Anthropic Wall of Shame",
+  "url": "https://edison-land.github.io/fraude/?lang=en",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.04,
+  "date": "2026-12-29"
+ },
+ {
+  "key": "0be8fd88b5c18bb6",
+  "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+  "url": "https://huggingface.co/papers/2612.42213",
+  "source": "hf-papers",
+  "axes": [
+   "threed"
+  ],
+  "score": 5.97,
   "date": "2026-12-29"
  },
  {
@@ -129,7 +167,7 @@
   "axes": [
    "image"
   ],
-  "score": 5.37,
+  "score": 5.23,
   "date": "2026-12-29"
  },
  {
@@ -140,70 +178,30 @@
   "axes": [
    "model"
   ],
-  "score": 4.89,
+  "score": 4.75,
   "date": "2026-12-29"
  },
  {
-  "key": "fb452abccfa6df7d",
-  "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
-  "url": "https://huggingface.co/papers/2612.27098",
-  "source": "hf-papers",
+  "key": "846fb465d0f27366",
+  "title": "PlayStation has been training AI on your personal data for months",
+  "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+  "source": "verge-ai",
   "axes": [
-   "image",
-   "model",
-   "threed",
-   "video"
+   "model"
   ],
-  "score": 4.35,
+  "score": 4.69,
   "date": "2026-12-29"
  },
  {
-  "key": "4123fbc2b4b82396",
-  "title": "Time to DeClaude",
-  "url": "https://de-claude.net/",
-  "source": "hackernews",
+  "key": "f11c42efaa155fc2",
+  "title": "Bringing real-time security oversight to AI agents",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "source": "deepmind",
   "axes": [
-   "infra",
    "model",
    "people"
   ],
-  "score": 3.65,
-  "date": "2026-12-29"
- },
- {
-  "key": "3f7ec354f0c7c73e",
-  "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-  "url": "https://arxiv.org/abs/2612.45387v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "image",
-   "video"
-  ],
-  "score": 3.62,
-  "date": "2026-12-29"
- },
- {
-  "key": "5e75a8150eb9d148",
-  "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
-  "url": "https://arxiv.org/abs/2612.43824v1",
-  "source": "arxiv-gr",
-  "axes": [
-   "model",
-   "threed"
-  ],
-  "score": 3.58,
-  "date": "2026-12-29"
- },
- {
-  "key": "58658cf030310727",
-  "title": "TriDO: Learning Neural Deformable Optimizers in Seconds",
-  "url": "https://arxiv.org/abs/2612.45087v1",
-  "source": "arxiv-gr",
-  "axes": [
-   "game",
-   "threed"
-  ],
-  "score": 3.54,
+  "score": 4.49,
   "date": "2026-12-29"
  }
 ]
