@@ -1,0 +1,205 @@
+[
+ {
+  "key": "eb571c8e404e47e1",
+  "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+  "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.69,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "169d8569406be897",
+  "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+  "url": "https://huggingface.co/papers/2612.47147",
+  "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 7.62,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "070e4a31c869007e",
+  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+  "url": "https://huggingface.co/papers/2612.45409",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 7.38,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "0daa6160216f5d6b",
+  "title": "The latest AI news we announced in December 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+  "source": "google-ai",
+  "axes": [
+   "image"
+  ],
+  "score": 6.78,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "a9a96fa3af142352",
+  "title": "Datasette video advent calendar retrospective",
+  "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+  "source": "simonwillison",
+  "axes": [
+   "video"
+  ],
+  "score": 6.71,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "836f69465239e798",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 5.72,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "03c84c8cb3334674",
+  "title": "Jarvis",
+  "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 5.0,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "12f37babe1b0d89d",
+  "title": "60 of our biggest announcements in 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+  "source": "google-ai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.69,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "f2b5d25cd37791af",
+  "title": "Why is everyone making the same game?",
+  "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+  "source": "hackernews",
+  "axes": [
+   "game"
+  ],
+  "score": 3.51,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "0e81a82976a65420",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "url": "https://huggingface.co/papers/2612.45408",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 7.34,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "e01a66222b32354f",
+  "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+  "url": "https://huggingface.co/papers/2612.45443",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 7.34,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "fc6dba310105bc7f",
+  "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+  "url": "https://github.com/simeronAI/marlin",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 7.24,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "6d3f6d4b69a0647d",
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.92,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "ec0b2a127ee0ef31",
+  "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+  "url": "https://arxiv.org/abs/2612.47191v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 6.1,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "86e549d80523914d",
+  "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+  "url": "https://arxiv.org/abs/2612.46643v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "model",
+   "threed"
+  ],
+  "score": 5.75,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "6a2458e9c428bef1",
+  "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+  "url": "https://arxiv.org/abs/2612.47186v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 5.16,
+  "date": "2026-12-30"
+ },
+ {
+  "key": "cff531eb14fc273f",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "source": "openai",
+  "axes": [
+   "model",
+   "people"
+  ],
+  "score": 4.49,
+  "date": "2026-12-30"
+ }
+]
