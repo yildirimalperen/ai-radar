@@ -1,5 +1,18 @@
 [
  {
+  "key": "a14140edc3796593",
+  "title": "Claude Sift Beacon Evidence",
+  "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.76,
+  "date": "2026-12-31"
+ },
+ {
   "key": "1e07e3029eb60b61",
   "title": "Shrooms.md – recreational drugs for your agent",
   "url": "https://github.com/xraymemory/shrooms.md",
@@ -7,7 +20,85 @@
   "axes": [
    "model"
   ],
-  "score": 7.69,
+  "score": 7.71,
+  "date": "2026-12-31"
+ },
+ {
+  "key": "d98e005444190c87",
+  "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+  "url": "https://huggingface.co/papers/2612.46430",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model"
+  ],
+  "score": 7.14,
+  "date": "2026-12-31"
+ },
+ {
+  "key": "906c1a1e4736da47",
+  "title": "Learning the dynamics of clinical trajectories during hospitalization",
+  "url": "https://huggingface.co/papers/2612.47620",
+  "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 7.0,
+  "date": "2026-12-31"
+ },
+ {
+  "key": "b69ee160b42c30ec",
+  "title": "Tim Sweeney Says Game Developers Have \"A Few Months\" to Adapt to AI, Not Years",
+  "url": "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years/",
+  "source": "80lv",
+  "axes": [
+   "game"
+  ],
+  "score": 6.27,
+  "date": "2026-12-31"
+ },
+ {
+  "key": "ef0a5edfb6191341",
+  "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+  "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+  "source": "ahead-of-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 5.21,
+  "date": "2026-12-31"
+ },
+ {
+  "key": "6bf75c5e7190f1d7",
+  "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+  "url": "https://arxiv.org/abs/2612.49149v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed"
+  ],
+  "score": 5.02,
+  "date": "2026-12-31"
+ },
+ {
+  "key": "3af5713b24206ce7",
+  "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+  "url": "https://arxiv.org/abs/2612.49141v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed"
+  ],
+  "score": 5.02,
+  "date": "2026-12-31"
+ },
+ {
+  "key": "aa7f4a7445ef7c20",
+  "title": "What Improves a Native Vector Illustration Generator? An Empirical Study of a Set-Flow Model Developed under 43 Blind Pairwise Tests",
+  "url": "https://arxiv.org/abs/2612.48847v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "model"
+  ],
+  "score": 4.53,
   "date": "2026-12-31"
  },
  {
@@ -20,87 +111,7 @@
    "model",
    "people"
   ],
-  "score": 7.59,
-  "date": "2026-12-31"
- },
- {
-  "key": "d98e005444190c87",
-  "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
-  "url": "https://huggingface.co/papers/2612.46430",
-  "source": "hf-papers",
-  "axes": [
-   "image",
-   "model"
-  ],
-  "score": 7.17,
-  "date": "2026-12-31"
- },
- {
-  "key": "906c1a1e4736da47",
-  "title": "Learning the dynamics of clinical trajectories during hospitalization",
-  "url": "https://huggingface.co/papers/2612.47620",
-  "source": "hf-papers",
-  "axes": [
-   "video"
-  ],
-  "score": 6.98,
-  "date": "2026-12-31"
- },
- {
-  "key": "b69ee160b42c30ec",
-  "title": "Tim Sweeney Says Game Developers Have \"A Few Months\" to Adapt to AI, Not Years",
-  "url": "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years/",
-  "source": "80lv",
-  "axes": [
-   "game"
-  ],
-  "score": 6.41,
-  "date": "2026-12-31"
- },
- {
-  "key": "6bf75c5e7190f1d7",
-  "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
-  "url": "https://arxiv.org/abs/2612.49149v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "threed"
-  ],
-  "score": 5.16,
-  "date": "2026-12-31"
- },
- {
-  "key": "3af5713b24206ce7",
-  "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
-  "url": "https://arxiv.org/abs/2612.49141v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "threed"
-  ],
-  "score": 5.16,
-  "date": "2026-12-31"
- },
- {
-  "key": "aa7f4a7445ef7c20",
-  "title": "What Improves a Native Vector Illustration Generator? An Empirical Study of a Set-Flow Model Developed under 43 Blind Pairwise Tests",
-  "url": "https://arxiv.org/abs/2612.48847v1",
-  "source": "arxiv-gr",
-  "axes": [
-   "model"
-  ],
-  "score": 4.66,
-  "date": "2026-12-31"
- },
- {
-  "key": "eb571c8e404e47e1",
-  "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-  "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-  "source": "hackernews",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 7.25,
+  "score": 7.13,
   "date": "2026-12-31"
  },
  {
@@ -111,18 +122,18 @@
   "axes": [
    "model"
   ],
-  "score": 6.62,
+  "score": 6.77,
   "date": "2026-12-31"
  },
  {
-  "key": "bcd558e2910a808f",
-  "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-  "url": "https://huggingface.co/papers/2612.47164",
+  "key": "86684ec28c2280eb",
+  "title": "R-DiT: Recursive Diffusion Transformers",
+  "url": "https://huggingface.co/papers/2612.48479",
   "source": "hf-papers",
   "axes": [
-   "model"
+   "image"
   ],
-  "score": 6.45,
+  "score": 6.59,
   "date": "2026-12-31"
  },
  {
@@ -135,7 +146,7 @@
    "model",
    "people"
   ],
-  "score": 6.31,
+  "score": 6.13,
   "date": "2026-12-31"
  },
  {
@@ -146,7 +157,7 @@
   "axes": [
    "threed"
   ],
-  "score": 5.11,
+  "score": 4.98,
   "date": "2026-12-31"
  },
  {
@@ -157,13 +168,13 @@
   "axes": [
    "threed"
   ],
-  "score": 4.88,
+  "score": 4.79,
   "date": "2026-12-31"
  },
  {
-  "key": "452f3a2043609ecd",
-  "title": "A Sonnet for Another Machine",
-  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "key": "710b49cd898313d6",
+  "title": "Animating worlds",
+  "url": "https://openai.com/index/animating-worlds",
   "source": "openai",
   "axes": [
    "model",
@@ -173,9 +184,9 @@
   "date": "2026-12-31"
  },
  {
-  "key": "e312b4d9fafc335b",
-  "title": "Opening an OpenAI Office in Canada",
-  "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "key": "452f3a2043609ecd",
+  "title": "A Sonnet for Another Machine",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
   "source": "openai",
   "axes": [
    "model",
