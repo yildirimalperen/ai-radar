@@ -1,16 +1,5 @@
 [
  {
-  "key": "6f4af3dada41fcbb",
-  "title": "River-1-Base: 2.66T-parameter open-weight model",
-  "url": "https://river.ai/river-1-base",
-  "source": "hackernews",
-  "axes": [
-   "model"
-  ],
-  "score": 8.89,
-  "date": "2027-01-01"
- },
- {
   "key": "1d4282d2461038a3",
   "title": "ChatGPT Desktop uploads local code with training and analytics off",
   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
@@ -18,7 +7,18 @@
   "axes": [
    "model"
   ],
-  "score": 8.89,
+  "score": 8.77,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "6f4af3dada41fcbb",
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "url": "https://river.ai/river-1-base",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 8.34,
   "date": "2027-01-01"
  },
  {
@@ -30,7 +30,7 @@
    "model",
    "video"
   ],
-  "score": 7.21,
+  "score": 7.13,
   "date": "2027-01-01"
  },
  {
@@ -42,29 +42,18 @@
    "infra",
    "model"
   ],
-  "score": 6.78,
+  "score": 6.61,
   "date": "2027-01-01"
  },
  {
-  "key": "60f438f09a3afb98",
-  "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
-  "url": "https://huggingface.co/papers/2612.47616",
+  "key": "89892c11fb808bc8",
+  "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+  "url": "https://huggingface.co/papers/2612.48633",
   "source": "hf-papers",
-  "axes": [
-   "video"
-  ],
-  "score": 6.13,
-  "date": "2027-01-01"
- },
- {
-  "key": "b882c9544d1e8675",
-  "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
-  "url": "https://arxiv.org/abs/2612.51139v1",
-  "source": "arxiv-cv",
   "axes": [
    "model"
   ],
-  "score": 5.91,
+  "score": 5.96,
   "date": "2027-01-01"
  },
  {
@@ -75,7 +64,18 @@
   "axes": [
    "image"
   ],
-  "score": 5.37,
+  "score": 5.23,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "20e90e66c1a31e5b",
+  "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+  "url": "https://arxiv.org/abs/2612.51197v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed"
+  ],
+  "score": 5.01,
   "date": "2027-01-01"
  },
  {
@@ -86,7 +86,20 @@
   "axes": [
    "threed"
   ],
-  "score": 5.13,
+  "score": 5.0,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "96d0b48483cb0682",
+  "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+  "url": "https://twitter.com/thdxr/status/2138493207973376212",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 7.23,
   "date": "2027-01-01"
  },
  {
@@ -99,42 +112,29 @@
    "model",
    "people"
   ],
-  "score": 8.44,
+  "score": 6.59,
   "date": "2027-01-01"
  },
  {
-  "key": "89892c11fb808bc8",
-  "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
-  "url": "https://huggingface.co/papers/2612.48633",
+  "key": "26d7d9f1b073e260",
+  "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+  "url": "https://huggingface.co/papers/2612.49296",
   "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 5.88,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "b882c9544d1e8675",
+  "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+  "url": "https://arxiv.org/abs/2612.51139v1",
+  "source": "arxiv-cv",
   "axes": [
    "model"
   ],
-  "score": 6.02,
-  "date": "2027-01-01"
- },
- {
-  "key": "fea112aa2960d093",
-  "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-  "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-  "source": "hackernews",
-  "axes": [
-   "infra",
-   "model",
-   "people"
-  ],
-  "score": 5.58,
-  "date": "2027-01-01"
- },
- {
-  "key": "20e90e66c1a31e5b",
-  "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
-  "url": "https://arxiv.org/abs/2612.51197v1",
-  "source": "arxiv-cv",
-  "axes": [
-   "threed"
-  ],
-  "score": 5.15,
+  "score": 5.76,
   "date": "2027-01-01"
  },
  {
@@ -145,13 +145,13 @@
   "axes": [
    "video"
   ],
-  "score": 5.15,
+  "score": 5.01,
   "date": "2027-01-01"
  },
  {
-  "key": "cb49374d45fd98c2",
-  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-  "url": "https://huggingface.co/papers/2612.48821",
+  "key": "49b5e541847eef7d",
+  "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+  "url": "https://huggingface.co/papers/2612.51119",
   "source": "hf-papers",
   "axes": [
    "image",
@@ -159,7 +159,7 @@
    "threed",
    "video"
   ],
-  "score": 4.98,
+  "score": 4.79,
   "date": "2027-01-01"
  },
  {
@@ -171,7 +171,7 @@
    "infra",
    "model"
   ],
-  "score": 4.93,
+  "score": 4.76,
   "date": "2027-01-01"
  },
  {
@@ -182,7 +182,7 @@
   "axes": [
    "model"
   ],
-  "score": 4.7,
+  "score": 4.56,
   "date": "2027-01-01"
  }
 ]
