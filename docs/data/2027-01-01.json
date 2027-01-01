@@ -1,0 +1,188 @@
+[
+ {
+  "key": "6f4af3dada41fcbb",
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "url": "https://river.ai/river-1-base",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 8.89,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "1d4282d2461038a3",
+  "title": "ChatGPT Desktop uploads local code with training and analytics off",
+  "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "source": "hackernews",
+  "axes": [
+   "model"
+  ],
+  "score": 8.89,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "b734a5b8e9033042",
+  "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+  "url": "https://huggingface.co/papers/2612.51192",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "video"
+  ],
+  "score": 7.21,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "d327d6c6e0ed622d",
+  "title": "Grok 5 and River-1-Base",
+  "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 6.78,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "60f438f09a3afb98",
+  "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+  "url": "https://huggingface.co/papers/2612.47616",
+  "source": "hf-papers",
+  "axes": [
+   "video"
+  ],
+  "score": 6.13,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "b882c9544d1e8675",
+  "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+  "url": "https://arxiv.org/abs/2612.51139v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "model"
+  ],
+  "score": 5.91,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "f0059b14aeede632",
+  "title": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+  "url": "https://arxiv.org/abs/2612.51173v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "image"
+  ],
+  "score": 5.37,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "1775c9e837a4f267",
+  "title": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
+  "url": "https://arxiv.org/abs/2612.51075v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "threed"
+  ],
+  "score": 5.13,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "a14140edc3796593",
+  "title": "Claude Sift Beacon Evidence",
+  "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 8.44,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "89892c11fb808bc8",
+  "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+  "url": "https://huggingface.co/papers/2612.48633",
+  "source": "hf-papers",
+  "axes": [
+   "model"
+  ],
+  "score": 6.02,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "fea112aa2960d093",
+  "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+  "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.58,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "20e90e66c1a31e5b",
+  "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+  "url": "https://arxiv.org/abs/2612.51197v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "threed"
+  ],
+  "score": 5.15,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "f637458bfb47fb7e",
+  "title": "Clio: Long Video Generation with Memory Caching",
+  "url": "https://arxiv.org/abs/2612.51179v1",
+  "source": "arxiv-cv",
+  "axes": [
+   "video"
+  ],
+  "score": 5.15,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "cb49374d45fd98c2",
+  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+  "url": "https://huggingface.co/papers/2612.48821",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.98,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "3d9e19e7a9cff160",
+  "title": "unkernel",
+  "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.93,
+  "date": "2027-01-01"
+ },
+ {
+  "key": "9eac4e835f183fde",
+  "title": "Post-Training Compression of Triangle Splatting with Geometry-Guided Appearance Coding",
+  "url": "https://arxiv.org/abs/2612.51081v1",
+  "source": "arxiv-gr",
+  "axes": [
+   "model"
+  ],
+  "score": 4.7,
+  "date": "2027-01-01"
+ }
+]
