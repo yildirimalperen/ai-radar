@@ -1,0 +1,188 @@
+[
+ {
+  "key": "8ee0609ee2403218",
+  "title": "2026 in LLMs: The year of tools in a loop",
+  "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+  "source": "simonwillison",
+  "axes": [
+   "game",
+   "people"
+  ],
+  "score": 7.49,
+  "date": "2027-01-02"
+ },
+ {
+  "key": "265e3513f5fc4e86",
+  "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+  "url": "https://huggingface.co/papers/2612.48539",
+  "source": "hf-papers",
+  "axes": [
+   "model",
+   "threed"
+  ],
+  "score": 6.92,
+  "date": "2027-01-02"
+ },
+ {
+  "key": "d327d6c6e0ed622d",
+  "title": "Grok 5 and River-1-Base",
+  "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 6.24,
+  "date": "2027-01-02"
+ },
+ {
+  "key": "7107e9034c3bc8f6",
+  "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+  "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 6.18,
+  "date": "2027-01-02"
+ },
+ {
+  "key": "c784298152b1f01a",
+  "title": "Tell HN: You can't ever change your Anthropic email",
+  "url": "https://news.ycombinator.com/item?id=51145835",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 5.82,
+  "date": "2027-01-02"
+ },
+ {
+  "key": "9c04fddf17be5f38",
+  "title": "My AI Predictions for 2027",
+  "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+  "source": "ahead-of-ai",
+  "axes": [
+   "model"
+  ],
+  "score": 5.15,
+  "date": "2027-01-02"
+ },
+ {
+  "key": "3721ed6dc8849d29",
+  "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+  "url": "https://huggingface.co/papers/2612.49973",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.72,
+  "date": "2027-01-02"
+ },
+ {
+  "key": "c847fbda08fda168",
+  "title": "No more trivial problems",
+  "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+  "source": "simonwillison",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 5.32,
+  "date": "2027-01-02"
+ },
+ {
+  "key": "b6a27e09a32ff079",
+  "title": "Ask HN: What tools are you using to avoid AI lock in?",
+  "url": "https://news.ycombinator.com/item?id=51147014",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 4.53,
+  "date": "2027-01-02"
+ },
+ {
+  "key": "4a2a4b5d8aa94ea5",
+  "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+  "url": "https://huggingface.co/papers/2612.47935",
+  "source": "hf-papers",
+  "axes": [
+   "image",
+   "model",
+   "threed",
+   "video"
+  ],
+  "score": 4.37,
+  "date": "2027-01-02"
+ },
+ {
+  "key": "933a7150f1138cbb",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "source": "huggingface-blog",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 4.14,
+  "date": "2027-01-02"
+ },
+ {
+  "key": "f47ff809e862a855",
+  "title": "Stewart Brand has died",
+  "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+  "source": "hackernews",
+  "axes": [
+   "infra",
+   "model",
+   "people"
+  ],
+  "score": 3.65,
+  "date": "2027-01-02"
+ },
+ {
+  "key": "c8c0bea45db5473c",
+  "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+  "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+  "source": "marktechpost",
+  "axes": [
+   "model"
+  ],
+  "score": 3.56,
+  "date": "2027-01-02"
+ },
+ {
+  "key": "f786c5d2313fd971",
+  "title": "Doing more with less in the age of AI",
+  "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+  "source": "lobsters",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 3.28,
+  "date": "2027-01-02"
+ },
+ {
+  "key": "12ff8c563ef389f4",
+  "title": "Agents Don’t Hallucinate",
+  "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+  "source": "lobsters",
+  "axes": [
+   "infra",
+   "model"
+  ],
+  "score": 3.2,
+  "date": "2027-01-02"
+ }
+]
